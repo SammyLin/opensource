@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "read-the-docs",
+  "name": "Read the Docs Community",
+  "logo": "/logos/readthedocs.svg",
+  "whatYouGet": {
+    "zh-Hant": "Read the Docs Community 免費文件託管，官方說明對開源專案永久免費；網站會顯示 EthicalAds 廣告",
+    "zh-Hans": "Read the Docs Community 免费文档托管，官方说明对开源项目永久免费；站点会显示 EthicalAds 广告",
+    "en": "Free documentation hosting on Read the Docs Community, stated as free forever for open source; sites show EthicalAds advertising"
+  },
+  "whyItHelps": {
+    "zh-Hant": "每次推送到 Git 儲存庫時自動建置並發佈文件（支援 Sphinx、MkDocs 等），並保留多個版本的文件。",
+    "zh-Hans": "每次推送到 Git 仓库时自动构建并发布文档（支持 Sphinx、MkDocs 等），并保留多个版本的文档。",
+    "en": "Builds and publishes your docs automatically on every push (Sphinx, MkDocs and more), and keeps docs for multiple versions."
+  },
+  "requirements": {
+    "zh-Hant": "僅限託管開源專案的文件；只支援公開 Git 儲存庫；在 app.readthedocs.org 註冊即可使用",
+    "zh-Hans": "仅限托管开源项目的文档；只支持公开 Git 仓库；在 app.readthedocs.org 注册即可使用",
+    "en": "Only for hosting open source documentation; public Git repositories only; sign up at app.readthedocs.org"
+  },
+  "type": "direct_activation",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://about.readthedocs.com/pricing/",
+  "lastVerified": "2026-12-02",
+  "pending": {
+    "zh-Hant": "官方頁面沒有列出 Community 方案的建置次數或資源上限",
+    "zh-Hans": "官方页面没有列出 Community 方案的构建次数或资源上限",
+    "en": "The official page does not list build or resource limits for the Community plan",
+    "link": "https://about.readthedocs.com/choosing-a-platform/"
+  }
+}

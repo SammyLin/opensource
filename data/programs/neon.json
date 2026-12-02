@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "neon",
+  "name": "Neon Open Source Program",
+  "logo": "/logos/neon.svg",
+  "whatYouGet": {
+    "zh-Hant": "透過 GitHub Sponsors 的現金贊助，每月固定金額、為期六個月（Neon 每年投入至少 20 萬美元）；另可選擇最多 5,000 美元 Neon 額度與最多 5,000 美元 Neon AI Gateway 額度",
+    "zh-Hans": "通过 GitHub Sponsors 的现金赞助，每月固定金额、为期六个月（Neon 每年投入至少 20 万美元）；另可选择最多 5,000 美元 Neon 额度与最多 5,000 美元 Neon AI Gateway 额度",
+    "en": "Cash sponsorship via GitHub Sponsors at a fixed monthly amount for a six-month term (Neon commits at least $200,000 a year), plus optional up to $5,000 in Neon credits and up to $5,000 in Neon AI Gateway credits"
+  },
+  "whyItHelps": {
+    "zh-Hant": "提供維護者直接的現金支持，不限定專案要使用 Neon 或 Postgres；額度可用在 Neon 的無伺服器 Postgres 資料庫。",
+    "zh-Hans": "为维护者提供直接的现金支持，不要求项目使用 Neon 或 Postgres；额度可用于 Neon 的无服务器 Postgres 数据库。",
+    "en": "Gives maintainers direct cash support without requiring the project to use Neon or Postgres; credits can be used on Neon's serverless Postgres."
+  },
+  "requirements": {
+    "zh-Hant": "公開的開源儲存庫並採用 OSI 認可授權；持續開發（近期有發佈、提交或議題處理）；儲存庫或維護者已啟用 GitHub Sponsors；填表後審核，會參考熱門程度、獨特性與活躍度；贊助期間需在約定位置放上「Sponsored by Neon」標誌；期滿不自動續約",
+    "zh-Hans": "公开的开源仓库并采用 OSI 认可许可证；持续开发（近期有发布、提交或 Issue 处理）；仓库或维护者已开通 GitHub Sponsors；填表后审核，会参考热门程度、独特性与活跃度；赞助期间需在约定位置展示“Sponsored by Neon”标志；到期不自动续约",
+    "en": "Public open source repository under an OSI-approved license; active development (recent releases, commits or issue triage); GitHub Sponsors enabled for the repository or maintainer; reviewed after applying, considering popularity, uniqueness and activity; display a \"Sponsored by Neon\" logo in one agreed place during the term; does not renew automatically"
+  },
+  "type": "high_bar",
+  "category": [
+    "database"
+  ],
+  "link": "https://neon.com/programs/open-source",
+  "lastVerified": "2026-12-02",
+  "pending": {
+    "zh-Hant": "每月贊助金額在審核時個別決定，官方頁面沒有說明審核所需時間",
+    "zh-Hans": "每月赞助金额在审核时单独确定，官方页面没有说明审核所需时间",
+    "en": "The monthly amount is set per project during review; the official page does not state the review timeline",
+    "link": "https://neon.com/programs/open-source"
+  }
+}
