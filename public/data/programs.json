@@ -54,6 +54,15 @@
         "subcategory": "Continuous Integration & Delivery"
       }
     },
+    "database": {
+      "zh-Hant": "資料庫",
+      "zh-Hans": "数据库",
+      "en": "Database",
+      "cncf": {
+        "category": "App Definition and Development",
+        "subcategory": "Database"
+      }
+    },
     "serverless_hosted": {
       "zh-Hant": "託管平台",
       "zh-Hans": "托管平台",
@@ -567,6 +576,38 @@
       "lastVerified": "2026-11-18"
     },
     {
+      "id": "cypress-cloud",
+      "name": "Cypress Cloud Open Source Plan",
+      "logo": "/logos/cypress.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費升級為 Cypress Cloud OSS 方案：5 位使用者、每月 10 萬筆測試結果、平行執行與負載平衡，以及多項整合",
+        "zh-Hans": "免费升级为 Cypress Cloud OSS 方案：5 个用户、每月 10 万条测试结果、并行执行与负载均衡，以及多项集成",
+        "en": "Free upgrade to the Cypress Cloud OSS plan: 5 users, 100k test results per month, parallelization with load balancing, and integrations"
+      },
+      "whyItHelps": {
+        "zh-Hant": "集中記錄 Cypress 端對端與元件測試的結果、截圖和影片，並把測試分散到多台機器平行跑，縮短 CI 時間。",
+        "zh-Hans": "集中记录 Cypress 端到端与组件测试的结果、截图和视频，并把测试分散到多台机器并行运行，缩短 CI 时间。",
+        "en": "Records Cypress end-to-end and component test results, screenshots and videos in one place, and spreads tests across machines to shorten CI runs."
+      },
+      "requirements": {
+        "zh-Hant": "組織內所有專案都必須：屬於非商業實體、在 Cypress Cloud 設為公開、原始碼公開並採用 OSI 認可授權、已用完 Starter 方案內含的 500 次測試；從 Billing & Usage 頁面的「Apply for an open source plan」送出申請，由 Cypress 團隊審核",
+        "zh-Hans": "组织内所有项目都必须：属于非商业实体、在 Cypress Cloud 设为公开、源代码公开并采用 OSI 认可许可证、已用完 Starter 方案包含的 500 次测试；从 Billing & Usage 页面的“Apply for an open source plan”提交申请，由 Cypress 团队审核",
+        "en": "All projects in the organization must be non-commercial, set to Public in Cypress Cloud, have source code public under an OSI-approved license, and have recorded the 500 tests included with the Starter plan; apply via \"Apply for an open source plan\" on the Billing & Usage page, reviewed by the Cypress team"
+      },
+      "type": "application_required",
+      "category": [
+        "ci_cd"
+      ],
+      "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage",
+      "lastVerified": "2026-12-02",
+      "pending": {
+        "zh-Hant": "官方文件沒有說明 OSS 方案的有效期限與審核所需時間",
+        "zh-Hans": "官方文档没有说明 OSS 方案的有效期限与审核所需时间",
+        "en": "The official docs do not state how long the OSS plan lasts or how long review takes",
+        "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage"
+      }
+    },
+    {
       "id": "datadog",
       "name": "Datadog for Open Source Projects",
       "logo": "/logos/datadog.svg",
@@ -799,6 +840,37 @@
       "lastVerified": "2026-11-18"
     },
     {
+      "id": "greptile",
+      "name": "Greptile for Open Source",
+      "whatYouGet": {
+        "zh-Hant": "免費使用 Greptile 全部功能，包含 AI 程式碼審查、Plus 與 Apex 審查，以及 TREX 執行期測試",
+        "zh-Hans": "免费使用 Greptile 全部功能，包括 AI 代码审查、Plus 与 Apex 审查，以及 TREX 运行时测试",
+        "en": "Free access to all Greptile features, including AI code reviews, Plus and Apex reviews, and TREX runtime testing"
+      },
+      "whyItHelps": {
+        "zh-Hant": "在 Pull Request 上自動留下 AI 審查意見，依整個程式碼庫的脈絡找出錯誤，減輕維護者審查外部貢獻的負擔。",
+        "zh-Hans": "在 Pull Request 上自动留下 AI 审查意见，结合整个代码库的上下文找出错误，减轻维护者审查外部贡献的负担。",
+        "en": "Leaves AI review comments on pull requests using context from the whole codebase, reducing the load of reviewing outside contributions."
+      },
+      "requirements": {
+        "zh-Hant": "公開的 GitHub 或 GitLab 儲存庫，至少 50 顆星；採用 OSI 認可授權；屬於社群專案、不是商業產品的一部分；由儲存庫擁有者或有安裝 App 權限的管理員送出申請並完成設定",
+        "zh-Hans": "公开的 GitHub 或 GitLab 仓库，至少 50 个 Star；采用 OSI 认可许可证；属于社区项目、不是商业产品的一部分；由仓库所有者或有安装 App 权限的管理员提交申请并完成配置",
+        "en": "Public GitHub or GitLab repository with at least 50 stars; OSI-approved license; community project that is not part of a commercial product; the repository owner or an admin who can install apps submits the application and completes setup"
+      },
+      "type": "application_required",
+      "category": [
+        "ai_agent"
+      ],
+      "link": "https://www.greptile.com/open-source",
+      "lastVerified": "2026-12-02",
+      "pending": {
+        "zh-Hant": "官方頁面沒有說明是否人工審核、審核時間，以及審查次數或期限上限",
+        "zh-Hans": "官方页面没有说明是否人工审核、审核时间，以及审查次数或期限上限",
+        "en": "The official page does not say whether applications are reviewed manually, how long it takes, or any review quota or time limit",
+        "link": "https://www.greptile.com/open-source"
+      }
+    },
+    {
       "id": "jetbrains",
       "name": "JetBrains Open Source License",
       "logo": "/logos/jetbrains.svg",
@@ -882,6 +954,38 @@
       }
     },
     {
+      "id": "neon",
+      "name": "Neon Open Source Program",
+      "logo": "/logos/neon.svg",
+      "whatYouGet": {
+        "zh-Hant": "透過 GitHub Sponsors 的現金贊助，每月固定金額、為期六個月（Neon 每年投入至少 20 萬美元）；另可選擇最多 5,000 美元 Neon 額度與最多 5,000 美元 Neon AI Gateway 額度",
+        "zh-Hans": "通过 GitHub Sponsors 的现金赞助，每月固定金额、为期六个月（Neon 每年投入至少 20 万美元）；另可选择最多 5,000 美元 Neon 额度与最多 5,000 美元 Neon AI Gateway 额度",
+        "en": "Cash sponsorship via GitHub Sponsors at a fixed monthly amount for a six-month term (Neon commits at least $200,000 a year), plus optional up to $5,000 in Neon credits and up to $5,000 in Neon AI Gateway credits"
+      },
+      "whyItHelps": {
+        "zh-Hant": "提供維護者直接的現金支持，不限定專案要使用 Neon 或 Postgres；額度可用在 Neon 的無伺服器 Postgres 資料庫。",
+        "zh-Hans": "为维护者提供直接的现金支持，不要求项目使用 Neon 或 Postgres；额度可用于 Neon 的无服务器 Postgres 数据库。",
+        "en": "Gives maintainers direct cash support without requiring the project to use Neon or Postgres; credits can be used on Neon's serverless Postgres."
+      },
+      "requirements": {
+        "zh-Hant": "公開的開源儲存庫並採用 OSI 認可授權；持續開發（近期有發佈、提交或議題處理）；儲存庫或維護者已啟用 GitHub Sponsors；填表後審核，會參考熱門程度、獨特性與活躍度；贊助期間需在約定位置放上「Sponsored by Neon」標誌；期滿不自動續約",
+        "zh-Hans": "公开的开源仓库并采用 OSI 认可许可证；持续开发（近期有发布、提交或 Issue 处理）；仓库或维护者已开通 GitHub Sponsors；填表后审核，会参考热门程度、独特性与活跃度；赞助期间需在约定位置展示“Sponsored by Neon”标志；到期不自动续约",
+        "en": "Public open source repository under an OSI-approved license; active development (recent releases, commits or issue triage); GitHub Sponsors enabled for the repository or maintainer; reviewed after applying, considering popularity, uniqueness and activity; display a \"Sponsored by Neon\" logo in one agreed place during the term; does not renew automatically"
+      },
+      "type": "high_bar",
+      "category": [
+        "database"
+      ],
+      "link": "https://neon.com/programs/open-source",
+      "lastVerified": "2026-12-02",
+      "pending": {
+        "zh-Hant": "每月贊助金額在審核時個別決定，官方頁面沒有說明審核所需時間",
+        "zh-Hans": "每月赞助金额在审核时单独确定，官方页面没有说明审核所需时间",
+        "en": "The monthly amount is set per project during review; the official page does not state the review timeline",
+        "link": "https://neon.com/programs/open-source"
+      }
+    },
+    {
       "id": "netlify",
       "name": "Netlify Open Source Plan",
       "logo": "/logos/netlify.svg",
@@ -931,6 +1035,38 @@
       ],
       "link": "https://developers.openai.com/community/codex-for-oss",
       "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "read-the-docs",
+      "name": "Read the Docs Community",
+      "logo": "/logos/readthedocs.svg",
+      "whatYouGet": {
+        "zh-Hant": "Read the Docs Community 免費文件託管，官方說明對開源專案永久免費；網站會顯示 EthicalAds 廣告",
+        "zh-Hans": "Read the Docs Community 免费文档托管，官方说明对开源项目永久免费；站点会显示 EthicalAds 广告",
+        "en": "Free documentation hosting on Read the Docs Community, stated as free forever for open source; sites show EthicalAds advertising"
+      },
+      "whyItHelps": {
+        "zh-Hant": "每次推送到 Git 儲存庫時自動建置並發佈文件（支援 Sphinx、MkDocs 等），並保留多個版本的文件。",
+        "zh-Hans": "每次推送到 Git 仓库时自动构建并发布文档（支持 Sphinx、MkDocs 等），并保留多个版本的文档。",
+        "en": "Builds and publishes your docs automatically on every push (Sphinx, MkDocs and more), and keeps docs for multiple versions."
+      },
+      "requirements": {
+        "zh-Hant": "僅限託管開源專案的文件；只支援公開 Git 儲存庫；在 app.readthedocs.org 註冊即可使用",
+        "zh-Hans": "仅限托管开源项目的文档；只支持公开 Git 仓库；在 app.readthedocs.org 注册即可使用",
+        "en": "Only for hosting open source documentation; public Git repositories only; sign up at app.readthedocs.org"
+      },
+      "type": "direct_activation",
+      "category": [
+        "docs_localization"
+      ],
+      "link": "https://about.readthedocs.com/pricing/",
+      "lastVerified": "2026-12-02",
+      "pending": {
+        "zh-Hant": "官方頁面沒有列出 Community 方案的建置次數或資源上限",
+        "zh-Hans": "官方页面没有列出 Community 方案的构建次数或资源上限",
+        "en": "The official page does not list build or resource limits for the Community plan",
+        "link": "https://about.readthedocs.com/choosing-a-platform/"
+      }
     },
     {
       "id": "saucelabs",
@@ -983,6 +1119,37 @@
       ],
       "link": "https://sentry.io/for/open-source/",
       "lastVerified": "2026-11-18"
+    },
+    {
+      "id": "signpath",
+      "name": "SignPath Foundation",
+      "whatYouGet": {
+        "zh-Hant": "免費的程式碼簽章服務：以 SignPath Foundation 名義簽發的憑證，私鑰保存在 SignPath.io 的 HSM，整合進自動化建置流程",
+        "zh-Hans": "免费的代码签名服务：以 SignPath Foundation 名义签发的证书，私钥保存在 SignPath.io 的 HSM，集成到自动化构建流程",
+        "en": "Free code signing: a certificate issued to SignPath Foundation, with the private key held in SignPath.io's HSM and signing integrated into your automated build"
+      },
+      "whyItHelps": {
+        "zh-Hant": "讓發佈的 Windows 執行檔等二進位檔帶有可信任的數位簽章，減少使用者下載時遇到的安全警告，也能確認檔案沒被竄改。",
+        "zh-Hans": "让发布的 Windows 可执行文件等二进制文件带有可信的数字签名，减少用户下载时遇到的安全警告，也能确认文件未被篡改。",
+        "en": "Gives released binaries such as Windows executables a trusted signature, reducing security warnings for users and showing files have not been tampered with."
+      },
+      "requirements": {
+        "zh-Hant": "所有元件採用 OSI 認可授權，不得有商業雙授權或專有程式碼；專案持續維護且已以要簽章的形式發佈；不得是惡意軟體或駭客工具；所有成員啟用 MFA；設定作者、審查者、核准者角色，每次簽章都要人工核准；首頁與下載頁需放上程式碼簽章政策；SignPath 保留接受與否的決定權",
+        "zh-Hans": "所有组件采用 OSI 认可许可证，不得有商业双许可或专有代码；项目持续维护且已以待签名的形式发布；不得是恶意软件或黑客工具；所有成员启用 MFA；设置作者、审查者、批准者角色，每次签名都需人工批准；首页与下载页需放上代码签名政策；SignPath 保留是否接受的决定权",
+        "en": "OSI-approved license for all components, with no commercial dual-licensing or proprietary code; actively maintained and already released in the form to be signed; no malware or hacking tools; MFA for all team members; defined author, reviewer and approver roles with manual approval of every signing request; a code signing policy on the home and download pages; SignPath decides whether to accept a project"
+      },
+      "type": "high_bar",
+      "category": [
+        "security_compliance"
+      ],
+      "link": "https://signpath.org/",
+      "lastVerified": "2026-12-02",
+      "pending": {
+        "zh-Hant": "官方頁面沒有說明簽章次數上限、審核所需時間與續約條件",
+        "zh-Hans": "官方页面没有说明签名次数上限、审核所需时间与续约条件",
+        "en": "The official pages do not state signing limits, review timeline or renewal terms",
+        "link": "https://signpath.org/terms"
+      }
     },
     {
       "id": "snyk",
