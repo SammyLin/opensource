@@ -54,6 +54,15 @@
       "subcategory": "Continuous Integration & Delivery"
     }
   },
+  "database": {
+    "zh-Hant": "資料庫",
+    "zh-Hans": "数据库",
+    "en": "Database",
+    "cncf": {
+      "category": "App Definition and Development",
+      "subcategory": "Database"
+    }
+  },
   "serverless_hosted": {
     "zh-Hant": "託管平台",
     "zh-Hans": "托管平台",

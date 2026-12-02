@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "cypress-cloud",
+  "name": "Cypress Cloud Open Source Plan",
+  "logo": "/logos/cypress.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費升級為 Cypress Cloud OSS 方案：5 位使用者、每月 10 萬筆測試結果、平行執行與負載平衡，以及多項整合",
+    "zh-Hans": "免费升级为 Cypress Cloud OSS 方案：5 个用户、每月 10 万条测试结果、并行执行与负载均衡，以及多项集成",
+    "en": "Free upgrade to the Cypress Cloud OSS plan: 5 users, 100k test results per month, parallelization with load balancing, and integrations"
+  },
+  "whyItHelps": {
+    "zh-Hant": "集中記錄 Cypress 端對端與元件測試的結果、截圖和影片，並把測試分散到多台機器平行跑，縮短 CI 時間。",
+    "zh-Hans": "集中记录 Cypress 端到端与组件测试的结果、截图和视频，并把测试分散到多台机器并行运行，缩短 CI 时间。",
+    "en": "Records Cypress end-to-end and component test results, screenshots and videos in one place, and spreads tests across machines to shorten CI runs."
+  },
+  "requirements": {
+    "zh-Hant": "組織內所有專案都必須：屬於非商業實體、在 Cypress Cloud 設為公開、原始碼公開並採用 OSI 認可授權、已用完 Starter 方案內含的 500 次測試；從 Billing & Usage 頁面的「Apply for an open source plan」送出申請，由 Cypress 團隊審核",
+    "zh-Hans": "组织内所有项目都必须：属于非商业实体、在 Cypress Cloud 设为公开、源代码公开并采用 OSI 认可许可证、已用完 Starter 方案包含的 500 次测试；从 Billing & Usage 页面的“Apply for an open source plan”提交申请，由 Cypress 团队审核",
+    "en": "All projects in the organization must be non-commercial, set to Public in Cypress Cloud, have source code public under an OSI-approved license, and have recorded the 500 tests included with the Starter plan; apply via \"Apply for an open source plan\" on the Billing & Usage page, reviewed by the Cypress team"
+  },
+  "type": "application_required",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage",
+  "lastVerified": "2026-12-02",
+  "pending": {
+    "zh-Hant": "官方文件沒有說明 OSS 方案的有效期限與審核所需時間",
+    "zh-Hans": "官方文档没有说明 OSS 方案的有效期限与审核所需时间",
+    "en": "The official docs do not state how long the OSS plan lasts or how long review takes",
+    "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage"
+  }
+}

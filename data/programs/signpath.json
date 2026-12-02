@@ -1,0 +1,32 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "signpath",
+  "name": "SignPath Foundation",
+  "whatYouGet": {
+    "zh-Hant": "免費的程式碼簽章服務：以 SignPath Foundation 名義簽發的憑證，私鑰保存在 SignPath.io 的 HSM，整合進自動化建置流程",
+    "zh-Hans": "免费的代码签名服务：以 SignPath Foundation 名义签发的证书，私钥保存在 SignPath.io 的 HSM，集成到自动化构建流程",
+    "en": "Free code signing: a certificate issued to SignPath Foundation, with the private key held in SignPath.io's HSM and signing integrated into your automated build"
+  },
+  "whyItHelps": {
+    "zh-Hant": "讓發佈的 Windows 執行檔等二進位檔帶有可信任的數位簽章，減少使用者下載時遇到的安全警告，也能確認檔案沒被竄改。",
+    "zh-Hans": "让发布的 Windows 可执行文件等二进制文件带有可信的数字签名，减少用户下载时遇到的安全警告，也能确认文件未被篡改。",
+    "en": "Gives released binaries such as Windows executables a trusted signature, reducing security warnings for users and showing files have not been tampered with."
+  },
+  "requirements": {
+    "zh-Hant": "所有元件採用 OSI 認可授權，不得有商業雙授權或專有程式碼；專案持續維護且已以要簽章的形式發佈；不得是惡意軟體或駭客工具；所有成員啟用 MFA；設定作者、審查者、核准者角色，每次簽章都要人工核准；首頁與下載頁需放上程式碼簽章政策；SignPath 保留接受與否的決定權",
+    "zh-Hans": "所有组件采用 OSI 认可许可证，不得有商业双许可或专有代码；项目持续维护且已以待签名的形式发布；不得是恶意软件或黑客工具；所有成员启用 MFA；设置作者、审查者、批准者角色，每次签名都需人工批准；首页与下载页需放上代码签名政策；SignPath 保留是否接受的决定权",
+    "en": "OSI-approved license for all components, with no commercial dual-licensing or proprietary code; actively maintained and already released in the form to be signed; no malware or hacking tools; MFA for all team members; defined author, reviewer and approver roles with manual approval of every signing request; a code signing policy on the home and download pages; SignPath decides whether to accept a project"
+  },
+  "type": "high_bar",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://signpath.org/",
+  "lastVerified": "2026-12-02",
+  "pending": {
+    "zh-Hant": "官方頁面沒有說明簽章次數上限、審核所需時間與續約條件",
+    "zh-Hans": "官方页面没有说明签名次数上限、审核所需时间与续约条件",
+    "en": "The official pages do not state signing limits, review timeline or renewal terms",
+    "link": "https://signpath.org/terms"
+  }
+}

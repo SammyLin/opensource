@@ -1,0 +1,32 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "greptile",
+  "name": "Greptile for Open Source",
+  "whatYouGet": {
+    "zh-Hant": "免費使用 Greptile 全部功能，包含 AI 程式碼審查、Plus 與 Apex 審查，以及 TREX 執行期測試",
+    "zh-Hans": "免费使用 Greptile 全部功能，包括 AI 代码审查、Plus 与 Apex 审查，以及 TREX 运行时测试",
+    "en": "Free access to all Greptile features, including AI code reviews, Plus and Apex reviews, and TREX runtime testing"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 Pull Request 上自動留下 AI 審查意見，依整個程式碼庫的脈絡找出錯誤，減輕維護者審查外部貢獻的負擔。",
+    "zh-Hans": "在 Pull Request 上自动留下 AI 审查意见，结合整个代码库的上下文找出错误，减轻维护者审查外部贡献的负担。",
+    "en": "Leaves AI review comments on pull requests using context from the whole codebase, reducing the load of reviewing outside contributions."
+  },
+  "requirements": {
+    "zh-Hant": "公開的 GitHub 或 GitLab 儲存庫，至少 50 顆星；採用 OSI 認可授權；屬於社群專案、不是商業產品的一部分；由儲存庫擁有者或有安裝 App 權限的管理員送出申請並完成設定",
+    "zh-Hans": "公开的 GitHub 或 GitLab 仓库，至少 50 个 Star；采用 OSI 认可许可证；属于社区项目、不是商业产品的一部分；由仓库所有者或有安装 App 权限的管理员提交申请并完成配置",
+    "en": "Public GitHub or GitLab repository with at least 50 stars; OSI-approved license; community project that is not part of a commercial product; the repository owner or an admin who can install apps submits the application and completes setup"
+  },
+  "type": "application_required",
+  "category": [
+    "ai_agent"
+  ],
+  "link": "https://www.greptile.com/open-source",
+  "lastVerified": "2026-12-02",
+  "pending": {
+    "zh-Hant": "官方頁面沒有說明是否人工審核、審核時間，以及審查次數或期限上限",
+    "zh-Hans": "官方页面没有说明是否人工审核、审核时间，以及审查次数或期限上限",
+    "en": "The official page does not say whether applications are reviewed manually, how long it takes, or any review quota or time limit",
+    "link": "https://www.greptile.com/open-source"
+  }
+}
