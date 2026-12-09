@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "buildkite",
+  "name": "Buildkite for Open Source",
+  "logo": "/logos/buildkite.svg",
+  "whatYouGet": {
+    "zh-Hant": "Buildkite 為開源專案提供特別定價，確認後由 Buildkite 為帳號開通",
+    "zh-Hans": "Buildkite 为开源项目提供特别定价，确认后由 Buildkite 为账号开通",
+    "en": "Special pricing for open source projects, enabled on your account by Buildkite after confirmation"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在自己的機器或雲端上執行 CI/CD 管線，可公開建置頁面讓貢獻者查看結果，Bazel、Rails 等大型開源專案都在使用。",
+    "zh-Hans": "在自己的机器或云端上运行 CI/CD 流水线，可公开构建页面让贡献者查看结果，Bazel、Rails 等大型开源项目都在使用。",
+    "en": "Runs CI/CD pipelines on your own or hosted agents with public build pages for contributors; used by large open source projects such as Bazel and Rails."
+  },
+  "requirements": {
+    "zh-Hant": "專案須為開源；聯絡 Buildkite 確認後開通",
+    "zh-Hans": "项目须为开源；联系 Buildkite 确认后开通",
+    "en": "The project must be open source; contact Buildkite to confirm and have it enabled"
+  },
+  "type": "application_required",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://buildkite.com/pricing/",
+  "lastVerified": "2026-12-09",
+  "pending": {
+    "zh-Hant": "官方頁面未公開開源定價的內容與額度，也沒有列出授權等其他條件",
+    "zh-Hans": "官方页面未公开开源定价的内容与额度，也没有列出许可证等其他条件",
+    "en": "The official page does not publish the open source pricing details, limits or any further criteria such as license",
+    "link": "https://buildkite.com/about/contact/"
+  }
+}

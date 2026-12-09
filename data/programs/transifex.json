@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "transifex",
+  "name": "Transifex Open Source Program",
+  "logo": "/logos/transifex.svg",
+  "whatYouGet": {
+    "zh-Hant": "符合條件的開源專案免費使用 Transifex 翻譯管理平台，開源專案的字數不計入方案的字數上限（Transifex Live 不適用）",
+    "zh-Hans": "符合条件的开源项目免费使用 Transifex 翻译管理平台，开源项目的字数不计入套餐的字数上限（Transifex Live 不适用）",
+    "en": "Free use of the Transifex localization platform for qualifying open source projects; their words do not count toward plan word limits (Transifex Live is not included)"
+  },
+  "whyItHelps": {
+    "zh-Hant": "集中管理介面字串和文件的翻譯，讓社群志工在網頁上協作翻譯，譯文再同步回儲存庫。",
+    "zh-Hans": "集中管理界面字符串和文档的翻译，让社区志愿者在网页上协作翻译，译文再同步回仓库。",
+    "en": "Centralizes translation of UI strings and docs so community volunteers can translate in the browser and sync the results back to the repository."
+  },
+  "requirements": {
+    "zh-Hant": "原始碼公開、採 OSI 認可授權，儲存庫內要有 LICENSE 檔；專案沒有資金、營收或商業化模式。由組織管理員在 Transifex 建立以檔案為主的專案，在設定中取消「Private project」，勾選「My project is a non-commercial Open Source project」並填入儲存庫網址",
+    "zh-Hans": "源代码公开、采用 OSI 认可的许可证，仓库内要有 LICENSE 文件；项目没有资金、营收或商业化模式。由组织管理员在 Transifex 创建基于文件的项目，在设置中取消「Private project」，勾选「My project is a non-commercial Open Source project」并填写仓库地址",
+    "en": "Public source code under an OSI-approved license with a LICENSE file in the repository; the project has no funding, revenue or commercialization model. An organization administrator creates a file-based project, unchecks \"Private project\" and selects \"My project is a non-commercial Open Source project\" with the repository URL"
+  },
+  "type": "direct_activation",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://help.transifex.com/en/articles/6236788-open-source-projects",
+  "lastVerified": "2026-12-09"
+}
