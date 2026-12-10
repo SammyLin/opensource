@@ -58,11 +58,10 @@ programs.forEach((p, i) => {
             errors.push(`${id}: unknown category '${c}' (add it to 'categories' first; known: ${Object.keys(categories).join(', ')})`));
     }
     if (!/^https?:\/\/.+/.test(p.link || '')) errors.push(`${id}: invalid 'link'`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.lastVerified || '') || isNaN(Date.parse(p.lastVerified))) {
-        errors.push(`${id}: 'lastVerified' must be a valid YYYY-MM-DD date`);
-    }
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.added || '') || isNaN(Date.parse(p.added))) {
-        errors.push(`${id}: 'added' must be a valid YYYY-MM-DD date`);
+    for (const field of ['lastVerified', 'added']) {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(p[field] || '') || isNaN(Date.parse(p[field]))) {
+            errors.push(`${id}: '${field}' must be a valid YYYY-MM-DD date`);
+        }
     }
     if (p.pending !== undefined) {
         checkI18n(p.pending, `${id}.pending`);
