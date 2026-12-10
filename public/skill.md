@@ -22,6 +22,7 @@ Fetch `https://opensource.3mi.ai/data/programs.json`. It has:
     - `high_bar`: selective
   - `category`: ids from `categories`
   - `lastVerified` (YYYY-MM-DD)
+  - `added` (YYYY-MM-DD): when the program was listed
   - `pending.en` (optional): terms that are not yet confirmed
 - `categories`: category id → name (`en`)
 

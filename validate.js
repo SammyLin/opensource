@@ -61,6 +61,9 @@ programs.forEach((p, i) => {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(p.lastVerified || '') || isNaN(Date.parse(p.lastVerified))) {
         errors.push(`${id}: 'lastVerified' must be a valid YYYY-MM-DD date`);
     }
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.added || '') || isNaN(Date.parse(p.added))) {
+        errors.push(`${id}: 'added' must be a valid YYYY-MM-DD date`);
+    }
     if (p.pending !== undefined) {
         checkI18n(p.pending, `${id}.pending`);
         if (p.pending && p.pending.link !== undefined && !/^https?:\/\/.+/.test(p.pending.link)) {

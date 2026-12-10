@@ -24,6 +24,7 @@
   ],
   "link": "https://red.anthropic.com/oss-scanner/",
   "lastVerified": "2026-11-24",
+  "added": "2026-11-24",
   "pending": {
     "zh-Hant": "後續掃描頻率未公開，官方說明會依排程中的專案數量與使用程度而定",
     "zh-Hans": "后续扫描频率未公开，官方说明会根据队列中的项目数量和使用程度而定",
