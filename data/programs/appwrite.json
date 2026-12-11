@@ -24,6 +24,7 @@
   ],
   "link": "https://appwrite.io/docs/advanced/billing/oss",
   "lastVerified": "2026-11-25",
+  "added": "2026-11-25",
   "pending": {
     "zh-Hant": "官方頁面提到另有「Appwrite 的標準」但未列出細節；計畫沒有固定結束日，每年檢視一次",
     "zh-Hans": "官方页面提到另有「Appwrite 的标准」但未列出细节；计划没有固定结束日期，每年审查一次",

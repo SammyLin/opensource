@@ -46,6 +46,7 @@ cd opensource
   "category": ["至少選擇一個類別"],
   "link": "https://官方來源連結",
   "lastVerified": "YYYY-MM-DD",
+  "added": "YYYY-MM-DD",
   "pending": {
     "zh-Hant": "待確認",
     "zh-Hans": "待确认",
@@ -87,6 +88,7 @@ cd opensource
   - `docs_localization` - 文件與在地化（CNCF 未涵蓋，不填 `cncf`）
 - **link**: 申請／開通頁面（必填），網站的「前往申請」按鈕會連到這裡
 - **lastVerified**: 最後驗證日期，格式 YYYY-MM-DD（如 2026-11-18）
+- **added**: 收錄日期，格式 YYYY-MM-DD，新增時填當天；網站依此把新方案排在最前面
 - **pending**（選填）：尚未確認的說明，需含 `zh-Hant` / `zh-Hans` / `en`；可選 `link` 指向官方來源
 
 #### 3. 執行驗證
@@ -172,6 +174,7 @@ cd opensource
   "category": ["至少选择一个类别"],
   "link": "https://官方来源链接",
   "lastVerified": "YYYY-MM-DD",
+  "added": "YYYY-MM-DD",
   "pending": {
     "zh-Hant": "待確認",
     "zh-Hans": "待确认",
@@ -213,6 +216,7 @@ cd opensource
   - `docs_localization` - 文档与本地化（CNCF 未涵盖，不填 `cncf`）
 - **link**: 申请／开通页面（必填），网站的「前往申请」按钮会链接到这里
 - **lastVerified**: 最后验证日期，格式 YYYY-MM-DD（如 2026-11-18）
+- **added**: 收录日期，格式 YYYY-MM-DD，新增时填当天；网站依此把新方案排在最前面
 - **pending**（选填）：尚未确认的说明，需含 `zh-Hant` / `zh-Hans` / `en`；可选 `link` 指向官方来源
 
 #### 3. 运行验证
@@ -298,6 +302,7 @@ Each program is its own JSON file named after its `id` (e.g. `data/programs/sent
   "category": ["at least one category"],
   "link": "https://official-source-link",
   "lastVerified": "YYYY-MM-DD",
+  "added": "YYYY-MM-DD",
   "pending": {
     "zh-Hant": "待確認",
     "zh-Hans": "待确认",
@@ -339,6 +344,7 @@ Each program is its own JSON file named after its `id` (e.g. `data/programs/sent
   - `docs_localization` - Docs & Localization (not covered by CNCF; omit `cncf`)
 - **link**: Official source link (required)
 - **lastVerified**: Last verified date in YYYY-MM-DD format (e.g., 2026-11-18)
+- **added**: Date the program was listed, YYYY-MM-DD; set it to today when adding. The site shows the newest first
 - **pending** (optional): Unconfirmed note with `zh-Hant` / `zh-Hans` / `en`; optional `link` to the official source
 
 #### 3. Run Validation

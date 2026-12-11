@@ -4,6 +4,7 @@ const path = require('path');
 const { loadData } = require('./lib/data');
 
 const TYPES = ['direct_activation', 'application_required', 'high_bar'];
+const isDate = v => /^\d{4}-\d{2}-\d{2}$/.test(v || '') && !isNaN(Date.parse(v));
 const LANGS = ['zh-Hant', 'zh-Hans', 'en'];
 const errors = [];
 
@@ -58,9 +59,8 @@ programs.forEach((p, i) => {
             errors.push(`${id}: unknown category '${c}' (add it to 'categories' first; known: ${Object.keys(categories).join(', ')})`));
     }
     if (!/^https?:\/\/.+/.test(p.link || '')) errors.push(`${id}: invalid 'link'`);
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(p.lastVerified || '') || isNaN(Date.parse(p.lastVerified))) {
-        errors.push(`${id}: 'lastVerified' must be a valid YYYY-MM-DD date`);
-    }
+    if (!isDate(p.lastVerified)) errors.push(`${id}: 'lastVerified' must be a valid YYYY-MM-DD date`);
+    if (!isDate(p.added)) errors.push(`${id}: 'added' must be a valid YYYY-MM-DD date`);
     if (p.pending !== undefined) {
         checkI18n(p.pending, `${id}.pending`);
         if (p.pending && p.pending.link !== undefined && !/^https?:\/\/.+/.test(p.pending.link)) {

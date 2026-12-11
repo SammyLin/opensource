@@ -24,6 +24,7 @@
   ],
   "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage",
   "lastVerified": "2026-12-02",
+  "added": "2026-12-02",
   "pending": {
     "zh-Hant": "官方文件沒有說明 OSS 方案的有效期限與審核所需時間",
     "zh-Hans": "官方文档没有说明 OSS 方案的有效期限与审核所需时间",

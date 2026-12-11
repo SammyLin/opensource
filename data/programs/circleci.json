@@ -24,6 +24,7 @@
   ],
   "link": "https://circleci.com/open-source/",
   "lastVerified": "2026-11-24",
+  "added": "2026-11-24",
   "pending": {
     "zh-Hant": "產品頁寫 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文件只列 Linux 與 macOS，Arm、Docker、Windows 是否適用待確認",
     "zh-Hans": "产品页写 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文档只列 Linux 和 macOS，Arm、Docker、Windows 是否适用待确认",
