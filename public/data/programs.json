@@ -125,7 +125,8 @@
         "key_management"
       ],
       "link": "https://github.com/1Password/for-open-source",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "algolia-docsearch",
@@ -151,7 +152,8 @@
         "docs_localization"
       ],
       "link": "https://docsearch.algolia.com/docs/who-can-apply/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "anthropic-oss-scanner",
@@ -178,6 +180,7 @@
       ],
       "link": "https://red.anthropic.com/oss-scanner/",
       "lastVerified": "2026-11-24",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "後續掃描頻率未公開，官方說明會依排程中的專案數量與使用程度而定",
         "zh-Hans": "后续扫描频率未公开，官方说明会根据队列中的项目数量和使用程度而定",
@@ -210,6 +213,7 @@
       ],
       "link": "https://appwrite.io/docs/advanced/billing/oss",
       "lastVerified": "2026-11-25",
+      "added": "2026-11-25",
       "pending": {
         "zh-Hant": "官方頁面提到另有「Appwrite 的標準」但未列出細節；計畫沒有固定結束日，每年檢視一次",
         "zh-Hans": "官方页面提到另有「Appwrite 的标准」但未列出细节；计划没有固定结束日期，每年审查一次",
@@ -241,7 +245,8 @@
         "collaboration"
       ],
       "link": "https://www.atlassian.com/software/views/open-source-license-request",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "aws",
@@ -266,7 +271,8 @@
         "serverless_hosted"
       ],
       "link": "https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "blacksmith",
@@ -292,6 +298,7 @@
       ],
       "link": "https://blacksmith.sh/pricing",
       "lastVerified": "2026-11-24",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "開源專案實際取得的分鐘數、折扣或期限未公開",
         "zh-Hans": "开源项目实际获得的分钟数、折扣或期限未公开",
@@ -323,6 +330,7 @@
       ],
       "link": "https://www.browserstack.com/open-source",
       "lastVerified": "2026-11-18",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "開源方案已從價格頁移除，請以官方開源頁面為準",
         "zh-Hans": "开源方案已从价格页移除，请以官方开源页面为准",
@@ -355,6 +363,7 @@
       ],
       "link": "https://circleci.com/open-source/",
       "lastVerified": "2026-11-24",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "產品頁寫 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文件只列 Linux 與 macOS，Arm、Docker、Windows 是否適用待確認",
         "zh-Hans": "产品页写 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文档只列 Linux 和 macOS，Arm、Docker、Windows 是否适用待确认",
@@ -386,7 +395,8 @@
         "ai_agent"
       ],
       "link": "https://claude.com/contact-sales/claude-for-oss",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "cloudflare",
@@ -412,7 +422,8 @@
         "serverless_hosted"
       ],
       "link": "https://www.cloudflare.com/lp/project-alexandria/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "cloudsmith",
@@ -438,7 +449,8 @@
         "container_registry"
       ],
       "link": "https://docs.cloudsmith.com/open-source-hosting-policy",
-      "lastVerified": "2026-11-24"
+      "lastVerified": "2026-11-24",
+      "added": "2026-11-24"
     },
     {
       "id": "codacy",
@@ -464,7 +476,8 @@
         "security_compliance"
       ],
       "link": "https://codacy.com/pricing",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "codecov",
@@ -490,7 +503,8 @@
         "ci_cd"
       ],
       "link": "https://about.codecov.io/for/open-source/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "coderabbit",
@@ -516,7 +530,8 @@
         "ai_agent"
       ],
       "link": "https://kb.coderabbit.ai/articles/8856795235-how-do-i-activate-coderabbit-pro-for-my-open-source-project",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "codspeed",
@@ -542,6 +557,7 @@
       ],
       "link": "https://codspeed.io/pricing",
       "lastVerified": "2026-11-24",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "官方如何認定「開源專案」（公開儲存庫或特定授權）未能從官方頁面確認",
         "zh-Hans": "官方如何认定“开源项目”（公开仓库或特定许可证）未能从官方页面确认",
@@ -573,7 +589,8 @@
         "docs_localization"
       ],
       "link": "https://crowdin.com/product/for-open-source",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "cypress-cloud",
@@ -600,6 +617,7 @@
       ],
       "link": "https://docs.cypress.io/cloud/account-management/billing-and-usage",
       "lastVerified": "2026-12-02",
+      "added": "2026-12-02",
       "pending": {
         "zh-Hant": "官方文件沒有說明 OSS 方案的有效期限與審核所需時間",
         "zh-Hans": "官方文档没有说明 OSS 方案的有效期限与审核所需时间",
@@ -631,7 +649,8 @@
         "observability"
       ],
       "link": "https://www.datadoghq.com/partner/open-source/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "deepsource",
@@ -656,7 +675,8 @@
         "security_compliance"
       ],
       "link": "https://deepsource.com/docs/platform/reference/billing",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "docker",
@@ -682,7 +702,8 @@
         "container_registry"
       ],
       "link": "https://www.docker.com/community/open-source/application/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "fastly",
@@ -708,7 +729,8 @@
         "serverless_hosted"
       ],
       "link": "https://www.fastly.com/forward",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "gitbook",
@@ -734,7 +756,8 @@
         "docs_localization"
       ],
       "link": "https://gitbook.com/docs/account-and-billing/plans/community",
-      "lastVerified": "2026-11-25"
+      "lastVerified": "2026-11-25",
+      "added": "2026-11-25"
     },
     {
       "id": "gitguardian",
@@ -759,7 +782,8 @@
         "security_compliance"
       ],
       "link": "https://www.gitguardian.com/pricing",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "github-copilot",
@@ -785,7 +809,8 @@
         "ai_agent"
       ],
       "link": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-teachers-and-os-maintainers",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "gitlab",
@@ -811,7 +836,8 @@
         "ci_cd"
       ],
       "link": "https://about.gitlab.com/solutions/open-source/join/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "gradle-develocity",
@@ -837,7 +863,8 @@
         "observability"
       ],
       "link": "https://gradle.com/oss-sponsored-by-develocity/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "greptile",
@@ -863,6 +890,7 @@
       ],
       "link": "https://www.greptile.com/open-source",
       "lastVerified": "2026-12-02",
+      "added": "2026-12-02",
       "pending": {
         "zh-Hant": "官方頁面沒有說明是否人工審核、審核時間，以及審查次數或期限上限",
         "zh-Hans": "官方页面没有说明是否人工审核、审核时间，以及审查次数或期限上限",
@@ -894,7 +922,8 @@
         "app_definition_image_build"
       ],
       "link": "https://www.jetbrains.com/shop/eform/opensource?product=ALL",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "mergify",
@@ -919,7 +948,8 @@
         "ci_cd"
       ],
       "link": "https://mergify.com/pricing",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "mintlify",
@@ -946,6 +976,7 @@
       ],
       "link": "https://www.mintlify.com/oss-program",
       "lastVerified": "2026-11-25",
+      "added": "2026-11-25",
       "pending": {
         "zh-Hant": "官方頁面沒有說明審核流程與所需時間",
         "zh-Hans": "官方页面没有说明审核流程与所需时间",
@@ -978,6 +1009,7 @@
       ],
       "link": "https://neon.com/programs/open-source",
       "lastVerified": "2026-12-02",
+      "added": "2026-12-02",
       "pending": {
         "zh-Hant": "每月贊助金額在審核時個別決定，官方頁面沒有說明審核所需時間",
         "zh-Hans": "每月赞助金额在审核时单独确定，官方页面没有说明审核所需时间",
@@ -1009,7 +1041,8 @@
         "serverless_hosted"
       ],
       "link": "https://www.netlify.com/legal/open-source-policy/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "openai-codex",
@@ -1034,7 +1067,8 @@
         "ai_agent"
       ],
       "link": "https://developers.openai.com/community/codex-for-oss",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "read-the-docs",
@@ -1061,6 +1095,7 @@
       ],
       "link": "https://about.readthedocs.com/pricing/",
       "lastVerified": "2026-12-02",
+      "added": "2026-12-02",
       "pending": {
         "zh-Hant": "官方頁面沒有列出 Community 方案的建置次數或資源上限",
         "zh-Hans": "官方页面没有列出 Community 方案的构建次数或资源上限",
@@ -1092,7 +1127,8 @@
         "ci_cd"
       ],
       "link": "https://opensource.saucelabs.com/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "sentry",
@@ -1118,7 +1154,8 @@
         "observability"
       ],
       "link": "https://sentry.io/for/open-source/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "signpath",
@@ -1144,6 +1181,7 @@
       ],
       "link": "https://signpath.org/",
       "lastVerified": "2026-12-02",
+      "added": "2026-12-02",
       "pending": {
         "zh-Hant": "官方頁面沒有說明簽章次數上限、審核所需時間與續約條件",
         "zh-Hans": "官方页面没有说明签名次数上限、审核所需时间与续约条件",
@@ -1175,7 +1213,8 @@
         "security_compliance"
       ],
       "link": "https://snyk.io/open-source/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "socket",
@@ -1201,7 +1240,8 @@
         "security_compliance"
       ],
       "link": "https://www.socket.dev/blog/free-business-plan-upgrades-for-open-source",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "sonarqube-cloud",
@@ -1227,7 +1267,8 @@
         "security_compliance"
       ],
       "link": "https://www.sonarsource.com/plans-and-pricing/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-18"
     },
     {
       "id": "tailscale",
@@ -1253,7 +1294,8 @@
         "cloud_native_network"
       ],
       "link": "https://tailscale.com/kb/1154/free-plans-discounts",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "termius",
@@ -1279,7 +1321,8 @@
         "app_definition_image_build"
       ],
       "link": "https://www.termius.com/opensource",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "testingbot",
@@ -1304,7 +1347,8 @@
         "ci_cd"
       ],
       "link": "https://testingbot.com/open-source",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "testmu-ai",
@@ -1330,6 +1374,7 @@
       ],
       "link": "https://www.testmuai.com/open-source/",
       "lastVerified": "2026-11-24",
+      "added": "2026-11-24",
       "pending": {
         "zh-Hant": "授權的分鐘數／並行數未公開；頁面「支持的專案」標題寫「在印度建立或有大量印度貢獻的專案」，是否為資格限制待確認",
         "zh-Hans": "授权的分钟数／并发数未公开；页面“支持的项目”标题写“在印度创建或有大量印度贡献的项目”，是否为资格限制待确认",
@@ -1361,7 +1406,8 @@
         "serverless_hosted"
       ],
       "link": "https://vercel.com/open-source-program",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "weblate",
@@ -1387,7 +1433,8 @@
         "docs_localization"
       ],
       "link": "https://weblate.org/hosting/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     },
     {
       "id": "zulip",
@@ -1413,7 +1460,8 @@
         "collaboration"
       ],
       "link": "https://zulip.com/plans/",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-11-18",
+      "added": "2026-11-24"
     }
   ]
 }

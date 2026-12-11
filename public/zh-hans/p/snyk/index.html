@@ -644,7 +644,7 @@
 
         function renderCards() {
             const list = data.programs.filter(p => matches(p))
-                .sort((a, b) => TYPES.indexOf(a.type) - TYPES.indexOf(b.type));
+                .sort((a, b) => b.added.localeCompare(a.added)); // newest first
             $('#count').textContent = t.count(list.length);
             $('#clear').hidden = !(state.q || state.type || state.cat);
             $('#programs').innerHTML = list.length ? list.map(p => `

@@ -712,182 +712,62 @@
         <section class="programs" id="programs">
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/circleci.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/circleci/">CircleCI Open Source Plan</a></h2>
+                        <span class="brand"><img src="/logos/cypress.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/cypress-cloud/">Cypress Cloud Open Source Plan</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        <span class="badge pending">產品頁寫 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文件只列 Linux 與 macOS，Arm、Docker、Windows 是否適用待確認</span>
+                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge pending">官方文件沒有說明 OSS 方案的有效期限與審核所需時間</span>
                         <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 自動跑測試與建置，包含 macOS 環境，不必自架 CI 機器就能確認變更沒有弄壞東西。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>Free 方案的公開專案每月最多 400,000 credits 用於 Linux 開源建置，另有每月 30,000 credits 用於 macOS 開源建置；credits 用完時開源建置不會被擋下</dd></div>
-                        <div><dt>申請條件</dt><dd>使用 Free 方案且儲存庫保持公開即自動適用；開源額度不會顯示在 CircleCI 網頁介面中；公開專案的建置記錄也會公開 <a href="https://circleci.com/docs/guides/plans-pricing/credits/#open-source-credit-usage" target="_blank" rel="noopener">確認來源</a></dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>集中記錄 Cypress 端對端與元件測試的結果、截圖和影片，並把測試分散到多台機器平行跑，縮短 CI 時間。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費升級為 Cypress Cloud OSS 方案：5 位使用者、每月 10 萬筆測試結果、平行執行與負載平衡，以及多項整合</dd></div>
+                        <div><dt>申請條件</dt><dd>組織內所有專案都必須：屬於非商業實體、在 Cypress Cloud 設為公開、原始碼公開並採用 OSI 認可授權、已用完 Starter 方案內含的 500 次測試；從 Billing &amp; Usage 頁面的「Apply for an open source plan」送出申請，由 Cypress 團隊審核 <a href="https://docs.cypress.io/cloud/account-management/billing-and-usage" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://circleci.com/open-source/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-24</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/cloudsmith.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/cloudsmith/">Cloudsmith Open-Source Hosting</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Container Registry">容器映像倉庫</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>用同一個地方發佈 Docker 映像、deb/rpm、npm、PyPI 等 30 多種格式的套件，透過 CDN 讓使用者穩定下載。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>所有開源儲存庫合計至少 50GB 套件儲存空間與 200GB 下載流量，用量與公開／私有儲存庫分開計算；另含 geo/IP 限制、存取記錄與統計等原本屬於 Pro 方案的功能</dd></div>
-                        <div><dt>申請條件</dt><dd>主要專案須符合開源定義、申請者為維護者、不是小型 fork，且提供的主要是專案本身的套件；必須標示由 Cloudsmith 提供免費託管並連回官網；不需事先申請，建立儲存庫時選 Broadcast › Open source、填 SPDX 授權與專案網址即可，Cloudsmith 事後抽查；商業營利單位官方建議改用付費方案或贊助</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://docs.cloudsmith.com/open-source-hosting-policy" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-24</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/codacy.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/codacy/">Codacy Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>自動在 PR 上標出程式碼品質與安全問題，讓不同貢獻者寫的程式碼維持一致標準。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費 Open Source 方案：可基本使用所有功能（程式碼品質、安全、覆蓋率），分析時間為盡力而為</dd></div>
-                        <div><dt>申請條件</dt><dd>只限公開 repo，適合專門開發公開專案的個人或團隊</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://codacy.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/codecov.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/codecov/">Codecov for Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 PR 上直接看到新程式碼有沒有被測試覆蓋，README 也能放覆蓋率徽章，讓使用者對專案品質更有信心。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費程式碼覆蓋率分析、PR 評論、狀態檢查</dd></div>
-                        <div><dt>申請條件</dt><dd>公開的開源專案</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://about.codecov.io/for/open-source/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/coderabbit.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/coderabbit/">CodeRabbit for Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › AI Agent">AI Agent</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 先由 AI 逐行 review 並整理摘要，維護者能更快消化外部貢獻者送來的 PR。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>公開 repo 免費使用 Pro 等級的 AI code review（有速率限制；Dashboard、Reports 等其他付費功能不含）</dd></div>
-                        <div><dt>申請條件</dt><dd>GitHub 或 GitLab 上的公開 repo，安裝 CodeRabbit 後自動啟用，不需另外申請</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://kb.coderabbit.ai/articles/8856795235-how-do-i-activate-coderabbit-pro-for-my-open-source-project" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand mono" aria-hidden="true">C</span>
-                        <h2><a href="/zh-hant/p/codspeed/">CodSpeed for Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        <span class="badge pending">官方如何認定「開源專案」（公開儲存庫或特定授權）未能從官方頁面確認</span>
-                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 CI 裡持續跑基準測試，PR 上直接標出效能退步，避免慢下來的程式碼被合併。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>Free 方案：不限執行次數與儲存庫、PR 效能報告與檢查、CPU／記憶體／Wall-time 量測、3 個月歷史、每月 600 分鐘 macro runner；開源專案使用者人數不限（一般為 5 人），開源專案可再來信申請更多 macro runner 分鐘數</dd></div>
-                        <div><dt>申請條件</dt><dd>註冊 Free 方案即可使用；額外的 macro runner 分鐘數需寄信至 support@codspeed.io 並附上儲存庫資訊 <a href="https://codspeed.io/pricing" target="_blank" rel="noopener">確認來源</a></dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://codspeed.io/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-24</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand mono" aria-hidden="true">D</span>
-                        <h2><a href="/zh-hant/p/deepsource/">DeepSource Open Source Plan</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每次 commit 和 PR 自動做靜態分析，及早抓出 bug、反模式與安全問題。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費 Open Source 方案：公開 repo 與團隊成員數量不限，每月 1,000 次 PR review；AI Review 與 Autofix 按用量計費；不含相依套件漏洞掃描（SCA）</dd></div>
-                        <div><dt>申請條件</dt><dd>僅限公開 repo；私有 repo 需付費方案</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://deepsource.com/docs/platform/reference/billing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://docs.cypress.io/cloud/account-management/billing-and-usage" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-02</span>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-head">
                         <span class="brand mono" aria-hidden="true">G</span>
-                        <h2><a href="/zh-hant/p/gitguardian/">GitGuardian for Open Source</a></h2>
+                        <h2><a href="/zh-hant/p/greptile/">Greptile for Open Source</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge pending">官方頁面沒有說明是否人工審核、審核時間，以及審查次數或期限上限</span>
+                        <span class="tag" title="CNCF › AI Agent">AI Agent</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>有人不小心把金鑰或密碼 commit 進 repo 時立即警示，降低憑證外洩被濫用的風險。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費使用 GitGuardian 平台，監控 repo 中外洩的 API 金鑰、token、密碼等機密</dd></div>
-                        <div><dt>申請條件</dt><dd>repo 放在你的 GitHub Organization 底下，從 GitHub Marketplace 安裝 GitGuardian App</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 Pull Request 上自動留下 AI 審查意見，依整個程式碼庫的脈絡找出錯誤，減輕維護者審查外部貢獻的負擔。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費使用 Greptile 全部功能，包含 AI 程式碼審查、Plus 與 Apex 審查，以及 TREX 執行期測試</dd></div>
+                        <div><dt>申請條件</dt><dd>公開的 GitHub 或 GitLab 儲存庫，至少 50 顆星；採用 OSI 認可授權；屬於社群專案、不是商業產品的一部分；由儲存庫擁有者或有安裝 App 權限的管理員送出申請並完成設定 <a href="https://www.greptile.com/open-source" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://www.gitguardian.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://www.greptile.com/open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-02</span>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand mono" aria-hidden="true">M</span>
-                        <h2><a href="/zh-hant/p/mergify/">Mergify Open Source</a></h2>
+                        <span class="brand"><img src="/logos/neon.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/neon/">Neon Open Source Program</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                        <span class="badge type-high_bar">門檻高</span>
+                        <span class="badge pending">每月贊助金額在審核時個別決定，官方頁面沒有說明審核所需時間</span>
+                        <span class="tag" title="CNCF › App Definition and Development › Database">資料庫</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>合併前用最新的 main 重新驗證，避免多個各自通過 CI 的 PR 合在一起後把 main 弄壞。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費方案，含 Merge Queue、Merge Protections、CI Insights、Test Insights</dd></div>
-                        <div><dt>申請條件</dt><dd>開源專案（公開 repo）免費；私有 repo 則限 5 人以內</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>提供維護者直接的現金支持，不限定專案要使用 Neon 或 Postgres；額度可用在 Neon 的無伺服器 Postgres 資料庫。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>透過 GitHub Sponsors 的現金贊助，每月固定金額、為期六個月（Neon 每年投入至少 20 萬美元）；另可選擇最多 5,000 美元 Neon 額度與最多 5,000 美元 Neon AI Gateway 額度</dd></div>
+                        <div><dt>申請條件</dt><dd>公開的開源儲存庫並採用 OSI 認可授權；持續開發（近期有發佈、提交或議題處理）；儲存庫或維護者已啟用 GitHub Sponsors；填表後審核，會參考熱門程度、獨特性與活躍度；贊助期間需在約定位置放上「Sponsored by Neon」標誌；期滿不自動續約 <a href="https://neon.com/programs/open-source" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://mergify.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://neon.com/programs/open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-02</span>
                     </div>
                 </article>
                 <article class="card">
@@ -912,62 +792,82 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/sonarqubecloud.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/sonarqube-cloud/">SonarQube Cloud for Open Source</a></h2>
+                        <span class="brand mono" aria-hidden="true">S</span>
+                        <h2><a href="/zh-hant/p/signpath/">SignPath Foundation</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
+                        <span class="badge type-high_bar">門檻高</span>
+                        <span class="badge pending">官方頁面沒有說明簽章次數上限、審核所需時間與續約條件</span>
                         <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 自動檢查 bug、程式碼異味與安全熱點，讓貢獻者送進來的程式碼品質一致，減輕維護者 review 負擔。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>Pro 方案功能（程式碼品質與安全掃描，支援 35+ 語言）、永久免費</dd></div>
-                        <div><dt>申請條件</dt><dd>公開且擁有 OSI 授權的儲存庫</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>讓發佈的 Windows 執行檔等二進位檔帶有可信任的數位簽章，減少使用者下載時遇到的安全警告，也能確認檔案沒被竄改。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的程式碼簽章服務：以 SignPath Foundation 名義簽發的憑證，私鑰保存在 SignPath.io 的 HSM，整合進自動化建置流程</dd></div>
+                        <div><dt>申請條件</dt><dd>所有元件採用 OSI 認可授權，不得有商業雙授權或專有程式碼；專案持續維護且已以要簽章的形式發佈；不得是惡意軟體或駭客工具；所有成員啟用 MFA；設定作者、審查者、核准者角色，每次簽章都要人工核准；首頁與下載頁需放上程式碼簽章政策；SignPath 保留接受與否的決定權 <a href="https://signpath.org/terms" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://www.sonarsource.com/plans-and-pricing/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://signpath.org/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-02</span>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/tailscale.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/tailscale/">Tailscale Community on GitHub</a></h2>
+                        <span class="brand"><img src="/logos/appwrite.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/appwrite/">Appwrite OSS Program</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-direct_activation">直接開通</span>
-                        
-                        <span class="tag" title="CNCF › Runtime › Cloud Native Network">雲原生網路</span>
+                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge pending">官方頁面提到另有「Appwrite 的標準」但未列出細節；計畫沒有固定結束日，每年檢視一次</span>
+                        <span class="tag" title="CNCF › Serverless › Hosted Platform">託管平台</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>不用架 VPN 或開放公網連接埠，維護者就能安全連到專案的測試機、建置機與內部服務。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費的 Community on GitHub 方案，讓 GitHub 組織成員共用同一個 Tailscale 私有網路（tailnet）</dd></div>
-                        <div><dt>申請條件</dt><dd>用於採 OSI 授權開源專案的 GitHub 組織；在管理後台的 Billing 設定選擇此方案</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>專案的示範站或線上服務需要後端（資料庫、驗證、儲存、函式）時，超過免費方案額度後仍可繼續使用。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的 Appwrite Cloud Pro 訂閱，含 Pro 方案的資源與支援</dd></div>
+                        <div><dt>申請條件</dt><dd>符合 OSI 開源定義並採用 OSI 認可授權；有開源的 GitHub 儲存庫；活躍專案，至少 15 次貢獻、100 顆星；非營利或尚未有營收；填寫 OSS 表單，由 Appwrite 審核決定 <a href="https://appwrite.io/docs/advanced/billing/oss" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://tailscale.com/kb/1154/free-plans-discounts" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://appwrite.io/docs/advanced/billing/oss" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-25</span>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/1password.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/1password/">1Password for Open Source</a></h2>
+                        <span class="brand"><img src="/logos/gitbook.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/gitbook/">GitBook Community Plan</a></h2>
                     </div>
                     <div class="meta">
                         <span class="badge type-application_required">要申請</span>
                         
-                        <span class="tag" title="CNCF › Provisioning › Key Management">金鑰與機密管理</span>
+                        <span class="tag" title="">文件與在地化</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>維護團隊安全共用發佈 token、雲端金鑰等機密，不必再用聊天訊息傳密碼，有人加入或離開時交接也簡單。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費 Teams 方案（只要專案持續符合資格就不限期）</dd></div>
-                        <div><dt>申請條件</dt><dd>僅限 Teams 帳號（個人／家庭／商業帳號不符）；帳號不得與商業活動相關（GitHub Sponsors、Open Collective 等開源資助除外）；單一專案申請須為核心貢獻者，專案至少 30 天、活躍且採寬鬆開源授權；團隊申請則團隊專案須以開源為主且非商業支持；開源相關社群活動主辦方亦可申請。是否核准由 1Password 裁量。</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>團隊可以一起編寫文件，並透過 Git Sync 讓社群直接對 GitHub／GitLab 發 PR 修改文件，不需要付費席位。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的 Community 方案，包含 Ultimate 方案除 SAML SSO 以外的所有功能；可再申請 Sponsored 網站方案（每頁角落顯示一則小廣告）</dd></div>
+                        <div><dt>申請條件</dt><dd>公開在 GitHub 或 GitLab 上的儲存庫，不是空的或停止活動的 fork；與營利或創投支持的公司無關；含 README.md、CONTRIBUTING.md、CODE_OF_CONDUCT.md 與有效開源授權的 LICENSE；不接受加密貨幣、遊戲專案；透過客服或 support@gitbook.com 申請並附上專案說明、儲存庫與組織連結，經審核</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://github.com/1Password/for-open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
+                        <a class="apply" href="https://gitbook.com/docs/account-and-billing/plans/community" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-25</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/mintlify.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/mintlify/">Mintlify OSS Program</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge pending">官方頁面沒有說明審核流程與所需時間</span>
+                        <span class="tag" title="">文件與在地化</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>用自己的網域架設文件網站，搭配互動式 API 參考，並透過分析了解讀者在看哪些頁面。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>永久免費的 Mintlify Pro 方案（自訂網域與品牌、進階分析、API Playground）</dd></div>
+                        <div><dt>申請條件</dt><dd>非商業開源專案；採用公認的開源授權（如 MIT、Apache 2.0、GPL）；沒有創投資金、不靠營收支撐；不由營利公司擁有或主要維護；填寫申請表 <a href="https://www.mintlify.com/oss-program" target="_blank" rel="noopener">確認來源</a></dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.mintlify.com/oss-program" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-25</span>
                     </div>
                 </article>
                 <article class="card">
@@ -992,22 +892,22 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/appwrite.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/appwrite/">Appwrite OSS Program</a></h2>
+                        <span class="brand"><img src="/logos/anthropic-oss-scanner.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/anthropic-oss-scanner/">Anthropic OSS Scanner</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        <span class="badge pending">官方頁面提到另有「Appwrite 的標準」但未列出細節；計畫沒有固定結束日，每年檢視一次</span>
-                        <span class="tag" title="CNCF › Serverless › Hosted Platform">託管平台</span>
+                        <span class="badge type-high_bar">門檻高</span>
+                        <span class="badge pending">後續掃描頻率未公開，官方說明會依排程中的專案數量與使用程度而定</span>
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>專案的示範站或線上服務需要後端（資料庫、驗證、儲存、函式）時，超過免費方案額度後仍可繼續使用。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費的 Appwrite Cloud Pro 訂閱，含 Pro 方案的資源與支援</dd></div>
-                        <div><dt>申請條件</dt><dd>符合 OSI 開源定義並採用 OSI 認可授權；有開源的 GitHub 儲存庫；活躍專案，至少 15 次貢獻、100 顆星；非營利或尚未有營收；填寫 OSS 表單，由 Appwrite 審核決定 <a href="https://appwrite.io/docs/advanced/billing/oss" target="_blank" rel="noopener">確認來源</a></dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在攻擊者之前找出漏洞並拿到可重現案例與修補草稿，讓人力有限的維護團隊也能處理深層的安全問題。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費、定期的 AI 安全掃描：由 Anthropic 最強的模型稽核程式碼，報告以 email 寄給維護者，內含可重現步驟、漏洞說明（可能時附上 bisect 結果）與候選修補；報告由模型產生、未經人工審查</dd></div>
+                        <div><dt>申請條件</dt><dd>核心維護者向 anthropics/oss-scanner 儲存庫送 PR，新增 projects/&lt;名稱&gt;/ 設定（儲存庫網址、主要聯絡 email、可離線建置的 Dockerfile）；每筆申請由人工審核，參考 OSS-Fuzz 的標準，接受對基礎設施與使用者安全有關鍵影響的成熟專案，須為 OSI 授權；新專案與一般 fork 通常不收 <a href="https://red.anthropic.com/oss-scanner/" target="_blank" rel="noopener">確認來源</a></dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://appwrite.io/docs/advanced/billing/oss" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-25</span>
+                        <a class="apply" href="https://red.anthropic.com/oss-scanner/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-24</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1092,6 +992,26 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
+                        <span class="brand"><img src="/logos/circleci.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/circleci/">CircleCI Open Source Plan</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        <span class="badge pending">產品頁寫 Linux／Arm／Docker 400,000、macOS／Windows 30,000 credits，文件只列 Linux 與 macOS，Arm、Docker、Windows 是否適用待確認</span>
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 自動跑測試與建置，包含 macOS 環境，不必自架 CI 機器就能確認變更沒有弄壞東西。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Free 方案的公開專案每月最多 400,000 credits 用於 Linux 開源建置，另有每月 30,000 credits 用於 macOS 開源建置；credits 用完時開源建置不會被擋下</dd></div>
+                        <div><dt>申請條件</dt><dd>使用 Free 方案且儲存庫保持公開即自動適用；開源額度不會顯示在 CircleCI 網頁介面中；公開專案的建置記錄也會公開 <a href="https://circleci.com/docs/guides/plans-pricing/credits/#open-source-credit-usage" target="_blank" rel="noopener">確認來源</a></dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://circleci.com/open-source/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-24</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
                         <span class="brand"><img src="/logos/cloudflare.svg" alt="" width="24" height="24" loading="lazy"></span>
                         <h2><a href="/zh-hant/p/cloudflare/">Cloudflare Project Alexandria</a></h2>
                     </div>
@@ -1108,6 +1028,86 @@
                     <div class="card-foot">
                         <a class="apply" href="https://www.cloudflare.com/lp/project-alexandria/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/cloudsmith.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/cloudsmith/">Cloudsmith Open-Source Hosting</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Container Registry">容器映像倉庫</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>用同一個地方發佈 Docker 映像、deb/rpm、npm、PyPI 等 30 多種格式的套件，透過 CDN 讓使用者穩定下載。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>所有開源儲存庫合計至少 50GB 套件儲存空間與 200GB 下載流量，用量與公開／私有儲存庫分開計算；另含 geo/IP 限制、存取記錄與統計等原本屬於 Pro 方案的功能</dd></div>
+                        <div><dt>申請條件</dt><dd>主要專案須符合開源定義、申請者為維護者、不是小型 fork，且提供的主要是專案本身的套件；必須標示由 Cloudsmith 提供免費託管並連回官網；不需事先申請，建立儲存庫時選 Broadcast › Open source、填 SPDX 授權與專案網址即可，Cloudsmith 事後抽查；商業營利單位官方建議改用付費方案或贊助</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://docs.cloudsmith.com/open-source-hosting-policy" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-24</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/codacy.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/codacy/">Codacy Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>自動在 PR 上標出程式碼品質與安全問題，讓不同貢獻者寫的程式碼維持一致標準。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 Open Source 方案：可基本使用所有功能（程式碼品質、安全、覆蓋率），分析時間為盡力而為</dd></div>
+                        <div><dt>申請條件</dt><dd>只限公開 repo，適合專門開發公開專案的個人或團隊</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://codacy.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/coderabbit.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/coderabbit/">CodeRabbit for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › AI Agent">AI Agent</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 先由 AI 逐行 review 並整理摘要，維護者能更快消化外部貢獻者送來的 PR。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>公開 repo 免費使用 Pro 等級的 AI code review（有速率限制；Dashboard、Reports 等其他付費功能不含）</dd></div>
+                        <div><dt>申請條件</dt><dd>GitHub 或 GitLab 上的公開 repo，安裝 CodeRabbit 後自動啟用，不需另外申請</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://kb.coderabbit.ai/articles/8856795235-how-do-i-activate-coderabbit-pro-for-my-open-source-project" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand mono" aria-hidden="true">C</span>
+                        <h2><a href="/zh-hant/p/codspeed/">CodSpeed for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        <span class="badge pending">官方如何認定「開源專案」（公開儲存庫或特定授權）未能從官方頁面確認</span>
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 CI 裡持續跑基準測試，PR 上直接標出效能退步，避免慢下來的程式碼被合併。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Free 方案：不限執行次數與儲存庫、PR 效能報告與檢查、CPU／記憶體／Wall-time 量測、3 個月歷史、每月 600 分鐘 macro runner；開源專案使用者人數不限（一般為 5 人），開源專案可再來信申請更多 macro runner 分鐘數</dd></div>
+                        <div><dt>申請條件</dt><dd>註冊 Free 方案即可使用；額外的 macro runner 分鐘數需寄信至 support@codspeed.io 並附上儲存庫資訊 <a href="https://codspeed.io/pricing" target="_blank" rel="noopener">確認來源</a></dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://codspeed.io/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-24</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1132,26 +1132,6 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/cypress.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/cypress-cloud/">Cypress Cloud Open Source Plan</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        <span class="badge pending">官方文件沒有說明 OSS 方案的有效期限與審核所需時間</span>
-                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>集中記錄 Cypress 端對端與元件測試的結果、截圖和影片，並把測試分散到多台機器平行跑，縮短 CI 時間。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費升級為 Cypress Cloud OSS 方案：5 位使用者、每月 10 萬筆測試結果、平行執行與負載平衡，以及多項整合</dd></div>
-                        <div><dt>申請條件</dt><dd>組織內所有專案都必須：屬於非商業實體、在 Cypress Cloud 設為公開、原始碼公開並採用 OSI 認可授權、已用完 Starter 方案內含的 500 次測試；從 Billing &amp; Usage 頁面的「Apply for an open source plan」送出申請，由 Cypress 團隊審核 <a href="https://docs.cypress.io/cloud/account-management/billing-and-usage" target="_blank" rel="noopener">確認來源</a></dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://docs.cypress.io/cloud/account-management/billing-and-usage" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-12-02</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
                         <span class="brand"><img src="/logos/datadog.svg" alt="" width="24" height="24" loading="lazy"></span>
                         <h2><a href="/zh-hant/p/datadog/">Datadog for Open Source Projects</a></h2>
                     </div>
@@ -1172,21 +1152,21 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/docker.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/docker/">Docker-Sponsored Open Source Program</a></h2>
+                        <span class="brand mono" aria-hidden="true">D</span>
+                        <h2><a href="/zh-hant/p/deepsource/">DeepSource Open Source Plan</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge type-direct_activation">直接開通</span>
                         
-                        <span class="tag" title="CNCF › Provisioning › Container Registry">容器映像倉庫</span>
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>使用者從 Docker Hub 拉你的映像不會撞到次數限制，加上認證徽章讓大家知道這是官方可信的映像，採用門檻更低。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>Docker Hub 無限制映像拉取、驗證徽章、核心貢獻者獲得一年免費 Docker Team 訂閱</dd></div>
-                        <div><dt>申請條件</dt><dd>公開儲存庫、符合 OSI 定義、過去 6 個月內有更新、非營利性質</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每次 commit 和 PR 自動做靜態分析，及早抓出 bug、反模式與安全問題。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 Open Source 方案：公開 repo 與團隊成員數量不限，每月 1,000 次 PR review；AI Review 與 Autofix 按用量計費；不含相依套件漏洞掃描（SCA）</dd></div>
+                        <div><dt>申請條件</dt><dd>僅限公開 repo；私有 repo 需付費方案</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://www.docker.com/community/open-source/application/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <a class="apply" href="https://deepsource.com/docs/platform/reference/billing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
@@ -1212,22 +1192,22 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/gitbook.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/gitbook/">GitBook Community Plan</a></h2>
+                        <span class="brand mono" aria-hidden="true">G</span>
+                        <h2><a href="/zh-hant/p/gitguardian/">GitGuardian for Open Source</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge type-direct_activation">直接開通</span>
                         
-                        <span class="tag" title="">文件與在地化</span>
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>團隊可以一起編寫文件，並透過 Git Sync 讓社群直接對 GitHub／GitLab 發 PR 修改文件，不需要付費席位。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費的 Community 方案，包含 Ultimate 方案除 SAML SSO 以外的所有功能；可再申請 Sponsored 網站方案（每頁角落顯示一則小廣告）</dd></div>
-                        <div><dt>申請條件</dt><dd>公開在 GitHub 或 GitLab 上的儲存庫，不是空的或停止活動的 fork；與營利或創投支持的公司無關；含 README.md、CONTRIBUTING.md、CODE_OF_CONDUCT.md 與有效開源授權的 LICENSE；不接受加密貨幣、遊戲專案；透過客服或 support@gitbook.com 申請並附上專案說明、儲存庫與組織連結，經審核</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>有人不小心把金鑰或密碼 commit 進 repo 時立即警示，降低憑證外洩被濫用的風險。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費使用 GitGuardian 平台，監控 repo 中外洩的 API 金鑰、token、密碼等機密</dd></div>
+                        <div><dt>申請條件</dt><dd>repo 放在你的 GitHub Organization 底下，從 GitHub Marketplace 安裝 GitGuardian App</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://gitbook.com/docs/account-and-billing/plans/community" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-25</span>
+                        <a class="apply" href="https://www.gitguardian.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1252,62 +1232,42 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand mono" aria-hidden="true">G</span>
-                        <h2><a href="/zh-hant/p/greptile/">Greptile for Open Source</a></h2>
+                        <span class="brand"><img src="/logos/gradle.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/gradle-develocity/">Gradle Develocity for OSS</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        <span class="badge pending">官方頁面沒有說明是否人工審核、審核時間，以及審查次數或期限上限</span>
-                        <span class="tag" title="CNCF › AI Agent">AI Agent</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 Pull Request 上自動留下 AI 審查意見，依整個程式碼庫的脈絡找出錯誤，減輕維護者審查外部貢獻的負擔。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費使用 Greptile 全部功能，包含 AI 程式碼審查、Plus 與 Apex 審查，以及 TREX 執行期測試</dd></div>
-                        <div><dt>申請條件</dt><dd>公開的 GitHub 或 GitLab 儲存庫，至少 50 顆星；採用 OSI 認可授權；屬於社群專案、不是商業產品的一部分；由儲存庫擁有者或有安裝 App 權限的管理員送出申請並完成設定 <a href="https://www.greptile.com/open-source" target="_blank" rel="noopener">確認來源</a></dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://www.greptile.com/open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-12-02</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/jetbrains.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/jetbrains/">JetBrains Open Source License</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge type-high_bar">門檻高</span>
                         
-                        <span class="tag" title="CNCF › App Definition and Development › Application Definition &amp; Image Build">應用定義與開發環境</span>
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>IntelliJ IDEA、PyCharm、WebStorm、GoLand 等專業 IDE 全部可用，重構、除錯、程式碼分析更順手，寫碼和 review 都更有效率。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費 All Products Pack（所有產品套裝）</dd></div>
-                        <div><dt>申請條件</dt><dd>一年期授權，專案必須持續開發中，提供開源授權證明，專案領導者或核心貢獻者可申請</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>Gradle 或 Maven 專案可用建置快取加速 CI，並分析不穩定測試與建置失敗的原因。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的 Develocity 實例：建置與測試加速、失敗排查、工具鏈可觀測性</dd></div>
+                        <div><dt>申請條件</dt><dd>只提供給重點開源專案與基金會（如 Apache 軟體基金會、Spring、Commonhaus Foundation），資源有限；需與 Gradle 聯繫</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://www.jetbrains.com/shop/eform/opensource?product=ALL" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <a class="apply" href="https://gradle.com/oss-sponsored-by-develocity/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/mintlify.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/mintlify/">Mintlify OSS Program</a></h2>
+                        <span class="brand mono" aria-hidden="true">M</span>
+                        <h2><a href="/zh-hant/p/mergify/">Mergify Open Source</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        <span class="badge pending">官方頁面沒有說明審核流程與所需時間</span>
-                        <span class="tag" title="">文件與在地化</span>
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>用自己的網域架設文件網站，搭配互動式 API 參考，並透過分析了解讀者在看哪些頁面。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>永久免費的 Mintlify Pro 方案（自訂網域與品牌、進階分析、API Playground）</dd></div>
-                        <div><dt>申請條件</dt><dd>非商業開源專案；採用公認的開源授權（如 MIT、Apache 2.0、GPL）；沒有創投資金、不靠營收支撐；不由營利公司擁有或主要維護；填寫申請表 <a href="https://www.mintlify.com/oss-program" target="_blank" rel="noopener">確認來源</a></dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>合併前用最新的 main 重新驗證，避免多個各自通過 CI 的 PR 合在一起後把 main 弄壞。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費方案，含 Merge Queue、Merge Protections、CI Insights、Test Insights</dd></div>
+                        <div><dt>申請條件</dt><dd>開源專案（公開 repo）免費；私有 repo 則限 5 人以內</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://www.mintlify.com/oss-program" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-25</span>
+                        <a class="apply" href="https://mergify.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1352,61 +1312,21 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/sentry.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/sentry/">Sentry for Open Source</a></h2>
+                        <span class="brand"><img src="/logos/tailscale.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/tailscale/">Tailscale Community on GitHub</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
+                        <span class="badge type-direct_activation">直接開通</span>
                         
-                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                        <span class="tag" title="CNCF › Runtime › Cloud Native Network">雲原生網路</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>使用者遇到的錯誤和當機會自動回報並附上 stack trace，不必等人開 issue 才知道哪裡壞了，修 bug 更快。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>Business 層級配額（5M 錯誤、5,000GB 日誌、1B spans、100K replays 等）、無期限、包含 Business 功能</dd></div>
-                        <div><dt>申請條件</dt><dd>需要 OSI 認可的授權（如 Apache 或 MIT）</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>不用架 VPN 或開放公網連接埠，維護者就能安全連到專案的測試機、建置機與內部服務。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的 Community on GitHub 方案，讓 GitHub 組織成員共用同一個 Tailscale 私有網路（tailnet）</dd></div>
+                        <div><dt>申請條件</dt><dd>用於採 OSI 授權開源專案的 GitHub 組織；在管理後台的 Billing 設定選擇此方案</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://sentry.io/for/open-source/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/snyk.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/snyk/">Snyk for Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>持續掃描相依套件與程式碼的已知漏洞，並自動開 PR 升級修補，讓專案的安全狀態一直保持在最新。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>完整企業級授權（無使用限制的漏洞掃描）、Discord 社群支援</dd></div>
-                        <div><dt>申請條件</dt><dd>社群專案（非企業支持）。接受免費 Secure Developer Program 的條件：在該開源專案的 README 與專案網站放上回連 Snyk 的連結，並授權 Snyk 使用專案 logo（此為申請專案本身的義務，非列表網站要求）</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://snyk.io/open-source/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/socket.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/socket/">Socket for Open Source</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-application_required">要申請</span>
-                        
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 PR 階段就攔下惡意或可疑的相依套件（例如被植入後門的套件），避免供應鏈攻擊經由你的專案傳給下游使用者。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費 Business 方案（自動封鎖惡意依賴、可達性分析、GitHub Actions 掃描、SBOM 匯出等）</dd></div>
-                        <div><dt>申請條件</dt><dd>公開的開源專案，擁有有效的 OSI 授權</dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://www.socket.dev/blog/free-business-plan-upgrades-for-open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <a class="apply" href="https://tailscale.com/kb/1154/free-plans-discounts" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
@@ -1532,22 +1452,22 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/anthropic-oss-scanner.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/anthropic-oss-scanner/">Anthropic OSS Scanner</a></h2>
+                        <span class="brand"><img src="/logos/1password.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/1password/">1Password for Open Source</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-high_bar">門檻高</span>
-                        <span class="badge pending">後續掃描頻率未公開，官方說明會依排程中的專案數量與使用程度而定</span>
-                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                        <span class="badge type-application_required">要申請</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Key Management">金鑰與機密管理</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在攻擊者之前找出漏洞並拿到可重現案例與修補草稿，讓人力有限的維護團隊也能處理深層的安全問題。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費、定期的 AI 安全掃描：由 Anthropic 最強的模型稽核程式碼，報告以 email 寄給維護者，內含可重現步驟、漏洞說明（可能時附上 bisect 結果）與候選修補；報告由模型產生、未經人工審查</dd></div>
-                        <div><dt>申請條件</dt><dd>核心維護者向 anthropics/oss-scanner 儲存庫送 PR，新增 projects/&lt;名稱&gt;/ 設定（儲存庫網址、主要聯絡 email、可離線建置的 Dockerfile）；每筆申請由人工審核，參考 OSS-Fuzz 的標準，接受對基礎設施與使用者安全有關鍵影響的成熟專案，須為 OSI 授權；新專案與一般 fork 通常不收 <a href="https://red.anthropic.com/oss-scanner/" target="_blank" rel="noopener">確認來源</a></dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>維護團隊安全共用發佈 token、雲端金鑰等機密，不必再用聊天訊息傳密碼，有人加入或離開時交接也簡單。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 Teams 方案（只要專案持續符合資格就不限期）</dd></div>
+                        <div><dt>申請條件</dt><dd>僅限 Teams 帳號（個人／家庭／商業帳號不符）；帳號不得與商業活動相關（GitHub Sponsors、Open Collective 等開源資助除外）；單一專案申請須為核心貢獻者，專案至少 30 天、活躍且採寬鬆開源授權；團隊申請則團隊專案須以開源為主且非商業支持；開源相關社群活動主辦方亦可申請。是否核准由 1Password 裁量。</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://red.anthropic.com/oss-scanner/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-11-24</span>
+                        <a class="apply" href="https://github.com/1Password/for-open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1567,6 +1487,46 @@
                     </dl>
                     <div class="card-foot">
                         <a class="apply" href="https://claude.com/contact-sales/claude-for-oss" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/codecov.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/codecov/">Codecov for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 PR 上直接看到新程式碼有沒有被測試覆蓋，README 也能放覆蓋率徽章，讓使用者對專案品質更有信心。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費程式碼覆蓋率分析、PR 評論、狀態檢查</dd></div>
+                        <div><dt>申請條件</dt><dd>公開的開源專案</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://about.codecov.io/for/open-source/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/docker.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/docker/">Docker-Sponsored Open Source Program</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-application_required">要申請</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Container Registry">容器映像倉庫</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>使用者從 Docker Hub 拉你的映像不會撞到次數限制，加上認證徽章讓大家知道這是官方可信的映像，採用門檻更低。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Docker Hub 無限制映像拉取、驗證徽章、核心貢獻者獲得一年免費 Docker Team 訂閱</dd></div>
+                        <div><dt>申請條件</dt><dd>公開儲存庫、符合 OSI 定義、過去 6 個月內有更新、非營利性質</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.docker.com/community/open-source/application/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
                     </div>
                 </article>
@@ -1592,42 +1552,22 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand"><img src="/logos/gradle.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/gradle-develocity/">Gradle Develocity for OSS</a></h2>
+                        <span class="brand"><img src="/logos/jetbrains.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/jetbrains/">JetBrains Open Source License</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-high_bar">門檻高</span>
+                        <span class="badge type-application_required">要申請</span>
                         
-                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                        <span class="tag" title="CNCF › App Definition and Development › Application Definition &amp; Image Build">應用定義與開發環境</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>Gradle 或 Maven 專案可用建置快取加速 CI，並分析不穩定測試與建置失敗的原因。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費的 Develocity 實例：建置與測試加速、失敗排查、工具鏈可觀測性</dd></div>
-                        <div><dt>申請條件</dt><dd>只提供給重點開源專案與基金會（如 Apache 軟體基金會、Spring、Commonhaus Foundation），資源有限；需與 Gradle 聯繫</dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>IntelliJ IDEA、PyCharm、WebStorm、GoLand 等專業 IDE 全部可用，重構、除錯、程式碼分析更順手，寫碼和 review 都更有效率。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 All Products Pack（所有產品套裝）</dd></div>
+                        <div><dt>申請條件</dt><dd>一年期授權，專案必須持續開發中，提供開源授權證明，專案領導者或核心貢獻者可申請</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://gradle.com/oss-sponsored-by-develocity/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <a class="apply" href="https://www.jetbrains.com/shop/eform/opensource?product=ALL" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
                         <span>驗證於 2026-11-18</span>
-                    </div>
-                </article>
-                <article class="card">
-                    <div class="card-head">
-                        <span class="brand"><img src="/logos/neon.svg" alt="" width="24" height="24" loading="lazy"></span>
-                        <h2><a href="/zh-hant/p/neon/">Neon Open Source Program</a></h2>
-                    </div>
-                    <div class="meta">
-                        <span class="badge type-high_bar">門檻高</span>
-                        <span class="badge pending">每月贊助金額在審核時個別決定，官方頁面沒有說明審核所需時間</span>
-                        <span class="tag" title="CNCF › App Definition and Development › Database">資料庫</span>
-                    </div>
-                    <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>提供維護者直接的現金支持，不限定專案要使用 Neon 或 Postgres；額度可用在 Neon 的無伺服器 Postgres 資料庫。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>透過 GitHub Sponsors 的現金贊助，每月固定金額、為期六個月（Neon 每年投入至少 20 萬美元）；另可選擇最多 5,000 美元 Neon 額度與最多 5,000 美元 Neon AI Gateway 額度</dd></div>
-                        <div><dt>申請條件</dt><dd>公開的開源儲存庫並採用 OSI 認可授權；持續開發（近期有發佈、提交或議題處理）；儲存庫或維護者已啟用 GitHub Sponsors；填表後審核，會參考熱門程度、獨特性與活躍度；贊助期間需在約定位置放上「Sponsored by Neon」標誌；期滿不自動續約 <a href="https://neon.com/programs/open-source" target="_blank" rel="noopener">確認來源</a></dd></div>
-                    </dl>
-                    <div class="card-foot">
-                        <a class="apply" href="https://neon.com/programs/open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-12-02</span>
                     </div>
                 </article>
                 <article class="card">
@@ -1652,22 +1592,82 @@
                 </article>
                 <article class="card">
                     <div class="card-head">
-                        <span class="brand mono" aria-hidden="true">S</span>
-                        <h2><a href="/zh-hant/p/signpath/">SignPath Foundation</a></h2>
+                        <span class="brand"><img src="/logos/sentry.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/sentry/">Sentry for Open Source</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-high_bar">門檻高</span>
-                        <span class="badge pending">官方頁面沒有說明簽章次數上限、審核所需時間與續約條件</span>
+                        <span class="badge type-application_required">要申請</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>使用者遇到的錯誤和當機會自動回報並附上 stack trace，不必等人開 issue 才知道哪裡壞了，修 bug 更快。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Business 層級配額（5M 錯誤、5,000GB 日誌、1B spans、100K replays 等）、無期限、包含 Business 功能</dd></div>
+                        <div><dt>申請條件</dt><dd>需要 OSI 認可的授權（如 Apache 或 MIT）</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://sentry.io/for/open-source/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/snyk.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/snyk/">Snyk for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-application_required">要申請</span>
+                        
                         <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
                     </div>
                     <dl>
-                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>讓發佈的 Windows 執行檔等二進位檔帶有可信任的數位簽章，減少使用者下載時遇到的安全警告，也能確認檔案沒被竄改。</dd></div>
-                        <div><dt>拿到什麼</dt><dd>免費的程式碼簽章服務：以 SignPath Foundation 名義簽發的憑證，私鑰保存在 SignPath.io 的 HSM，整合進自動化建置流程</dd></div>
-                        <div><dt>申請條件</dt><dd>所有元件採用 OSI 認可授權，不得有商業雙授權或專有程式碼；專案持續維護且已以要簽章的形式發佈；不得是惡意軟體或駭客工具；所有成員啟用 MFA；設定作者、審查者、核准者角色，每次簽章都要人工核准；首頁與下載頁需放上程式碼簽章政策；SignPath 保留接受與否的決定權 <a href="https://signpath.org/terms" target="_blank" rel="noopener">確認來源</a></dd></div>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>持續掃描相依套件與程式碼的已知漏洞，並自動開 PR 升級修補，讓專案的安全狀態一直保持在最新。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>完整企業級授權（無使用限制的漏洞掃描）、Discord 社群支援</dd></div>
+                        <div><dt>申請條件</dt><dd>社群專案（非企業支持）。接受免費 Secure Developer Program 的條件：在該開源專案的 README 與專案網站放上回連 Snyk 的連結，並授權 Snyk 使用專案 logo（此為申請專案本身的義務，非列表網站要求）</dd></div>
                     </dl>
                     <div class="card-foot">
-                        <a class="apply" href="https://signpath.org/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
-                        <span>驗證於 2026-12-02</span>
+                        <a class="apply" href="https://snyk.io/open-source/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/socket.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/socket/">Socket for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-application_required">要申請</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 PR 階段就攔下惡意或可疑的相依套件（例如被植入後門的套件），避免供應鏈攻擊經由你的專案傳給下游使用者。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 Business 方案（自動封鎖惡意依賴、可達性分析、GitHub Actions 掃描、SBOM 匯出等）</dd></div>
+                        <div><dt>申請條件</dt><dd>公開的開源專案，擁有有效的 OSI 授權</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.socket.dev/blog/free-business-plan-upgrades-for-open-source" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/sonarqubecloud.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/sonarqube-cloud/">SonarQube Cloud for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>每個 PR 自動檢查 bug、程式碼異味與安全熱點，讓貢獻者送進來的程式碼品質一致，減輕維護者 review 負擔。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Pro 方案功能（程式碼品質與安全掃描，支援 35+ 語言）、永久免費</dd></div>
+                        <div><dt>申請條件</dt><dd>公開且擁有 OSI 授權的儲存庫</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.sonarsource.com/plans-and-pricing/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-11-18</span>
                     </div>
                 </article></section>
 
@@ -1889,7 +1889,7 @@
 
         function renderCards() {
             const list = data.programs.filter(p => matches(p))
-                .sort((a, b) => TYPES.indexOf(a.type) - TYPES.indexOf(b.type));
+                .sort((a, b) => b.added.localeCompare(a.added)); // newest first
             $('#count').textContent = t.count(list.length);
             $('#clear').hidden = !(state.q || state.type || state.cat);
             $('#programs').innerHTML = list.length ? list.map(p => `
