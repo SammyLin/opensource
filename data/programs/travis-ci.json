@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "travis-ci",
+  "name": "Travis CI OSS Credits",
+  "logo": "/logos/travis-ci.svg",
+  "whatYouGet": {
+    "zh-Hant": "Travis CI 可能每月提供一定數量的 OSS 專用 credits，只能用於公開儲存庫的建置；用完可再申請或討論可續用的額度",
+    "zh-Hans": "Travis CI 可能每月提供一定数量的 OSS 专用 credits，只能用于公开仓库的构建；用完可再申请或讨论可续用的额度",
+    "en": "Travis CI may grant a monthly amount of OSS credits for builds on public repositories only; you can request more or discuss a renewable amount when they run out"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在每次 push 和 PR 時自動跑測試與建置，支援多種語言和作業系統矩陣。",
+    "zh-Hans": "在每次 push 和 PR 时自动运行测试与构建，支持多种语言和操作系统矩阵。",
+    "en": "Automatically runs tests and builds on every push and PR, with matrices across many languages and operating systems."
+  },
+  "requirements": {
+    "zh-Hant": "僅限公開儲存庫；寄信到 support@travis-ci.com，附上帳號名稱、VCS 平台（例如 travis-ci.com/github/帳號）與需要的 credits（建置分鐘數），由 Travis CI 決定是否給予",
+    "zh-Hans": "仅限公开仓库；发邮件到 support@travis-ci.com，附上账号名称、VCS 平台（例如 travis-ci.com/github/账号）与需要的 credits（构建分钟数），由 Travis CI 决定是否给予",
+    "en": "Public repositories only; email support@travis-ci.com with your account name, VCS provider (e.g. travis-ci.com/github/<account>) and the number of credits (build minutes) you need; grants are at Travis CI's discretion"
+  },
+  "type": "application_required",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://docs.travis-ci.com/user/billing-faq/",
+  "lastVerified": "2026-12-09",
+  "pending": {
+    "zh-Hant": "官方文件未公開 OSS credits 的數量、審核時間與其他資格條件",
+    "zh-Hans": "官方文档未公开 OSS credits 的数量、审核时间与其他资格条件",
+    "en": "The official docs do not state the credit amount, review time or other eligibility criteria",
+    "link": "https://docs.travis-ci.com/user/billing-faq/"
+  }
+}

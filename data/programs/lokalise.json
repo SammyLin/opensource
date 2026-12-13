@@ -1,0 +1,32 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "lokalise",
+  "name": "Lokalise for Open Source",
+  "whatYouGet": {
+    "zh-Hant": "開源專案可免費使用 Lokalise 翻譯管理平台；非營利組織另有折扣",
+    "zh-Hans": "开源项目可免费使用 Lokalise 翻译管理平台；非营利组织另有折扣",
+    "en": "Free use of the Lokalise localization platform for open source projects; non-profit organizations are eligible for a discount"
+  },
+  "whyItHelps": {
+    "zh-Hant": "管理 App 與網站的多語系字串，串接儲存庫和開發流程，讓翻譯和版本發布同步進行。",
+    "zh-Hans": "管理应用与网站的多语言字符串，对接仓库和开发流程，让翻译和版本发布同步进行。",
+    "en": "Manages multilingual strings for apps and websites and connects to the repository and dev workflow, keeping translations in step with releases."
+  },
+  "requirements": {
+    "zh-Hant": "須為開源專案，並聯絡 Lokalise 確認是否符合資格",
+    "zh-Hans": "须为开源项目，并联系 Lokalise 确认是否符合资格",
+    "en": "Must be an open source project; contact Lokalise to confirm eligibility"
+  },
+  "type": "application_required",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://docs.lokalise.com/en/articles/1400453-free-plan",
+  "lastVerified": "2026-12-09",
+  "pending": {
+    "zh-Hant": "官方頁面未列出具體資格條件（例如授權類型、是否限非商業專案）與方案額度，需聯絡 Lokalise 確認",
+    "zh-Hans": "官方页面未列出具体资格条件（例如许可证类型、是否限非商业项目）与套餐额度，需联系 Lokalise 确认",
+    "en": "The official page does not list specific criteria (e.g. license type, non-commercial requirement) or plan limits; contact Lokalise to confirm",
+    "link": "https://docs.lokalise.com/en/articles/1400453-free-plan"
+  }
+}
