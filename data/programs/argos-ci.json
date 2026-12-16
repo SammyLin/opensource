@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "argos-ci",
+  "name": "Argos Open-source Sponsorship",
+  "whatYouGet": {
+    "zh-Hant": "Argos 會贊助部分開源專案免費使用其視覺測試服務（支援 Playwright、Storybook、Vitest），逐案評估，官方未列出固定額度",
+    "zh-Hans": "Argos 会赞助部分开源项目免费使用其视觉测试服务（支持 Playwright、Storybook、Vitest），逐案评估，官方未列出固定额度",
+    "en": "Argos sponsors selected open source projects with free usage of its visual testing service (Playwright, Storybook, Vitest), evaluated case by case; no fixed quota is published"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 PR 上比對截圖差異，抓出非預期的畫面變動，適合 Hobby 方案額度不夠用的前端開源專案。",
+    "zh-Hans": "在 PR 上比对截图差异，发现非预期的画面变动，适合 Hobby 套餐额度不够用的前端开源项目。",
+    "en": "Diffs screenshots on PRs to catch unintended visual changes, for front-end open source projects whose needs exceed the Hobby plan."
+  },
+  "requirements": {
+    "zh-Hant": "專案須為開源且非商業用途、用量在合理範圍內；README.md 須放 Argos 橫幅並連到 argos-ci.com，且至少一個頁面有指向 argos-ci.com 的 dofollow 連結。寄信至 contact@argos-ci.com，說明符合條件、為何 Hobby 方案不夠，並附上 Argos team slug 與儲存庫連結",
+    "zh-Hans": "项目需为开源且非商业用途、用量在合理范围内；README.md 需放 Argos 横幅并链接到 argos-ci.com，且至少一个页面有指向 argos-ci.com 的 dofollow 链接。发邮件至 contact@argos-ci.com，说明满足条件、为何 Hobby 套餐不够，并附上 Argos team slug 和仓库链接",
+    "en": "The project must be open source and not for commercial use, with usage within reasonable limits; the README.md must include the Argos banner linking to argos-ci.com, and at least one page must have a dofollow link to argos-ci.com. Email contact@argos-ci.com confirming the criteria, explaining why the Hobby plan is not enough, with your Argos team slug and repo link"
+  },
+  "type": "application_required",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://argos-ci.com/docs/open-source",
+  "lastVerified": "2026-12-16",
+  "added": "2026-12-16"
+}
