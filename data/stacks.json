@@ -1,0 +1,415 @@
+{
+  "stacks": [
+    {
+      "id": "ios-app",
+      "name": {
+        "zh-Hant": "iOS App",
+        "zh-Hans": "iOS App",
+        "en": "iOS App"
+      },
+      "summary": {
+        "zh-Hant": "要做 iOS App，先把當機回報、使用分析和測試版發佈裝好",
+        "zh-Hans": "要做 iOS App，先把崩溃上报、使用分析和测试版分发装好",
+        "en": "Building an iOS app? Set up crash reporting, analytics and beta distribution first"
+      },
+      "items": [
+        {
+          "program": "firebase-crashlytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "閃退時自動回報堆疊、機型和系統版本，解決「無法重現」",
+            "zh-Hans": "闪退时自动上报堆栈、机型和系统版本，解决「复现不了」",
+            "en": "Crash stacks with device and OS version, even for bugs you can't reproduce"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看使用者在哪些畫面流失、哪些功能有人用",
+            "zh-Hans": "看用户在哪些页面流失、哪些功能有人用",
+            "en": "See where users drop off and which features get used"
+          }
+        },
+        {
+          "program": "firebase-app-distribution",
+          "level": "must",
+          "note": {
+            "zh-Hant": "TestFlight 之外，把測試版直接發給測試人員",
+            "zh-Hans": "TestFlight 之外，把测试版直接发给测试人员",
+            "en": "Send beta builds straight to testers, alongside TestFlight"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "用操作錄影回看使用者出事前點了什麼",
+            "zh-Hans": "用录屏回看用户出问题前点了什么",
+            "en": "Replay what users tapped before something went wrong"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 原始碼開源時，可以拿到更大的錯誤與 replay 額度",
+            "zh-Hans": "App 源代码开源时，可以拿到更大的错误与 replay 额度",
+            "en": "If the app is open source, get much larger error and replay quotas"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 需要登入或帳號系統時",
+            "zh-Hans": "App 需要登录或账号系统时",
+            "en": "When the app needs sign-in or user accounts"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        },
+        {
+          "program": "cloudflare-free",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要後端 API、資料庫，或放隱私權與支援頁面時",
+            "zh-Hans": "需要后端 API、数据库，或放隐私政策与支持页面时",
+            "en": "For a backend API, a database, or privacy and support pages"
+          }
+        },
+        {
+          "program": "crowdin",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 要做多語系、且原始碼開源時",
+            "zh-Hans": "App 要做多语言、且源代码开源时",
+            "en": "For localization, if the app is open source"
+          }
+        },
+        {
+          "program": "lokalise",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個開源專屬的翻譯管理方案",
+            "zh-Hans": "另一个开源专属的翻译管理方案",
+            "en": "Another localization platform for open source apps"
+          }
+        },
+        {
+          "program": "browserstack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "開源 App 要在多款 iPhone 實機上測試時",
+            "zh-Hans": "开源 App 要在多款 iPhone 真机上测试时",
+            "en": "Test an open source app on many real iPhones"
+          }
+        }
+      ]
+    },
+    {
+      "id": "android-app",
+      "name": {
+        "zh-Hant": "Android App",
+        "zh-Hans": "Android App",
+        "en": "Android App"
+      },
+      "summary": {
+        "zh-Hant": "要做 Android App，先把當機回報、使用分析和封閉測試準備好",
+        "zh-Hans": "要做 Android App，先把崩溃上报、使用分析和封闭测试准备好",
+        "en": "Building an Android app? Set up crash reporting, analytics and closed testing first"
+      },
+      "items": [
+        {
+          "program": "firebase-crashlytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "閃退時自動回報堆疊和機型，Android 機型多更需要",
+            "zh-Hans": "闪退时自动上报堆栈和机型，Android 机型多更需要",
+            "en": "Crash stacks with device details; essential with so many Android devices"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看使用者在哪些畫面流失、哪些功能有人用",
+            "zh-Hans": "看用户在哪些页面流失、哪些功能有人用",
+            "en": "See where users drop off and which features get used"
+          }
+        },
+        {
+          "program": "firebase-app-distribution",
+          "level": "must",
+          "note": {
+            "zh-Hant": "發測試版給封閉測試人員，協助湊滿測試人數和天數",
+            "zh-Hans": "分发测试版给封闭测试人员，帮助凑满测试人数和天数",
+            "en": "Ship test builds to closed testers and meet Play's testing requirements"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "用操作錄影回看使用者卡在哪裡",
+            "zh-Hans": "用录屏回看用户卡在哪里",
+            "en": "Replay sessions to see where users get stuck"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "產品分析、漏斗和 session replay 放在一起",
+            "zh-Hans": "产品分析、漏斗和 session replay 放在一起",
+            "en": "Product analytics, funnels and session replay in one place"
+          }
+        },
+        {
+          "program": "firebase-test-lab",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "在多款 Android 裝置上自動跑測試",
+            "zh-Hans": "在多款 Android 设备上自动跑测试",
+            "en": "Run automated tests on many Android devices"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 需要登入或帳號系統時",
+            "zh-Hans": "App 需要登录或账号系统时",
+            "en": "When the app needs sign-in or user accounts"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        },
+        {
+          "program": "browserstack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "開源 App 要在多款實機上測試時",
+            "zh-Hans": "开源 App 要在多款真机上测试时",
+            "en": "Test an open source app on many real devices"
+          }
+        },
+        {
+          "program": "testingbot",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個開源專屬的實機測試方案",
+            "zh-Hans": "另一个开源专属的真机测试方案",
+            "en": "Another real-device testing program for open source apps"
+          }
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "name": {
+        "zh-Hant": "Web",
+        "zh-Hans": "Web",
+        "en": "Web"
+      },
+      "summary": {
+        "zh-Hant": "做網站或 Web App，免費架站、看流量、掛掉時收到通知",
+        "zh-Hans": "做网站或 Web App，免费建站、看流量、宕机时收到通知",
+        "en": "Building a website or web app? Host it free, track traffic and get alerted when it's down"
+      },
+      "items": [
+        {
+          "program": "cloudflare-free",
+          "level": "must",
+          "note": {
+            "zh-Hant": "Pages 架站、DNS、Workers 後端和 D1 資料庫都免費",
+            "zh-Hans": "Pages 建站、DNS、Workers 后端和 D1 数据库都免费",
+            "en": "Free hosting with Pages, plus DNS, Workers and D1"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看流量從哪裡來、使用者看了哪些頁面",
+            "zh-Hans": "看流量从哪里来、用户看了哪些页面",
+            "en": "See where traffic comes from and which pages people read"
+          }
+        },
+        {
+          "program": "uptimerobot",
+          "level": "must",
+          "note": {
+            "zh-Hant": "網站掛掉時馬上收到通知",
+            "zh-Hans": "网站宕机时马上收到通知",
+            "en": "Get alerted the moment your site goes down"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "操作錄影和熱圖，找出使用者卡住的地方",
+            "zh-Hans": "录屏和热图，找出用户卡住的地方",
+            "en": "Session replays and heatmaps show where users get stuck"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "網站原始碼開源時，用它追蹤前端錯誤",
+            "zh-Hans": "网站源代码开源时，用它追踪前端错误",
+            "en": "Track front-end errors if your site is open source"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "不用開源也能用的前端錯誤追蹤與產品分析",
+            "zh-Hans": "无需开源也能用的前端错误追踪与产品分析",
+            "en": "Error tracking and product analytics without an open source license"
+          }
+        },
+        {
+          "program": "better-stack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "日誌、錯誤追蹤和狀態頁",
+            "zh-Hans": "日志、错误追踪和状态页",
+            "en": "Logs, error tracking and a status page"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "網站需要登入時",
+            "zh-Hans": "网站需要登录时",
+            "en": "When the site needs sign-in"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        }
+      ]
+    },
+    {
+      "id": "saas",
+      "name": {
+        "zh-Hant": "SaaS",
+        "zh-Hans": "SaaS",
+        "en": "SaaS"
+      },
+      "summary": {
+        "zh-Hant": "做有後端和登入的 SaaS，先把帳號、主機和監控搞定",
+        "zh-Hans": "做有后端和登录的 SaaS，先把账号、服务器和监控搞定",
+        "en": "Building a SaaS with a backend and sign-in? Sort out auth, hosting and monitoring first"
+      },
+      "items": [
+        {
+          "program": "clerk",
+          "level": "must",
+          "note": {
+            "zh-Hant": "登入、註冊、帳號和組織管理（或改用 Auth0，二選一）",
+            "zh-Hans": "登录、注册、账号和组织管理（或改用 Auth0，二选一）",
+            "en": "Sign-in, sign-up, users and organizations (or Auth0; pick one)"
+          }
+        },
+        {
+          "program": "cloudflare-free",
+          "level": "must",
+          "note": {
+            "zh-Hant": "後端、資料庫、檔案儲存和 DNS",
+            "zh-Hans": "后端、数据库、文件存储和 DNS",
+            "en": "Backend, database, file storage and DNS"
+          }
+        },
+        {
+          "program": "better-stack",
+          "level": "must",
+          "note": {
+            "zh-Hant": "服務掛掉時收到通知，順便有狀態頁（或改用 UptimeRobot）",
+            "zh-Hans": "服务宕机时收到通知，顺便有状态页（或改用 UptimeRobot）",
+            "en": "Downtime alerts plus a status page (or UptimeRobot)"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或 SCIM 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或 SCIM 时，可以替代 Clerk",
+            "en": "Use instead of Clerk if you need enterprise SSO or SCIM"
+          }
+        },
+        {
+          "program": "uptimerobot",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "只需要簡單的上線監控時，可以取代 Better Stack",
+            "zh-Hans": "只需要简单的在线监控时，可以替代 Better Stack",
+            "en": "Use instead of Better Stack for simple uptime checks"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "產品分析、漏斗和 session replay",
+            "zh-Hans": "产品分析、漏斗和 session replay",
+            "en": "Product analytics, funnels and session replay"
+          }
+        },
+        {
+          "program": "mixpanel",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個產品分析選擇，席次不限",
+            "zh-Hans": "另一个产品分析选择，席位不限",
+            "en": "Another product analytics option, with unlimited seats"
+          }
+        },
+        {
+          "program": "grafana-cloud",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "後端日誌、指標和 traces",
+            "zh-Hans": "后端日志、指标和 traces",
+            "en": "Backend logs, metrics and traces"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "原始碼開源時的錯誤追蹤",
+            "zh-Hans": "源代码开源时的错误追踪",
+            "en": "Error tracking if your code is open source"
+          }
+        }
+      ]
+    }
+  ]
+}

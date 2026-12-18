@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "firebase-crashlytics",
+  "name": "Firebase Crashlytics",
+  "logo": "/logos/firebase.svg",
+  "whatYouGet": {
+    "zh-Hant": "行動 App 免費使用當機回報：自動收集閃退堆疊、裝置型號、系統版本，並依影響人數排序問題（網頁 App 依 Google Cloud 計價）",
+    "zh-Hans": "移动 App 免费使用崩溃上报：自动收集闪退堆栈、设备型号、系统版本，并按影响人数排序问题（Web App 按 Google Cloud 计费）",
+    "en": "Free crash reporting for mobile apps: crash stack traces, device model and OS version, with issues ranked by how many users they affect (web apps use Google Cloud pricing)"
+  },
+  "whyItHelps": {
+    "zh-Hant": "使用者閃退時自動回報堆疊和機型，解決「自己的手機無法重現」的問題，不用等使用者寫信抱怨。",
+    "zh-Hans": "用户闪退时自动上报堆栈和机型，解决「自己手机上复现不了」的问题，不用等用户来反馈。",
+    "en": "When the app crashes on a user's phone you get the stack trace and device details automatically, so bugs you can't reproduce locally still get fixed."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；有 Google 帳號、建立 Firebase 專案即可使用，支援 Android、Apple 平台、Flutter、Unity",
+    "zh-Hans": "无需开源；有 Google 账号、创建 Firebase 项目即可使用，支持 Android、Apple 平台、Flutter、Unity",
+    "en": "No open source license needed; sign in with a Google account and create a Firebase project. Supports Android, Apple platforms, Flutter and Unity"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://firebase.google.com/products/crashlytics",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

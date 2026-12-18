@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "microsoft-clarity",
+  "name": "Microsoft Clarity",
+  "logo": "/logos/microsoft.svg",
+  "whatYouGet": {
+    "zh-Hant": "永久免費、流量不限：操作錄影（session recording）、熱圖、AI 摘要；有 Android、iOS、Flutter、React Native 的行動 SDK",
+    "zh-Hans": "永久免费、流量不限：会话录屏（session recording）、热图、AI 摘要；有 Android、iOS、Flutter、React Native 的移动 SDK",
+    "en": "Free forever with no traffic limits: session recordings, heatmaps and AI summaries, plus mobile SDKs for Android, iOS, Flutter and React Native"
+  },
+  "whyItHelps": {
+    "zh-Hant": "回放使用者出事前點了什麼、卡在哪裡，熱圖一眼看出哪些按鈕沒人點，修 UI 不用再用猜的。",
+    "zh-Hans": "回放用户出问题前点了什么、卡在哪里，热图一眼看出哪些按钮没人点，改 UI 不用再靠猜。",
+    "en": "Replay what users tapped right before something went wrong and see where they get stuck; heatmaps show which buttons nobody uses, so UI fixes aren't guesswork."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；用 Microsoft、Google 或 Facebook 帳號登入，在網站或 App 加上追蹤程式碼即可",
+    "zh-Hans": "无需开源；用 Microsoft、Google 或 Facebook 账号登录，在网站或 App 中加入跟踪代码即可",
+    "en": "No open source license needed; sign in with a Microsoft, Google or Facebook account and add the tracking code or SDK to your site or app"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://clarity.microsoft.com/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

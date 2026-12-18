@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "firebase-app-distribution",
+  "name": "Firebase App Distribution",
+  "logo": "/logos/firebase.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費把 iOS 和 Android 的測試版 App 發給測試人員，可管理測試人員群組，測試人員收到 email 就能安裝",
+    "zh-Hans": "免费把 iOS 和 Android 的测试版 App 分发给测试人员，可管理测试人员分组，测试人员收到邮件就能安装",
+    "en": "Free distribution of pre-release iOS and Android builds to testers, with tester groups and email invites to install"
+  },
+  "whyItHelps": {
+    "zh-Hant": "不用等商店審核就能把新版本送到測試人員手上，也適合 Android 封閉測試找人、湊天數。",
+    "zh-Hans": "不用等商店审核就能把新版本送到测试人员手上，也适合 Android 封闭测试找人、凑天数。",
+    "en": "Get new builds to testers without waiting for store review; also handy for recruiting Android closed-test testers."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；有 Google 帳號、建立 Firebase 專案即可使用",
+    "zh-Hans": "无需开源；有 Google 账号、创建 Firebase 项目即可使用",
+    "en": "No open source license needed; sign in with a Google account and create a Firebase project"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://firebase.google.com/products/app-distribution",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

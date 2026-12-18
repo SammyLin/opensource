@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "auth0",
+  "name": "Auth0 Free",
+  "logo": "/logos/auth0.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費：最多 25,000 個每月活躍使用者（MAU）；含免密碼登入、不限社群登入、5 個 Organizations、1 個 Enterprise Connection、Self-Service SSO、SCIM、1 個自訂網域",
+    "zh-Hans": "免费：最多 25,000 个月活跃用户（MAU）；含无密码登录、不限社交登录、5 个 Organizations、1 个 Enterprise Connection、Self-Service SSO、SCIM、1 个自定义域名",
+    "en": "Free: up to 25,000 monthly active users (MAU), with passwordless login, unlimited social connections, 5 Organizations, 1 Enterprise Connection, Self-Service SSO, SCIM and 1 custom domain"
+  },
+  "whyItHelps": {
+    "zh-Hant": "把登入、社群帳號登入和企業 SSO 交給成熟的認證服務，產品可以專心做功能。",
+    "zh-Hans": "把登录、社交账号登录和企业 SSO 交给成熟的认证服务，产品可以专心做功能。",
+    "en": "Hand sign-in, social login and enterprise SSO to a mature auth service, so you can focus on your product's features."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、註冊不用信用卡；使用自訂網域時需要信用卡驗證",
+    "zh-Hans": "无需开源、注册无需信用卡；使用自定义域名时需要信用卡验证",
+    "en": "No open source license needed and no credit card to sign up; a custom domain requires credit card verification"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://auth0.com/pricing",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}
