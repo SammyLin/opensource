@@ -82,6 +82,14 @@
       ],
       "description": "direct_activation 直接開通 / application_required 要申請 / high_bar 門檻高"
     },
+    "audience": {
+      "enum": [
+        "oss",
+        "free"
+      ],
+      "default": "oss",
+      "description": "選填：oss 開源專屬（省略時視為 oss）/ free 免開源也免費（閉源專案、side project 也能免費用的一般方案）"
+    },
     "category": {
       "type": "array",
       "minItems": 1,

@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "uptimerobot",
+  "name": "UptimeRobot Free",
+  "whatYouGet": {
+    "zh-Hant": "免費 50 個 monitor，每 5 分鐘檢查一次；1 個基本狀態頁、資料保留 3 個月、最多 5 個通知整合",
+    "zh-Hans": "免费 50 个 monitor，每 5 分钟检查一次；1 个基础状态页、数据保留 3 个月、最多 5 个通知集成",
+    "en": "Free: 50 monitors checked every 5 minutes, 1 basic status page, 3 months of data retention and up to 5 integrations"
+  },
+  "whyItHelps": {
+    "zh-Hant": "網站、API 或伺服器連不上時，用 email 或其他管道通知你，比使用者先發現服務掛了。",
+    "zh-Hans": "网站、API 或服务器连不上时，通过邮件或其他渠道通知你，比用户先发现服务挂了。",
+    "en": "Get notified by email or other channels when your site, API or server stops responding, before your users notice."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；個人和商業專案都能用，註冊即可使用",
+    "zh-Hans": "无需开源、无需信用卡；个人和商业项目都能用，注册即可使用",
+    "en": "No open source license or credit card needed; allowed for personal and commercial projects. Sign up and start"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://uptimerobot.com/pricing/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

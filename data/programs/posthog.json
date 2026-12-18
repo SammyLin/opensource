@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "posthog",
+  "name": "PostHog Free",
+  "logo": "/logos/posthog.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月免費：產品分析 1,000,000 個事件、session replay 5,000 筆（行動版 2,500 筆）、錯誤追蹤 100,000 個例外、feature flag 1,000,000 次請求、日誌 10 GB；資料保留 1 年",
+    "zh-Hans": "每月免费：产品分析 1,000,000 个事件、session replay 5,000 条（移动端 2,500 条）、错误追踪 100,000 个异常、feature flag 1,000,000 次请求、日志 10 GB；数据保留 1 年",
+    "en": "Free every month: 1,000,000 product analytics events, 5,000 session replays (2,500 mobile), 100,000 error tracking exceptions, 1,000,000 feature flag requests and 10 GB of logs; 1-year data retention"
+  },
+  "whyItHelps": {
+    "zh-Hant": "分析、操作錄影、錯誤追蹤、功能開關放在同一個工具，小團隊不用串好幾家服務，就能看漏斗和留存。",
+    "zh-Hans": "分析、录屏、错误追踪、功能开关在同一个工具里，小团队不用接好几家服务，就能看漏斗和留存。",
+    "en": "Analytics, session replay, error tracking and feature flags in one tool, so a small team can track funnels and retention without wiring up several services."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用，免費方案限 1 個專案，額度每月重置",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用，免费方案限 1 个项目，额度每月重置",
+    "en": "No open source license or credit card needed; sign up and start. The free plan includes 1 project, and allowances reset monthly"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://posthog.com/pricing",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

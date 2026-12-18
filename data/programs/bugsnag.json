@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "bugsnag",
+  "name": "Bugsnag for Open Source",
+  "logo": "/logos/bugsnag.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費使用 Standard 方案：每月最多 15,000 個事件、最多 15 位協作者，含 Releases Dashboard 與 Session Tracking",
+    "zh-Hans": "免费使用 Standard 方案：每月最多 15,000 个事件、最多 15 位协作者，含 Releases Dashboard 与 Session Tracking",
+    "en": "Free Standard plan: up to 15,000 events per month and up to 15 collaborators, with the Releases Dashboard and Session Tracking"
+  },
+  "whyItHelps": {
+    "zh-Hant": "App 或服務出錯、當機時自動回報錯誤與堆疊，依版本看穩定度，不用等使用者回報才知道哪裡壞了。",
+    "zh-Hans": "App 或服务出错、崩溃时自动上报错误和堆栈，按版本查看稳定性，不用等用户反馈才知道哪里坏了。",
+    "en": "Errors and crashes are reported automatically with stack traces, and stability is tracked per release, so you find out what broke without waiting for user reports."
+  },
+  "requirements": {
+    "zh-Hant": "需有開源授權（或非營利政府證明），專案須為非商業、非政治、非冒犯性、非宗教性質；README 要連到專案，並放 Bugsnag logo 連回 bugsnag.com；填表申請",
+    "zh-Hans": "需有开源许可证（或非营利政府证明），项目须为非商业、非政治、非冒犯性、非宗教性质；README 要链接到项目，并放 Bugsnag logo 链接回 bugsnag.com；填表申请",
+    "en": "Open source license (or a non-profit government certificate); the project must be non-commercial, non-political, non-offensive and non-religious. Add the Bugsnag logo with a link to bugsnag.com in your README or site, then apply via the form"
+  },
+  "type": "application_required",
+  "category": [
+    "observability"
+  ],
+  "link": "https://www.bugsnag.com/open-source/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

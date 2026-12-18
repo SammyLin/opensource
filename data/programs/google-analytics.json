@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "google-analytics",
+  "name": "Google Analytics",
+  "logo": "/logos/googleanalytics.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費的網站與 App 流量分析：使用者來源、頁面與畫面瀏覽、事件、轉換、即時報表；App 可透過 Firebase 的 Google Analytics 免費使用",
+    "zh-Hans": "免费的网站与 App 流量分析：用户来源、页面与屏幕浏览、事件、转化、实时报表；App 可通过 Firebase 的 Google Analytics 免费使用",
+    "en": "Free web and app analytics: traffic sources, page and screen views, events, conversions and real-time reports; apps can use it at no cost through Google Analytics for Firebase"
+  },
+  "whyItHelps": {
+    "zh-Hant": "知道使用者從哪裡來、在哪個畫面流失、哪些功能真的有人用，決定下一步要做什麼有數據可以看。",
+    "zh-Hans": "知道用户从哪里来、在哪个页面流失、哪些功能真的有人用，决定下一步做什么有数据可依。",
+    "en": "See where users come from, where they drop off and which features they actually use, so you can decide what to build next from data."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；用 Google 帳號建立 Google Analytics 資源，在網站或 App 加上追蹤程式碼即可（Analytics 360 是另外的付費版）",
+    "zh-Hans": "无需开源；用 Google 账号创建 Google Analytics 媒体资源，在网站或 App 中加入跟踪代码即可（Analytics 360 是另外的付费版）",
+    "en": "No open source license needed; create a Google Analytics property with a Google account and add the tag or SDK (Analytics 360 is a separate paid product)"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://marketingplatform.google.com/about/analytics/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}
