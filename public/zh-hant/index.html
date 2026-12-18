@@ -119,6 +119,20 @@
         .legend div { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; font-size: 14px; color: var(--color-text-subtle); }
         .legend .badge { margin-bottom: 6px; }
 
+        .stacks { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 20px; margin-bottom: 32px; display: grid; gap: 16px; }
+        .stacks-head h2 { font-size: 20px; line-height: 1.3; margin-bottom: 2px; }
+        .stacks-head p { font-size: 14px; color: var(--color-text-subtle); }
+        #stack-groups { display: grid; gap: 20px; }
+        .stack-group h3 { font-size: 13px; font-weight: 600; color: var(--color-text-muted); margin-bottom: 8px; }
+        .stack-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+        .stack-item { display: flex; gap: 12px; align-items: flex-start; height: 100%; padding: 12px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); text-decoration: none; }
+        .stack-item:hover { border-color: var(--color-border-hover); box-shadow: var(--shadow-md); }
+        .stack-item .brand { width: 40px; height: 40px; }
+        .stack-item .brand img { width: 22px; height: 22px; }
+        .stack-item strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.35; }
+        .stack-item:hover strong { color: var(--color-accent-dark); }
+        .stack-item .note { display: block; font-size: 13px; color: var(--color-text-subtle); margin: 2px 0 6px; }
+
         .toolbar { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; margin-bottom: 16px; display: grid; gap: 12px; }
         .search { display: flex; align-items: center; gap: 8px; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0 12px; color: var(--color-text-muted); background: var(--color-bg); }
         .search:focus-within { border-color: var(--color-focus); }
@@ -148,6 +162,7 @@
         .type-direct_activation { background: var(--color-badge-green-bg); color: var(--color-badge-green-text); }
         .type-application_required { background: var(--color-badge-yellow-bg); color: var(--color-badge-yellow-text); }
         .type-high_bar { background: var(--color-badge-red-bg); color: var(--color-badge-red-text); }
+        .badge-free { background: transparent; color: var(--color-accent-dark); border: 1px solid var(--color-accent); padding: 1px 9px; }
         .pending { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
         .tag { padding: 2px 8px; background: var(--color-bg); border-radius: var(--radius-sm); font-size: 12px; color: var(--color-text-subtle); }
         .card dl { font-size: 14px; color: var(--color-text-subtle); display: grid; gap: 8px; }
@@ -235,6 +250,8 @@
             .ai-prompt .share-btn { justify-content: center; }
             .legend { grid-template-columns: 1fr; }
             .programs { grid-template-columns: 1fr; }
+            .stacks { padding: 16px; }
+            .stack-list { grid-template-columns: 1fr; }
             .row-label { width: 100%; }
             .contribute { padding: 24px; }
         }
@@ -290,10 +307,10 @@
       "isPartOf": {
         "@id": "https://opensource.3mi.ai/#website"
       },
-      "dateModified": "2026-12-13",
+      "dateModified": "2026-12-18",
       "mainEntity": {
         "@type": "ItemList",
-        "numberOfItems": 52,
+        "numberOfItems": 66,
         "itemListElement": [
           {
             "@type": "ListItem",
@@ -333,328 +350,426 @@
           {
             "@type": "ListItem",
             "position": 6,
+            "name": "Auth0 Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/auth0/",
+            "description": "把登入、社群帳號登入和企業 SSO 交給成熟的認證服務，產品可以專心做功能。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 7,
             "name": "AWS Cloud Credits for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/aws/",
             "description": "用雲端點數支付 CI 跑者、效能測試環境與檔案儲存，把經費留給專案本身。"
           },
           {
             "@type": "ListItem",
-            "position": 7,
+            "position": 8,
+            "name": "Better Stack Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/better-stack/",
+            "description": "網站或 API 掛掉、排程沒跑時馬上通知你，再加上狀態頁和錯誤追蹤，一個人也能顧好線上服務。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 9,
             "name": "Blacksmith OSS Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/blacksmith/",
             "description": "把 GitHub Actions 換到效能更高的 runner，只要改一行 runs-on，CI 等待時間縮短，貢獻者更快拿到測試結果。"
           },
           {
             "@type": "ListItem",
-            "position": 8,
+            "position": 10,
             "name": "BrowserStack Open Source Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/browserstack/",
             "description": "不用自己準備一堆裝置，就能在各種瀏覽器和真實手機上測試，確保使用者那邊都能正常運作。"
           },
           {
             "@type": "ListItem",
-            "position": 9,
+            "position": 11,
+            "name": "Bugsnag for Open Source",
+            "url": "https://opensource.3mi.ai/zh-hant/p/bugsnag/",
+            "description": "App 或服務出錯、當機時自動回報錯誤與堆疊，依版本看穩定度，不用等使用者回報才知道哪裡壞了。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 12,
             "name": "Buildkite for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/buildkite/",
             "description": "在自己的機器或雲端上執行 CI/CD 管線，可公開建置頁面讓貢獻者查看結果，Bazel、Rails 等大型開源專案都在使用。"
           },
           {
             "@type": "ListItem",
-            "position": 10,
+            "position": 13,
             "name": "CircleCI Open Source Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/circleci/",
             "description": "每個 PR 自動跑測試與建置，包含 macOS 環境，不必自架 CI 機器就能確認變更沒有弄壞東西。"
           },
           {
             "@type": "ListItem",
-            "position": 11,
+            "position": 14,
             "name": "Claude for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/claude/",
             "description": "用 AI 協助 review PR、整理 issue、撰寫文件與測試、規劃重構，把維護者有限的時間留給真正需要判斷的地方。"
           },
           {
             "@type": "ListItem",
-            "position": 12,
+            "position": 15,
+            "name": "Clerk Hobby",
+            "url": "https://opensource.3mi.ai/zh-hant/p/clerk/",
+            "description": "登入、註冊、帳號管理和組織功能直接套用現成元件，不用自己寫認證和處理密碼安全。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 16,
+            "name": "Cloudflare Free Plan",
+            "url": "https://opensource.3mi.ai/zh-hant/p/cloudflare-free/",
+            "description": "網站、API、資料庫、檔案儲存和 DNS 都能放在同一個免費方案，side project 上線不用先付主機費。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 17,
             "name": "Cloudflare Project Alexandria",
             "url": "https://opensource.3mi.ai/zh-hant/p/cloudflare/",
             "description": "用 Cloudflare 的 CDN 與防護加速全球下載、擋下攻擊，R2 也適合存放建置產物與套件。"
           },
           {
             "@type": "ListItem",
-            "position": 13,
+            "position": 18,
             "name": "Cloudsmith Open-Source Hosting",
             "url": "https://opensource.3mi.ai/zh-hant/p/cloudsmith/",
             "description": "用同一個地方發佈 Docker 映像、deb/rpm、npm、PyPI 等 30 多種格式的套件，透過 CDN 讓使用者穩定下載。"
           },
           {
             "@type": "ListItem",
-            "position": 14,
+            "position": 19,
             "name": "Codacy Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/codacy/",
             "description": "自動在 PR 上標出程式碼品質與安全問題，讓不同貢獻者寫的程式碼維持一致標準。"
           },
           {
             "@type": "ListItem",
-            "position": 15,
+            "position": 20,
             "name": "Codecov for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/codecov/",
             "description": "在 PR 上直接看到新程式碼有沒有被測試覆蓋，README 也能放覆蓋率徽章，讓使用者對專案品質更有信心。"
           },
           {
             "@type": "ListItem",
-            "position": 16,
+            "position": 21,
             "name": "CodeRabbit for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/coderabbit/",
             "description": "每個 PR 先由 AI 逐行 review 並整理摘要，維護者能更快消化外部貢獻者送來的 PR。"
           },
           {
             "@type": "ListItem",
-            "position": 17,
+            "position": 22,
             "name": "CodSpeed for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/codspeed/",
             "description": "在 CI 裡持續跑基準測試，PR 上直接標出效能退步，避免慢下來的程式碼被合併。"
           },
           {
             "@type": "ListItem",
-            "position": 18,
+            "position": 23,
             "name": "Crowdin for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/crowdin/",
             "description": "社群志工直接在網頁上翻譯介面字串，譯文同步回 repo，輕鬆做出多語系版本。"
           },
           {
             "@type": "ListItem",
-            "position": 19,
+            "position": 24,
             "name": "Cypress Cloud Open Source Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/cypress-cloud/",
             "description": "集中記錄 Cypress 端對端與元件測試的結果、截圖和影片，並把測試分散到多台機器平行跑，縮短 CI 時間。"
           },
           {
             "@type": "ListItem",
-            "position": 20,
+            "position": 25,
             "name": "Datadog for Open Source Projects",
             "url": "https://opensource.3mi.ai/zh-hant/p/datadog/",
             "description": "在同一處看到專案基礎設施（CI、套件伺服器、網站）的指標、日誌與追蹤，出問題能更快定位。"
           },
           {
             "@type": "ListItem",
-            "position": 21,
+            "position": 26,
             "name": "DeepSource Open Source Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/deepsource/",
             "description": "每次 commit 和 PR 自動做靜態分析，及早抓出 bug、反模式與安全問題。"
           },
           {
             "@type": "ListItem",
-            "position": 22,
+            "position": 27,
             "name": "Docker-Sponsored Open Source Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/docker/",
             "description": "使用者從 Docker Hub 拉你的映像不會撞到次數限制，加上認證徽章讓大家知道這是官方可信的映像，採用門檻更低。"
           },
           {
             "@type": "ListItem",
-            "position": 23,
+            "position": 28,
             "name": "Fastly Fast Forward",
             "url": "https://opensource.3mi.ai/zh-hant/p/fastly/",
             "description": "套件下載、文件站等高流量內容透過 Fastly 的邊緣網路傳送，更快也更省頻寬費用。"
           },
           {
             "@type": "ListItem",
-            "position": 24,
+            "position": 29,
+            "name": "Firebase App Distribution",
+            "url": "https://opensource.3mi.ai/zh-hant/p/firebase-app-distribution/",
+            "description": "不用等商店審核就能把新版本送到測試人員手上，也適合 Android 封閉測試找人、湊天數。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 30,
+            "name": "Firebase Crashlytics",
+            "url": "https://opensource.3mi.ai/zh-hant/p/firebase-crashlytics/",
+            "description": "使用者閃退時自動回報堆疊和機型，解決「自己的手機無法重現」的問題，不用等使用者寫信抱怨。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 31,
+            "name": "Firebase Test Lab",
+            "url": "https://opensource.3mi.ai/zh-hant/p/firebase-test-lab/",
+            "description": "在 Google 機房的多款 Android 和 iOS 裝置上自動跑測試，手邊沒有那麼多台手機也能抓到特定機型的問題。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 32,
             "name": "GitBook Community Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/gitbook/",
             "description": "團隊可以一起編寫文件，並透過 Git Sync 讓社群直接對 GitHub／GitLab 發 PR 修改文件，不需要付費席位。"
           },
           {
             "@type": "ListItem",
-            "position": 25,
+            "position": 33,
             "name": "GitGuardian for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/gitguardian/",
             "description": "有人不小心把金鑰或密碼 commit 進 repo 時立即警示，降低憑證外洩被濫用的風險。"
           },
           {
             "@type": "ListItem",
-            "position": 26,
+            "position": 34,
             "name": "GitHub Copilot Pro for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/github-copilot/",
             "description": "編輯器裡的 AI 程式碼補全與對話，加快寫功能、補測試，也更快看懂貢獻者送來的陌生程式碼。"
           },
           {
             "@type": "ListItem",
-            "position": 27,
+            "position": 35,
             "name": "GitLab for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/gitlab/",
             "description": "用頂級方案的安全掃描、合規與規劃功能管理專案，CI 額度也更充裕。"
           },
           {
             "@type": "ListItem",
-            "position": 28,
+            "position": 36,
+            "name": "Google Analytics",
+            "url": "https://opensource.3mi.ai/zh-hant/p/google-analytics/",
+            "description": "知道使用者從哪裡來、在哪個畫面流失、哪些功能真的有人用，決定下一步要做什麼有數據可以看。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 37,
             "name": "Gradle Develocity for OSS",
             "url": "https://opensource.3mi.ai/zh-hant/p/gradle-develocity/",
             "description": "Gradle 或 Maven 專案可用建置快取加速 CI，並分析不穩定測試與建置失敗的原因。"
           },
           {
             "@type": "ListItem",
-            "position": 29,
+            "position": 38,
+            "name": "Grafana Cloud Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/grafana-cloud/",
+            "description": "把後端的指標、日誌、traces 集中在 Grafana 儀表板，服務變慢或出錯時能找到原因。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 39,
             "name": "Greptile for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/greptile/",
             "description": "在 Pull Request 上自動留下 AI 審查意見，依整個程式碼庫的脈絡找出錯誤，減輕維護者審查外部貢獻的負擔。"
           },
           {
             "@type": "ListItem",
-            "position": 30,
+            "position": 40,
             "name": "JetBrains Open Source License",
             "url": "https://opensource.3mi.ai/zh-hant/p/jetbrains/",
             "description": "IntelliJ IDEA、PyCharm、WebStorm、GoLand 等專業 IDE 全部可用，重構、除錯、程式碼分析更順手，寫碼和 review 都更有效率。"
           },
           {
             "@type": "ListItem",
-            "position": 31,
+            "position": 41,
             "name": "Lokalise for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/lokalise/",
             "description": "管理 App 與網站的多語系字串，串接儲存庫和開發流程，讓翻譯和版本發布同步進行。"
           },
           {
             "@type": "ListItem",
-            "position": 32,
+            "position": 42,
             "name": "Mergify Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/mergify/",
             "description": "合併前用最新的 main 重新驗證，避免多個各自通過 CI 的 PR 合在一起後把 main 弄壞。"
           },
           {
             "@type": "ListItem",
-            "position": 33,
+            "position": 43,
+            "name": "Microsoft Clarity",
+            "url": "https://opensource.3mi.ai/zh-hant/p/microsoft-clarity/",
+            "description": "回放使用者出事前點了什麼、卡在哪裡，熱圖一眼看出哪些按鈕沒人點，修 UI 不用再用猜的。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 44,
             "name": "Mintlify OSS Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/mintlify/",
             "description": "用自己的網域架設文件網站，搭配互動式 API 參考，並透過分析了解讀者在看哪些頁面。"
           },
           {
             "@type": "ListItem",
-            "position": 34,
+            "position": 45,
+            "name": "Mixpanel Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/mixpanel/",
+            "description": "用漏斗和留存報表看使用者在哪一步放棄、哪些人會回來，適合想把產品數據看清楚的獨立開發者。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 46,
             "name": "Neon Open Source Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/neon/",
             "description": "提供維護者直接的現金支持，不限定專案要使用 Neon 或 Postgres；額度可用在 Neon 的無伺服器 Postgres 資料庫。"
           },
           {
             "@type": "ListItem",
-            "position": 35,
+            "position": 47,
             "name": "Netlify Open Source Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/netlify/",
             "description": "文件站與專案官網免費託管，所有維護者都能加入同一個團隊管理部署。"
           },
           {
             "@type": "ListItem",
-            "position": 36,
+            "position": 48,
             "name": "OpenAI Codex for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/openai-codex/",
             "description": "用 AI 程式代理直接接手修 bug、寫測試、review PR 等任務；有條件提供的 Codex Security 還能協助找出安全漏洞。"
           },
           {
             "@type": "ListItem",
-            "position": 37,
+            "position": 49,
+            "name": "PostHog Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/posthog/",
+            "description": "分析、操作錄影、錯誤追蹤、功能開關放在同一個工具，小團隊不用串好幾家服務，就能看漏斗和留存。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 50,
             "name": "Read the Docs Community",
             "url": "https://opensource.3mi.ai/zh-hant/p/read-the-docs/",
             "description": "每次推送到 Git 儲存庫時自動建置並發佈文件（支援 Sphinx、MkDocs 等），並保留多個版本的文件。"
           },
           {
             "@type": "ListItem",
-            "position": 38,
+            "position": 51,
             "name": "Sauce Labs Open Sauce",
             "url": "https://opensource.3mi.ai/zh-hant/p/saucelabs/",
             "description": "在雲端自動跑跨瀏覽器測試，改前端時能及早發現只在特定瀏覽器出現的 bug。"
           },
           {
             "@type": "ListItem",
-            "position": 39,
+            "position": 52,
             "name": "Sentry for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/sentry/",
             "description": "使用者遇到的錯誤和當機會自動回報並附上 stack trace，不必等人開 issue 才知道哪裡壞了，修 bug 更快。"
           },
           {
             "@type": "ListItem",
-            "position": 40,
+            "position": 53,
             "name": "SignPath Foundation",
             "url": "https://opensource.3mi.ai/zh-hant/p/signpath/",
             "description": "讓發佈的 Windows 執行檔等二進位檔帶有可信任的數位簽章，減少使用者下載時遇到的安全警告，也能確認檔案沒被竄改。"
           },
           {
             "@type": "ListItem",
-            "position": 41,
+            "position": 54,
             "name": "Snyk for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/snyk/",
             "description": "持續掃描相依套件與程式碼的已知漏洞，並自動開 PR 升級修補，讓專案的安全狀態一直保持在最新。"
           },
           {
             "@type": "ListItem",
-            "position": 42,
+            "position": 55,
             "name": "Socket for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/socket/",
             "description": "在 PR 階段就攔下惡意或可疑的相依套件（例如被植入後門的套件），避免供應鏈攻擊經由你的專案傳給下游使用者。"
           },
           {
             "@type": "ListItem",
-            "position": 43,
+            "position": 56,
             "name": "SonarQube Cloud for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/sonarqube-cloud/",
             "description": "每個 PR 自動檢查 bug、程式碼異味與安全熱點，讓貢獻者送進來的程式碼品質一致，減輕維護者 review 負擔。"
           },
           {
             "@type": "ListItem",
-            "position": 44,
+            "position": 57,
             "name": "Tailscale Community on GitHub",
             "url": "https://opensource.3mi.ai/zh-hant/p/tailscale/",
             "description": "不用架 VPN 或開放公網連接埠，維護者就能安全連到專案的測試機、建置機與內部服務。"
           },
           {
             "@type": "ListItem",
-            "position": 45,
+            "position": 58,
             "name": "Termius for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/termius/",
             "description": "維護團隊共用主機清單與連線設定，部署和維運專案伺服器更方便。"
           },
           {
             "@type": "ListItem",
-            "position": 46,
+            "position": 59,
             "name": "TestingBot for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/testingbot/",
             "description": "在真實瀏覽器和 iOS／Android 實機上跑自動化測試，及早抓到相容性問題。"
           },
           {
             "@type": "ListItem",
-            "position": 47,
+            "position": 60,
             "name": "TestMu AI (formerly LambdaTest) for Open Source",
             "url": "https://opensource.3mi.ai/zh-hant/p/testmu-ai/",
             "description": "不必自備各種瀏覽器與手機，就能在雲端跑跨瀏覽器與真機測試，提早發現相容性問題。"
           },
           {
             "@type": "ListItem",
-            "position": 48,
+            "position": 61,
             "name": "Transifex Open Source Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/transifex/",
             "description": "集中管理介面字串和文件的翻譯，讓社群志工在網頁上協作翻譯，譯文再同步回儲存庫。"
           },
           {
             "@type": "ListItem",
-            "position": 49,
+            "position": 62,
             "name": "Travis CI OSS Credits",
             "url": "https://opensource.3mi.ai/zh-hant/p/travis-ci/",
             "description": "在每次 push 和 PR 時自動跑測試與建置，支援多種語言和作業系統矩陣。"
           },
           {
             "@type": "ListItem",
-            "position": 50,
+            "position": 63,
+            "name": "UptimeRobot Free",
+            "url": "https://opensource.3mi.ai/zh-hant/p/uptimerobot/",
+            "description": "網站、API 或伺服器連不上時，用 email 或其他管道通知你，比使用者先發現服務掛了。"
+          },
+          {
+            "@type": "ListItem",
+            "position": 64,
             "name": "Vercel Open Source Program",
             "url": "https://opensource.3mi.ai/zh-hant/p/vercel/",
             "description": "一整年的託管額度讓文件站、Demo 與範例專案可以放心上線。"
           },
           {
             "@type": "ListItem",
-            "position": 51,
+            "position": 65,
             "name": "Hosted Weblate Libre Plan",
             "url": "https://opensource.3mi.ai/zh-hant/p/weblate/",
             "description": "與 Git 緊密整合的開源翻譯平台，譯文連同譯者署名 commit 回 repo，資料存放在歐盟。"
           },
           {
             "@type": "ListItem",
-            "position": 52,
+            "position": 66,
             "name": "Zulip Cloud Standard Sponsorship",
             "url": "https://opensource.3mi.ai/zh-hant/p/zulip/",
             "description": "以話題（topic）分串的聊天室，社群討論不會被洗掉，非同步協作的開源社群特別好用。"
@@ -704,10 +819,10 @@
     <main class="wrap">
         <div id="list-view">
         <section class="hero">
-            <h1 data-t="h1">做開源，這些工具可以免費用</h1>
-            <p class="lead" data-t="lead">很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。這裡把它們整理成一頁，每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。</p>
+            <h1 data-t="h1">做開源或 side project，這些工具可以免費用</h1>
+            <p class="lead" data-t="lead">很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。也收錄不用開源、side project 和獨立 App 也能免費用的方案。每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。</p>
             <p class="why" data-t="why">資訊散落在各家官網、條件又常改，所以每筆都附官方連結與最後驗證日期。看到過期資訊，歡迎直接發 PR 修正。</p>
-            <p class="why" id="updated">資料更新於 2026-12-13</p>
+            <p class="why" id="updated">資料更新於 2026-12-18</p>
             <div class="ai-prompt">
                 <div class="ai-head"><svg class="icon"><use href="#i-bot"></use></svg><span><strong data-t="ai-title">用 AI 幫你查</strong> <span data-t="ai-desc">在你的專案裡把這段貼給 Claude Code、Codex、Cursor 等 AI 工具，它會檢查這個 repo 可以申請哪些方案。</span></span></div>
                 <div class="ai-row">
@@ -723,21 +838,312 @@
             <div><span class="badge type-high_bar" data-t="type-high_bar">門檻高</span><p data-t="legend-high_bar">要求星數、下載量或知名度，適合較大的專案。</p></div>
         </section>
 
+        <section class="stacks" id="stacks" aria-labelledby="stacks-title">
+            <div class="stacks-head">
+                <h2 id="stacks-title" data-t="stacks-title">情境推薦組合</h2>
+                <p data-t="stacks-desc">不知道從哪裡開始？挑一個情境，看看建議先用哪些方案。</p>
+            </div>
+            <div class="row" id="stack-row"><button class="chip" data-stack="ios-app" aria-pressed="true">iOS App</button><button class="chip" data-stack="android-app" aria-pressed="false">Android App</button><button class="chip" data-stack="web" aria-pressed="false">Web</button><button class="chip" data-stack="saas" aria-pressed="false">SaaS</button></div>
+            <p class="why" id="stack-summary">要做 iOS App，先把當機回報、使用分析和測試版發佈裝好</p>
+            <div id="stack-groups"><section class="stack-group"><h3>必用</h3><ul class="stack-list"><li><a class="stack-item" href="/zh-hant/p/firebase-crashlytics/"><span class="brand"><img src="/logos/firebase.svg" alt="" width="22" height="22"></span><span><strong>Firebase Crashlytics</strong><span class="note">閃退時自動回報堆疊、機型和系統版本，解決「無法重現」</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/google-analytics/"><span class="brand"><img src="/logos/googleanalytics.svg" alt="" width="22" height="22"></span><span><strong>Google Analytics</strong><span class="note">看使用者在哪些畫面流失、哪些功能有人用</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/firebase-app-distribution/"><span class="brand"><img src="/logos/firebase.svg" alt="" width="22" height="22"></span><span><strong>Firebase App Distribution</strong><span class="note">TestFlight 之外，把測試版直接發給測試人員</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li></ul></section><section class="stack-group"><h3>選用</h3><ul class="stack-list"><li><a class="stack-item" href="/zh-hant/p/microsoft-clarity/"><span class="brand"><img src="/logos/microsoft.svg" alt="" width="22" height="22"></span><span><strong>Microsoft Clarity</strong><span class="note">用操作錄影回看使用者出事前點了什麼</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/sentry/"><span class="brand"><img src="/logos/sentry.svg" alt="" width="22" height="22"></span><span><strong>Sentry for Open Source</strong><span class="note">App 原始碼開源時，可以拿到更大的錯誤與 replay 額度</span><span class="meta"><span class="badge type-application_required">要申請</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/clerk/"><span class="brand"><img src="/logos/clerk.svg" alt="" width="22" height="22"></span><span><strong>Clerk Hobby</strong><span class="note">App 需要登入或帳號系統時</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/auth0/"><span class="brand"><img src="/logos/auth0.svg" alt="" width="22" height="22"></span><span><strong>Auth0 Free</strong><span class="note">需要企業 SSO 或想用 Auth0 時，可以取代 Clerk</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/cloudflare-free/"><span class="brand"><img src="/logos/cloudflare.svg" alt="" width="22" height="22"></span><span><strong>Cloudflare Free Plan</strong><span class="note">需要後端 API、資料庫，或放隱私權與支援頁面時</span><span class="meta"><span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/crowdin/"><span class="brand"><img src="/logos/crowdin.svg" alt="" width="22" height="22"></span><span><strong>Crowdin for Open Source</strong><span class="note">App 要做多語系、且原始碼開源時</span><span class="meta"><span class="badge type-application_required">要申請</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/lokalise/"><span class="brand mono" aria-hidden="true">L</span><span><strong>Lokalise for Open Source</strong><span class="note">另一個開源專屬的翻譯管理方案</span><span class="meta"><span class="badge type-application_required">要申請</span></span></span></a></li><li><a class="stack-item" href="/zh-hant/p/browserstack/"><span class="brand mono" aria-hidden="true">B</span><span><strong>BrowserStack Open Source Program</strong><span class="note">開源 App 要在多款 iPhone 實機上測試時</span><span class="meta"><span class="badge type-application_required">要申請</span></span></span></a></li></ul></section></div>
+        </section>
+
         <section class="toolbar">
             <label class="search">
                 <svg class="icon"><use href="#i-search"></use></svg>
                 <input type="search" id="q" autocomplete="off" data-t-placeholder="search" placeholder="搜尋方案名稱、內容或條件…">
             </label>
-            <div class="row" id="type-row"><span class="row-label">申請難度</span><button class="chip" data-group="type" data-value="" aria-pressed="true">全部 <span class="n">52</span></button><button class="chip" data-group="type" data-value="direct_activation" aria-pressed="false">直接開通 <span class="n">13</span></button><button class="chip" data-group="type" data-value="application_required" aria-pressed="false">要申請 <span class="n">32</span></button><button class="chip" data-group="type" data-value="high_bar" aria-pressed="false">門檻高 <span class="n">7</span></button></div>
-            <div class="row" id="cat-row"><span class="row-label">CNCF 分類</span><button class="chip" data-group="cat" data-value="" aria-pressed="true">全部 <span class="n">52</span></button><button class="chip" data-group="cat" data-value="container_registry" aria-pressed="false">容器映像倉庫 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="security_compliance" aria-pressed="false">安全與合規 <span class="n">8</span></button><button class="chip" data-group="cat" data-value="key_management" aria-pressed="false">金鑰與機密管理 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="cloud_native_network" aria-pressed="false">雲原生網路 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="app_definition_image_build" aria-pressed="false">應用定義與開發環境 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="ci_cd" aria-pressed="false">持續整合與交付 <span class="n">13</span></button><button class="chip" data-group="cat" data-value="database" aria-pressed="false">資料庫 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="serverless_hosted" aria-pressed="false">託管平台 <span class="n">6</span></button><button class="chip" data-group="cat" data-value="observability" aria-pressed="false">可觀測性 <span class="n">3</span></button><button class="chip" data-group="cat" data-value="ai_agent" aria-pressed="false">AI Agent <span class="n">5</span></button><button class="chip" data-group="cat" data-value="collaboration" aria-pressed="false">協作與溝通 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="docs_localization" aria-pressed="false">文件與在地化 <span class="n">8</span></button></div>
+            <div class="row" id="audience-row"><span class="row-label">適用對象</span><button class="chip" data-group="audience" data-value="" aria-pressed="true">全部 <span class="n">66</span></button><button class="chip" data-group="audience" data-value="oss" aria-pressed="false">開源專屬 <span class="n">53</span></button><button class="chip" data-group="audience" data-value="free" aria-pressed="false">免開源也免費 <span class="n">13</span></button></div>
+            <div class="row" id="type-row"><span class="row-label">申請難度</span><button class="chip" data-group="type" data-value="" aria-pressed="true">全部 <span class="n">66</span></button><button class="chip" data-group="type" data-value="direct_activation" aria-pressed="false">直接開通 <span class="n">26</span></button><button class="chip" data-group="type" data-value="application_required" aria-pressed="false">要申請 <span class="n">33</span></button><button class="chip" data-group="type" data-value="high_bar" aria-pressed="false">門檻高 <span class="n">7</span></button></div>
+            <div class="row" id="cat-row"><span class="row-label">CNCF 分類</span><button class="chip" data-group="cat" data-value="" aria-pressed="true">全部 <span class="n">66</span></button><button class="chip" data-group="cat" data-value="container_registry" aria-pressed="false">容器映像倉庫 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="security_compliance" aria-pressed="false">安全與合規 <span class="n">10</span></button><button class="chip" data-group="cat" data-value="key_management" aria-pressed="false">金鑰與機密管理 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="cloud_native_network" aria-pressed="false">雲原生網路 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="app_definition_image_build" aria-pressed="false">應用定義與開發環境 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="ci_cd" aria-pressed="false">持續整合與交付 <span class="n">15</span></button><button class="chip" data-group="cat" data-value="database" aria-pressed="false">資料庫 <span class="n">1</span></button><button class="chip" data-group="cat" data-value="serverless_hosted" aria-pressed="false">託管平台 <span class="n">7</span></button><button class="chip" data-group="cat" data-value="observability" aria-pressed="false">可觀測性 <span class="n">12</span></button><button class="chip" data-group="cat" data-value="ai_agent" aria-pressed="false">AI Agent <span class="n">5</span></button><button class="chip" data-group="cat" data-value="collaboration" aria-pressed="false">協作與溝通 <span class="n">2</span></button><button class="chip" data-group="cat" data-value="docs_localization" aria-pressed="false">文件與在地化 <span class="n">8</span></button></div>
         </section>
 
         <div class="status">
-            <span id="count" aria-live="polite">共 52 個方案</span>
+            <span id="count" aria-live="polite">共 66 個方案</span>
             <button class="link-btn" id="clear" hidden=""><svg class="icon"><use href="#i-x"></use></svg><span data-t="clear">清除篩選</span></button>
         </div>
 
         <section class="programs" id="programs">
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/auth0.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/auth0/">Auth0 Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>把登入、社群帳號登入和企業 SSO 交給成熟的認證服務，產品可以專心做功能。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費：最多 25,000 個每月活躍使用者（MAU）；含免密碼登入、不限社群登入、5 個 Organizations、1 個 Enterprise Connection、Self-Service SSO、SCIM、1 個自訂網域</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、註冊不用信用卡；使用自訂網域時需要信用卡驗證</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://auth0.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/betterstack.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/better-stack/">Better Stack Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>網站或 API 掛掉、排程沒跑時馬上通知你，再加上狀態頁和錯誤追蹤，一個人也能顧好線上服務。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>個人專案免費：10 個 monitor 與 heartbeat、1 個狀態頁、每月 100,000 個例外、5,000 筆 session replay、3 GB 日誌（保留 3 天）</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；註冊即可使用，官方定位是個人專案的免費方案</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://betterstack.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/bugsnag.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/bugsnag/">Bugsnag for Open Source</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-application_required">要申請</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>App 或服務出錯、當機時自動回報錯誤與堆疊，依版本看穩定度，不用等使用者回報才知道哪裡壞了。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費使用 Standard 方案：每月最多 15,000 個事件、最多 15 位協作者，含 Releases Dashboard 與 Session Tracking</dd></div>
+                        <div><dt>申請條件</dt><dd>需有開源授權（或非營利政府證明），專案須為非商業、非政治、非冒犯性、非宗教性質；README 要連到專案，並放 Bugsnag logo 連回 bugsnag.com；填表申請</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.bugsnag.com/open-source/" target="_blank" rel="noopener">前往申請<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/clerk.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/clerk/">Clerk Hobby</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Provisioning › Security &amp; Compliance">安全與合規</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>登入、註冊、帳號管理和組織功能直接套用現成元件，不用自己寫認證和處理密碼安全。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費：每個 app 50,000 個每月留存使用者（MRU）、100 個每月留存組織（MRO），app 數量不限，最多 3 個後台席次</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、不用信用卡；註冊即可使用。使用者註冊後至少隔 24 小時再回來才算 MRU</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://clerk.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/cloudflare.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/cloudflare-free/">Cloudflare Free Plan</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Serverless › Hosted Platform">託管平台</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>網站、API、資料庫、檔案儲存和 DNS 都能放在同一個免費方案，side project 上線不用先付主機費。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Workers 每天 100,000 次請求；Pages 每月 500 次建置；D1 資料庫 5 GB；R2 每月 10 GB 儲存、對外流量免費；KV 1 GB；免費 DNS 與 CDN</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；註冊 Cloudflare 帳號即可使用。這是一般免費方案，跟開源專屬的 Project Alexandria 不同</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://www.cloudflare.com/plans/developer-platform/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/firebase.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/firebase-app-distribution/">Firebase App Distribution</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>不用等商店審核就能把新版本送到測試人員手上，也適合 Android 封閉測試找人、湊天數。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費把 iOS 和 Android 的測試版 App 發給測試人員，可管理測試人員群組，測試人員收到 email 就能安裝</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；有 Google 帳號、建立 Firebase 專案即可使用</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://firebase.google.com/products/app-distribution" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/firebase.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/firebase-crashlytics/">Firebase Crashlytics</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>使用者閃退時自動回報堆疊和機型，解決「自己的手機無法重現」的問題，不用等使用者寫信抱怨。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>行動 App 免費使用當機回報：自動收集閃退堆疊、裝置型號、系統版本，並依影響人數排序問題（網頁 App 依 Google Cloud 計價）</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；有 Google 帳號、建立 Firebase 專案即可使用，支援 Android、Apple 平台、Flutter、Unity</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://firebase.google.com/products/crashlytics" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/firebase.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/firebase-test-lab/">Firebase Test Lab</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › App Definition and Development › Continuous Integration &amp; Delivery">持續整合與交付</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>在 Google 機房的多款 Android 和 iOS 裝置上自動跑測試，手邊沒有那麼多台手機也能抓到特定機型的問題。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>Spark 免費方案：虛擬裝置每天 10 次測試（每天最多 60 分鐘）、實體裝置每天 5 次測試（每天最多 30 分鐘），額度以專案計算</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；Firebase 專案使用 Spark 免費方案即可，不用付款方式</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://firebase.google.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/googleanalytics.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/google-analytics/">Google Analytics</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>知道使用者從哪裡來、在哪個畫面流失、哪些功能真的有人用，決定下一步要做什麼有數據可以看。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費的網站與 App 流量分析：使用者來源、頁面與畫面瀏覽、事件、轉換、即時報表；App 可透過 Firebase 的 Google Analytics 免費使用</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；用 Google 帳號建立 Google Analytics 資源，在網站或 App 加上追蹤程式碼即可（Analytics 360 是另外的付費版）</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://marketingplatform.google.com/about/analytics/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/grafana.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/grafana-cloud/">Grafana Cloud Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>把後端的指標、日誌、traces 集中在 Grafana 儀表板，服務變慢或出錯時能找到原因。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>永久免費：每月 10k 個 active series 指標、日誌和 traces 各 50 GB，保留 14 天；每月 3 位使用者</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、不用信用卡；註冊即可使用</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://grafana.com/pricing/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/microsoft.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/microsoft-clarity/">Microsoft Clarity</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>回放使用者出事前點了什麼、卡在哪裡，熱圖一眼看出哪些按鈕沒人點，修 UI 不用再用猜的。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>永久免費、流量不限：操作錄影（session recording）、熱圖、AI 摘要；有 Android、iOS、Flutter、React Native 的行動 SDK</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源；用 Microsoft、Google 或 Facebook 帳號登入，在網站或 App 加上追蹤程式碼即可</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://clarity.microsoft.com/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/mixpanel.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/mixpanel/">Mixpanel Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>用漏斗和留存報表看使用者在哪一步放棄、哪些人會回來，適合想把產品數據看清楚的獨立開發者。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>每月免費 1M 個事件、10K 筆 session replay，席次不限；含漏斗、留存等產品分析報表</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、不用信用卡；註冊即可使用（快訊、已儲存的 cohort 等功能需付費方案）</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://mixpanel.com/pricing/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand"><img src="/logos/posthog.svg" alt="" width="24" height="24" loading="lazy"></span>
+                        <h2><a href="/zh-hant/p/posthog/">PostHog Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>分析、操作錄影、錯誤追蹤、功能開關放在同一個工具，小團隊不用串好幾家服務，就能看漏斗和留存。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>每月免費：產品分析 1,000,000 個事件、session replay 5,000 筆（行動版 2,500 筆）、錯誤追蹤 100,000 個例外、feature flag 1,000,000 次請求、日誌 10 GB；資料保留 1 年</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、不用信用卡；註冊即可使用，免費方案限 1 個專案，額度每月重置</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://posthog.com/pricing" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
+                <article class="card">
+                    <div class="card-head">
+                        <span class="brand mono" aria-hidden="true">U</span>
+                        <h2><a href="/zh-hant/p/uptimerobot/">UptimeRobot Free</a></h2>
+                    </div>
+                    <div class="meta">
+                        <span class="badge type-direct_activation">直接開通</span><span class="badge badge-free">免開源也免費</span>
+                        
+                        <span class="tag" title="CNCF › Observability and Analysis › Observability">可觀測性</span>
+                    </div>
+                    <dl>
+                        <div class="why-it-helps"><dt>對你的專案有什麼幫助</dt><dd>網站、API 或伺服器連不上時，用 email 或其他管道通知你，比使用者先發現服務掛了。</dd></div>
+                        <div><dt>拿到什麼</dt><dd>免費 50 個 monitor，每 5 分鐘檢查一次；1 個基本狀態頁、資料保留 3 個月、最多 5 個通知整合</dd></div>
+                        <div><dt>申請條件</dt><dd>不用開源、不用信用卡；個人和商業專案都能用，註冊即可使用</dd></div>
+                    </dl>
+                    <div class="card-foot">
+                        <a class="apply" href="https://uptimerobot.com/pricing/" target="_blank" rel="noopener">前往開通<svg class="icon"><use href="#i-ext"></use></svg></a>
+                        <span>驗證於 2026-12-18</span>
+                    </div>
+                </article>
                 <article class="card">
                     <div class="card-head">
                         <span class="brand"><img src="/logos/buildkite.svg" alt="" width="24" height="24" loading="lazy"></span>
@@ -1800,6 +2206,9 @@
         const LANG_PATHS = { 'en': '/', 'zh-Hant': '/zh-hant/', 'zh-Hans': '/zh-hans/' };
         const OG_LOCALE = { 'zh-Hant': 'zh_TW', 'zh-Hans': 'zh_CN', 'en': 'en_US' };
         const TYPES = ['direct_activation', 'application_required', 'high_bar'];
+        const AUDIENCES = ['oss', 'free']; // a program without 'audience' is 'oss'
+        const audienceOf = p => p.audience || 'oss';
+        const DEFAULT_STACK = 'ios-app';
         // Old category ids (before the switch to CNCF Landscape categories) so shared links keep working.
         const LEGACY_CATS = { ide: 'app_definition_image_build', containers: 'container_registry', monitoring: 'observability', security_scanning: 'security_compliance', password_management: 'key_management', ai_tools: 'ai_agent' };
 
@@ -1808,8 +2217,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '｜開源福利社',
                 'title': 'OSS Perks｜開源福利社 — 開源維護者的免費工具',
                 'desc': '開源維護者可以免費拿到的工具與服務，一頁看完內容、條件、怎麼申請。',
-                'h1': '做開源，這些工具可以免費用',
-                'lead': '很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。這裡把它們整理成一頁，每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。',
+                'h1': '做開源或 side project，這些工具可以免費用',
+                'lead': '很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。也收錄不用開源、side project 和獨立 App 也能免費用的方案。每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。',
                 'why': '資訊散落在各家官網、條件又常改，所以每筆都附官方連結與最後驗證日期。看到過期資訊，歡迎直接發 PR 修正。',
                 'ai-title': '用 AI 幫你查', 'ai-desc': '在你的專案裡把這段貼給 Claude Code、Codex、Cursor 等 AI 工具，它會檢查這個 repo 可以申請哪些方案。', 'ai-copy': '複製',
                 'ai-prompt': '讀 https://opensource.3mi.ai/skill.md，照裡面的指示找出這個 repo 可以申請哪些免費方案。',
@@ -1818,6 +2227,8 @@
                 'type-high_bar': '門檻高', 'legend-high_bar': '要求星數、下載量或知名度，適合較大的專案。',
                 'search': '搜尋方案名稱、內容或條件…',
                 'label-type': '申請難度', 'label-cat': 'CNCF 分類', 'all': '全部',
+                'label-audience': '適用對象', 'audience-oss': '開源專屬', 'audience-free': '免開源也免費',
+                'stacks-title': '情境推薦組合', 'stacks-desc': '不知道從哪裡開始？挑一個情境，看看建議先用哪些方案。', 'stacks-must': '必用', 'stacks-optional': '選用',
                 'count': n => `共 ${n} 個方案`, 'clear': '清除篩選',
                 'empty': '沒有符合條件的方案，試試清除篩選。',
                 'why-it-helps': '對你的專案有什麼幫助', 'what-you-get': '拿到什麼', 'requirements': '申請條件', 'cta-apply': '前往申請', 'cta-direct': '前往開通', 'last-verified': '驗證於',
@@ -1837,8 +2248,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '｜开源福利社',
                 'title': 'OSS Perks｜开源福利社 — 开源维护者的免费工具',
                 'desc': '开源维护者可以免费拿到的工具与服务，一页看完内容、条件、怎么申请。',
-                'h1': '做开源，这些工具可以免费用',
-                'lead': '很多公司提供免费方案给开源项目维护者：IDE、CI、监控、安全扫描、AI 工具。这里把它们整理成一页，每个方案都写清楚拿到什么、要什么条件、去哪申请。',
+                'h1': '做开源或 side project，这些工具可以免费用',
+                'lead': '很多公司提供免费方案给开源项目维护者：IDE、CI、监控、安全扫描、AI 工具。也收录无需开源、side project 和独立 App 也能免费用的方案。每个方案都写清楚拿到什么、要什么条件、去哪申请。',
                 'why': '信息散落在各家官网、条件又常改，所以每条都附官方链接与最后验证日期。看到过期信息，欢迎直接提 PR 修正。',
                 'ai-title': '用 AI 帮你查', 'ai-desc': '在你的项目里把这段贴给 Claude Code、Codex、Cursor 等 AI 工具，它会检查这个仓库可以申请哪些方案。', 'ai-copy': '复制',
                 'ai-prompt': '读取 https://opensource.3mi.ai/skill.md，按照里面的说明找出这个仓库可以申请哪些免费方案。',
@@ -1847,6 +2258,8 @@
                 'type-high_bar': '门槛高', 'legend-high_bar': '要求星数、下载量或知名度，适合较大的项目。',
                 'search': '搜索方案名称、内容或条件…',
                 'label-type': '申请难度', 'label-cat': 'CNCF 分类', 'all': '全部',
+                'label-audience': '适用对象', 'audience-oss': '开源专属', 'audience-free': '无需开源也免费',
+                'stacks-title': '场景推荐组合', 'stacks-desc': '不知道从哪里开始？选一个场景，看看建议先用哪些方案。', 'stacks-must': '必用', 'stacks-optional': '选用',
                 'count': n => `共 ${n} 个方案`, 'clear': '清除筛选',
                 'empty': '没有符合条件的方案，试试清除筛选。',
                 'why-it-helps': '对你的项目有什么帮助', 'what-you-get': '拿到什么', 'requirements': '申请条件', 'cta-apply': '前往申请', 'cta-direct': '前往开通', 'last-verified': '验证于',
@@ -1866,8 +2279,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '',
                 'title': 'OSS Perks — Free tools for open source maintainers',
                 'desc': 'Free tools and services for open source maintainers: what you get, who qualifies, and where to apply, on one page.',
-                'h1': 'Free tools for open source maintainers',
-                'lead': 'Many companies give open source maintainers free plans: IDEs, CI, monitoring, security scanning, AI tools. This page collects them in one place, each with what you get, who qualifies, and where to apply.',
+                'h1': 'Free tools for open source and side projects',
+                'lead': 'Many companies give open source maintainers free plans: IDEs, CI, monitoring, security scanning, AI tools. We also list free tiers that work for closed-source side projects and indie apps. Each entry shows what you get, who qualifies, and where to apply.',
                 'why': 'These offers are scattered across vendor sites and change often, so every entry links to the official source and shows when it was last verified. Spot something outdated? Send a PR.',
                 'ai-title': 'Ask your AI agent.', 'ai-desc': 'Paste this into Claude Code, Codex, Cursor or another coding agent inside your project, and it will check which programs the repository qualifies for.', 'ai-copy': 'Copy',
                 'ai-prompt': 'Read https://opensource.3mi.ai/skill.md and follow the instructions to find free programs this repository qualifies for.',
@@ -1876,6 +2289,8 @@
                 'type-high_bar': 'High bar', 'legend-high_bar': 'Needs stars, downloads or recognition. Aimed at larger projects.',
                 'search': 'Search names, benefits or requirements…',
                 'label-type': 'Difficulty', 'label-cat': 'CNCF category', 'all': 'All',
+                'label-audience': 'Eligibility', 'audience-oss': 'Open source only', 'audience-free': 'Free without open source',
+                'stacks-title': 'Starter stacks by scenario', 'stacks-desc': 'Not sure where to start? Pick a scenario to see which programs to set up first.', 'stacks-must': 'Must-have', 'stacks-optional': 'Optional',
                 'count': n => `${n} program${n === 1 ? '' : 's'}`, 'clear': 'Clear filters',
                 'empty': 'No programs match. Try clearing the filters.',
                 'why-it-helps': 'How it helps your project', 'what-you-get': 'What you get', 'requirements': 'Requirements', 'cta-apply': 'Apply', 'cta-direct': 'Activate', 'last-verified': 'Verified',
@@ -1900,8 +2315,8 @@
         const PID = (location.pathname.match(/\/p\/([a-z0-9-]+)\/?$/) || [])[1] || '';
         const pageUrl = (l, id) => SITE + LANG_PATHS[l] + (id ? `p/${id}/` : '');
         const programPath = id => `${LANG_PATHS[lang]}p/${id}/`;
-        const state = { q: '', type: '', cat: '' };
-        let data = { categories: {}, programs: [] };
+        const state = { q: '', audience: '', type: '', cat: '', stack: '' }; // stack: starter stack shown above the filters, not a filter
+        let data = { categories: {}, programs: [], stacks: [] };
 
         // Data comes from public PRs: escape before inserting into HTML.
         const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -1946,7 +2361,9 @@
         function readState() {
             const p = new URLSearchParams(location.search);
             state.q = p.get('q') || '';
+            state.audience = AUDIENCES.includes(p.get('audience')) ? p.get('audience') : '';
             state.type = TYPES.includes(p.get('type')) ? p.get('type') : '';
+            state.stack = (data.stacks || []).some(s => s.id === p.get('stack')) && p.get('stack') !== DEFAULT_STACK ? p.get('stack') : '';
             const cat = LEGACY_CATS[p.get('cat')] || p.get('cat');
             state.cat = cat in data.categories ? cat : '';
             $('#q').value = state.q;
@@ -1962,6 +2379,7 @@
         }
 
         function matches(p, skip) {
+            if (skip !== 'audience' && state.audience && audienceOf(p) !== state.audience) return false;
             if (skip !== 'type' && state.type && p.type !== state.type) return false;
             if (skip !== 'cat' && state.cat && !p.category.includes(state.cat)) return false;
             if (state.q) {
@@ -1979,6 +2397,10 @@
         }
 
         function renderChips() {
+            const audiencePool = data.programs.filter(p => matches(p, 'audience'));
+            $('#audience-row').innerHTML = `<span class="row-label">${esc(t['label-audience'])}</span>` +
+                chip('audience', '', t.all, audiencePool.length) +
+                AUDIENCES.map(a => chip('audience', a, t['audience-' + a], audiencePool.filter(p => audienceOf(p) === a).length)).join('');
             const typePool = data.programs.filter(p => matches(p, 'type'));
             const catPool = data.programs.filter(p => matches(p, 'cat'));
             $('#type-row').innerHTML = `<span class="row-label">${esc(t['label-type'])}</span>` +
@@ -1995,11 +2417,33 @@
             return x ? ['CNCF', x.category, x.subcategory].filter(Boolean).join(' › ') : '';
         }
 
+        // Outlined badge on programs anyone can use without an open source license.
+        const freeBadge = p => audienceOf(p) === 'free' ? `<span class="badge badge-free">${esc(t['audience-free'])}</span>` : '';
+        const typeBadges = p => `<span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>${freeBadge(p)}`;
+
+        function renderStacks() {
+            const stacks = data.stacks || [];
+            $('#stacks').hidden = !stacks.length;
+            if (!stacks.length) return;
+            const current = stacks.find(s => s.id === (state.stack || DEFAULT_STACK)) || stacks[0];
+            $('#stack-row').innerHTML = stacks.map(s =>
+                `<button class="chip" data-stack="${esc(s.id)}" aria-pressed="${s.id === current.id}">${esc(s.name[lang])}</button>`).join('');
+            $('#stack-summary').textContent = current.summary[lang];
+            const byId = Object.fromEntries(data.programs.map(p => [p.id, p]));
+            $('#stack-groups').innerHTML = ['must', 'optional'].map(level => {
+                const items = current.items.filter(i => i.level === level && byId[i.program]);
+                return items.length ? `<section class="stack-group"><h3>${esc(t['stacks-' + level])}</h3><ul class="stack-list">${items.map(i => {
+                    const p = byId[i.program];
+                    return `<li><a class="stack-item" href="${esc(programPath(p.id))}">${brand(p, 22)}<span><strong>${esc(p.name)}</strong><span class="note">${esc(i.note[lang])}</span><span class="meta">${typeBadges(p)}</span></span></a></li>`;
+                }).join('')}</ul></section>` : '';
+            }).join('');
+        }
+
         function renderCards() {
             const list = data.programs.filter(p => matches(p))
                 .sort((a, b) => b.added.localeCompare(a.added)); // newest first
             $('#count').textContent = t.count(list.length);
-            $('#clear').hidden = !(state.q || state.type || state.cat);
+            $('#clear').hidden = !(state.q || state.audience || state.type || state.cat);
             $('#programs').innerHTML = list.length ? list.map(p => `
                 <article class="card">
                     <div class="card-head">
@@ -2007,7 +2451,7 @@
                         <h2><a href="${esc(programPath(p.id))}">${esc(p.name)}</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>
+                        ${typeBadges(p)}
                         ${p.pending ? `<span class="badge pending">${esc(p.pending[lang] || t.pending)}</span>` : ''}
                         ${p.category.map(c => `<span class="tag" title="${esc(cncfPath(c))}">${esc(data.categories[c]?.[lang] || c)}</span>`).join('')}
                     </div>
@@ -2023,7 +2467,7 @@
                 </article>`).join('') : `<p class="empty">${esc(t.empty)}</p>`;
         }
 
-        function render() { renderChips(); renderCards(); writeState(); }
+        function render() { renderStacks(); renderChips(); renderCards(); writeState(); }
 
         const brand = (p, size) => p.logo
             ? `<span class="brand"><img src="${esc(p.logo)}" alt="" width="${size}" height="${size}"></span>`
@@ -2082,7 +2526,7 @@
                         <div>
                             <h1>${esc(p.name)}</h1>
                             <div class="meta">
-                                <span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>
+                                ${typeBadges(p)}
                                 ${p.pending ? `<span class="badge pending">${esc(p.pending[lang] || t.pending)}</span>` : ''}
                                 ${p.category.map(c => `<span class="tag" title="${esc(cncfPath(c))}">${esc(data.categories[c]?.[lang] || c)}</span>`).join('')}
                             </div>
@@ -2140,11 +2584,13 @@
                 }).catch(() => {});
                 return;
             }
+            const st = e.target.closest('[data-stack]');
+            if (st) { state.stack = st.dataset.stack === DEFAULT_STACK ? '' : st.dataset.stack; render(); return; }
             const c = e.target.closest('.chip');
             if (c) { state[c.dataset.group] = state[c.dataset.group] === c.dataset.value ? '' : c.dataset.value; render(); }
         });
         $('#q').addEventListener('input', e => { state.q = e.target.value.trim(); render(); });
-        $('#clear').addEventListener('click', () => { state.q = state.type = state.cat = ''; $('#q').value = ''; render(); });
+        $('#clear').addEventListener('click', () => { state.q = state.audience = state.type = state.cat = ''; $('#q').value = ''; render(); });
 
         applyStaticText();
         // Live star count from the GitHub API (not prerendered, so it never goes stale). Hidden if the request fails.

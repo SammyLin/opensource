@@ -119,6 +119,20 @@
         .legend div { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; font-size: 14px; color: var(--color-text-subtle); }
         .legend .badge { margin-bottom: 6px; }
 
+        .stacks { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 20px; margin-bottom: 32px; display: grid; gap: 16px; }
+        .stacks-head h2 { font-size: 20px; line-height: 1.3; margin-bottom: 2px; }
+        .stacks-head p { font-size: 14px; color: var(--color-text-subtle); }
+        #stack-groups { display: grid; gap: 20px; }
+        .stack-group h3 { font-size: 13px; font-weight: 600; color: var(--color-text-muted); margin-bottom: 8px; }
+        .stack-list { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 10px; }
+        .stack-item { display: flex; gap: 12px; align-items: flex-start; height: 100%; padding: 12px 14px; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-surface); color: var(--color-text); text-decoration: none; }
+        .stack-item:hover { border-color: var(--color-border-hover); box-shadow: var(--shadow-md); }
+        .stack-item .brand { width: 40px; height: 40px; }
+        .stack-item .brand img { width: 22px; height: 22px; }
+        .stack-item strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.35; }
+        .stack-item:hover strong { color: var(--color-accent-dark); }
+        .stack-item .note { display: block; font-size: 13px; color: var(--color-text-subtle); margin: 2px 0 6px; }
+
         .toolbar { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 16px; margin-bottom: 16px; display: grid; gap: 12px; }
         .search { display: flex; align-items: center; gap: 8px; border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 0 12px; color: var(--color-text-muted); background: var(--color-bg); }
         .search:focus-within { border-color: var(--color-focus); }
@@ -148,6 +162,7 @@
         .type-direct_activation { background: var(--color-badge-green-bg); color: var(--color-badge-green-text); }
         .type-application_required { background: var(--color-badge-yellow-bg); color: var(--color-badge-yellow-text); }
         .type-high_bar { background: var(--color-badge-red-bg); color: var(--color-badge-red-text); }
+        .badge-free { background: transparent; color: var(--color-accent-dark); border: 1px solid var(--color-accent); padding: 1px 9px; }
         .pending { background: #eef2ff; color: #3730a3; border: 1px solid #c7d2fe; }
         .tag { padding: 2px 8px; background: var(--color-bg); border-radius: var(--radius-sm); font-size: 12px; color: var(--color-text-subtle); }
         .card dl { font-size: 14px; color: var(--color-text-subtle); display: grid; gap: 8px; }
@@ -235,6 +250,8 @@
             .ai-prompt .share-btn { justify-content: center; }
             .legend { grid-template-columns: 1fr; }
             .programs { grid-template-columns: 1fr; }
+            .stacks { padding: 16px; }
+            .stack-list { grid-template-columns: 1fr; }
             .row-label { width: 100%; }
             .contribute { padding: 24px; }
         }
@@ -347,10 +364,10 @@
     <main class="wrap">
         <div id="list-view" hidden="">
         <section class="hero">
-            <h1 data-t="h1">做開源，這些工具可以免費用</h1>
-            <p class="lead" data-t="lead">很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。這裡把它們整理成一頁，每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。</p>
+            <h1 data-t="h1">做開源或 side project，這些工具可以免費用</h1>
+            <p class="lead" data-t="lead">很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。也收錄不用開源、side project 和獨立 App 也能免費用的方案。每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。</p>
             <p class="why" data-t="why">資訊散落在各家官網、條件又常改，所以每筆都附官方連結與最後驗證日期。看到過期資訊，歡迎直接發 PR 修正。</p>
-            <p class="why" id="updated">資料更新於 2026-12-13</p>
+            <p class="why" id="updated">資料更新於 2026-12-18</p>
             <div class="ai-prompt">
                 <div class="ai-head"><svg class="icon"><use href="#i-bot"></use></svg><span><strong data-t="ai-title">用 AI 幫你查</strong> <span data-t="ai-desc">在你的專案裡把這段貼給 Claude Code、Codex、Cursor 等 AI 工具，它會檢查這個 repo 可以申請哪些方案。</span></span></div>
                 <div class="ai-row">
@@ -366,11 +383,22 @@
             <div><span class="badge type-high_bar" data-t="type-high_bar">門檻高</span><p data-t="legend-high_bar">要求星數、下載量或知名度，適合較大的專案。</p></div>
         </section>
 
+        <section class="stacks" id="stacks" aria-labelledby="stacks-title" hidden="">
+            <div class="stacks-head">
+                <h2 id="stacks-title" data-t="stacks-title">情境推薦組合</h2>
+                <p data-t="stacks-desc">不知道從哪裡開始？挑一個情境，看看建議先用哪些方案。</p>
+            </div>
+            <div class="row" id="stack-row"></div>
+            <p class="why" id="stack-summary"></p>
+            <div id="stack-groups"></div>
+        </section>
+
         <section class="toolbar">
             <label class="search">
                 <svg class="icon"><use href="#i-search"></use></svg>
                 <input type="search" id="q" autocomplete="off" data-t-placeholder="search" placeholder="搜尋方案名稱、內容或條件…">
             </label>
+            <div class="row" id="audience-row"><span class="row-label" data-t="label-audience">適用對象</span></div>
             <div class="row" id="type-row"><span class="row-label" data-t="label-type">申請難度</span></div>
             <div class="row" id="cat-row"><span class="row-label" data-t="label-cat">CNCF 分類</span></div>
         </section>
@@ -432,8 +460,17 @@
                     </div>
                 </section>
                 <section class="related"><h2>同類別的其他方案</h2><div class="related-list">
+                    <a class="mini" href="/zh-hant/p/better-stack/"><span class="brand"><img src="/logos/betterstack.svg" alt="" width="22" height="22"></span><span><strong>Better Stack Free</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/bugsnag/"><span class="brand"><img src="/logos/bugsnag.svg" alt="" width="22" height="22"></span><span><strong>Bugsnag for Open Source</strong><span class="badge type-application_required">要申請</span></span></a>
                     <a class="mini" href="/zh-hant/p/datadog/"><span class="brand"><img src="/logos/datadog.svg" alt="" width="22" height="22"></span><span><strong>Datadog for Open Source Projects</strong><span class="badge type-application_required">要申請</span></span></a>
-                    <a class="mini" href="/zh-hant/p/sentry/"><span class="brand"><img src="/logos/sentry.svg" alt="" width="22" height="22"></span><span><strong>Sentry for Open Source</strong><span class="badge type-application_required">要申請</span></span></a></div></section></div>
+                    <a class="mini" href="/zh-hant/p/firebase-crashlytics/"><span class="brand"><img src="/logos/firebase.svg" alt="" width="22" height="22"></span><span><strong>Firebase Crashlytics</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/google-analytics/"><span class="brand"><img src="/logos/googleanalytics.svg" alt="" width="22" height="22"></span><span><strong>Google Analytics</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/grafana-cloud/"><span class="brand"><img src="/logos/grafana.svg" alt="" width="22" height="22"></span><span><strong>Grafana Cloud Free</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/microsoft-clarity/"><span class="brand"><img src="/logos/microsoft.svg" alt="" width="22" height="22"></span><span><strong>Microsoft Clarity</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/mixpanel/"><span class="brand"><img src="/logos/mixpanel.svg" alt="" width="22" height="22"></span><span><strong>Mixpanel Free</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/posthog/"><span class="brand"><img src="/logos/posthog.svg" alt="" width="22" height="22"></span><span><strong>PostHog Free</strong><span class="badge type-direct_activation">直接開通</span></span></a>
+                    <a class="mini" href="/zh-hant/p/sentry/"><span class="brand"><img src="/logos/sentry.svg" alt="" width="22" height="22"></span><span><strong>Sentry for Open Source</strong><span class="badge type-application_required">要申請</span></span></a>
+                    <a class="mini" href="/zh-hant/p/uptimerobot/"><span class="brand mono" aria-hidden="true">U</span><span><strong>UptimeRobot Free</strong><span class="badge type-direct_activation">直接開通</span></span></a></div></section></div>
     </main>
 
     <footer><p data-t="footer">資料以各方案官網為準，申請前請再確認條件。</p><p data-t-html="license">程式碼 <a href="https://github.com/SammyLin/opensource/blob/main/LICENSE" target="_blank" rel="noopener">MIT</a> · 資料 <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></p></footer>
@@ -442,6 +479,9 @@
         const LANG_PATHS = { 'en': '/', 'zh-Hant': '/zh-hant/', 'zh-Hans': '/zh-hans/' };
         const OG_LOCALE = { 'zh-Hant': 'zh_TW', 'zh-Hans': 'zh_CN', 'en': 'en_US' };
         const TYPES = ['direct_activation', 'application_required', 'high_bar'];
+        const AUDIENCES = ['oss', 'free']; // a program without 'audience' is 'oss'
+        const audienceOf = p => p.audience || 'oss';
+        const DEFAULT_STACK = 'ios-app';
         // Old category ids (before the switch to CNCF Landscape categories) so shared links keep working.
         const LEGACY_CATS = { ide: 'app_definition_image_build', containers: 'container_registry', monitoring: 'observability', security_scanning: 'security_compliance', password_management: 'key_management', ai_tools: 'ai_agent' };
 
@@ -450,8 +490,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '｜開源福利社',
                 'title': 'OSS Perks｜開源福利社 — 開源維護者的免費工具',
                 'desc': '開源維護者可以免費拿到的工具與服務，一頁看完內容、條件、怎麼申請。',
-                'h1': '做開源，這些工具可以免費用',
-                'lead': '很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。這裡把它們整理成一頁，每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。',
+                'h1': '做開源或 side project，這些工具可以免費用',
+                'lead': '很多公司提供免費方案給開源專案維護者：IDE、CI、監控、安全掃描、AI 工具。也收錄不用開源、side project 和獨立 App 也能免費用的方案。每個方案都寫清楚拿到什麼、要什麼條件、去哪申請。',
                 'why': '資訊散落在各家官網、條件又常改，所以每筆都附官方連結與最後驗證日期。看到過期資訊，歡迎直接發 PR 修正。',
                 'ai-title': '用 AI 幫你查', 'ai-desc': '在你的專案裡把這段貼給 Claude Code、Codex、Cursor 等 AI 工具，它會檢查這個 repo 可以申請哪些方案。', 'ai-copy': '複製',
                 'ai-prompt': '讀 https://opensource.3mi.ai/skill.md，照裡面的指示找出這個 repo 可以申請哪些免費方案。',
@@ -460,6 +500,8 @@
                 'type-high_bar': '門檻高', 'legend-high_bar': '要求星數、下載量或知名度，適合較大的專案。',
                 'search': '搜尋方案名稱、內容或條件…',
                 'label-type': '申請難度', 'label-cat': 'CNCF 分類', 'all': '全部',
+                'label-audience': '適用對象', 'audience-oss': '開源專屬', 'audience-free': '免開源也免費',
+                'stacks-title': '情境推薦組合', 'stacks-desc': '不知道從哪裡開始？挑一個情境，看看建議先用哪些方案。', 'stacks-must': '必用', 'stacks-optional': '選用',
                 'count': n => `共 ${n} 個方案`, 'clear': '清除篩選',
                 'empty': '沒有符合條件的方案，試試清除篩選。',
                 'why-it-helps': '對你的專案有什麼幫助', 'what-you-get': '拿到什麼', 'requirements': '申請條件', 'cta-apply': '前往申請', 'cta-direct': '前往開通', 'last-verified': '驗證於',
@@ -479,8 +521,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '｜开源福利社',
                 'title': 'OSS Perks｜开源福利社 — 开源维护者的免费工具',
                 'desc': '开源维护者可以免费拿到的工具与服务，一页看完内容、条件、怎么申请。',
-                'h1': '做开源，这些工具可以免费用',
-                'lead': '很多公司提供免费方案给开源项目维护者：IDE、CI、监控、安全扫描、AI 工具。这里把它们整理成一页，每个方案都写清楚拿到什么、要什么条件、去哪申请。',
+                'h1': '做开源或 side project，这些工具可以免费用',
+                'lead': '很多公司提供免费方案给开源项目维护者：IDE、CI、监控、安全扫描、AI 工具。也收录无需开源、side project 和独立 App 也能免费用的方案。每个方案都写清楚拿到什么、要什么条件、去哪申请。',
                 'why': '信息散落在各家官网、条件又常改，所以每条都附官方链接与最后验证日期。看到过期信息，欢迎直接提 PR 修正。',
                 'ai-title': '用 AI 帮你查', 'ai-desc': '在你的项目里把这段贴给 Claude Code、Codex、Cursor 等 AI 工具，它会检查这个仓库可以申请哪些方案。', 'ai-copy': '复制',
                 'ai-prompt': '读取 https://opensource.3mi.ai/skill.md，按照里面的说明找出这个仓库可以申请哪些免费方案。',
@@ -489,6 +531,8 @@
                 'type-high_bar': '门槛高', 'legend-high_bar': '要求星数、下载量或知名度，适合较大的项目。',
                 'search': '搜索方案名称、内容或条件…',
                 'label-type': '申请难度', 'label-cat': 'CNCF 分类', 'all': '全部',
+                'label-audience': '适用对象', 'audience-oss': '开源专属', 'audience-free': '无需开源也免费',
+                'stacks-title': '场景推荐组合', 'stacks-desc': '不知道从哪里开始？选一个场景，看看建议先用哪些方案。', 'stacks-must': '必用', 'stacks-optional': '选用',
                 'count': n => `共 ${n} 个方案`, 'clear': '清除筛选',
                 'empty': '没有符合条件的方案，试试清除筛选。',
                 'why-it-helps': '对你的项目有什么帮助', 'what-you-get': '拿到什么', 'requirements': '申请条件', 'cta-apply': '前往申请', 'cta-direct': '前往开通', 'last-verified': '验证于',
@@ -508,8 +552,8 @@
                 'logo': 'OSS Perks', 'logo-sub': '',
                 'title': 'OSS Perks — Free tools for open source maintainers',
                 'desc': 'Free tools and services for open source maintainers: what you get, who qualifies, and where to apply, on one page.',
-                'h1': 'Free tools for open source maintainers',
-                'lead': 'Many companies give open source maintainers free plans: IDEs, CI, monitoring, security scanning, AI tools. This page collects them in one place, each with what you get, who qualifies, and where to apply.',
+                'h1': 'Free tools for open source and side projects',
+                'lead': 'Many companies give open source maintainers free plans: IDEs, CI, monitoring, security scanning, AI tools. We also list free tiers that work for closed-source side projects and indie apps. Each entry shows what you get, who qualifies, and where to apply.',
                 'why': 'These offers are scattered across vendor sites and change often, so every entry links to the official source and shows when it was last verified. Spot something outdated? Send a PR.',
                 'ai-title': 'Ask your AI agent.', 'ai-desc': 'Paste this into Claude Code, Codex, Cursor or another coding agent inside your project, and it will check which programs the repository qualifies for.', 'ai-copy': 'Copy',
                 'ai-prompt': 'Read https://opensource.3mi.ai/skill.md and follow the instructions to find free programs this repository qualifies for.',
@@ -518,6 +562,8 @@
                 'type-high_bar': 'High bar', 'legend-high_bar': 'Needs stars, downloads or recognition. Aimed at larger projects.',
                 'search': 'Search names, benefits or requirements…',
                 'label-type': 'Difficulty', 'label-cat': 'CNCF category', 'all': 'All',
+                'label-audience': 'Eligibility', 'audience-oss': 'Open source only', 'audience-free': 'Free without open source',
+                'stacks-title': 'Starter stacks by scenario', 'stacks-desc': 'Not sure where to start? Pick a scenario to see which programs to set up first.', 'stacks-must': 'Must-have', 'stacks-optional': 'Optional',
                 'count': n => `${n} program${n === 1 ? '' : 's'}`, 'clear': 'Clear filters',
                 'empty': 'No programs match. Try clearing the filters.',
                 'why-it-helps': 'How it helps your project', 'what-you-get': 'What you get', 'requirements': 'Requirements', 'cta-apply': 'Apply', 'cta-direct': 'Activate', 'last-verified': 'Verified',
@@ -542,8 +588,8 @@
         const PID = (location.pathname.match(/\/p\/([a-z0-9-]+)\/?$/) || [])[1] || '';
         const pageUrl = (l, id) => SITE + LANG_PATHS[l] + (id ? `p/${id}/` : '');
         const programPath = id => `${LANG_PATHS[lang]}p/${id}/`;
-        const state = { q: '', type: '', cat: '' };
-        let data = { categories: {}, programs: [] };
+        const state = { q: '', audience: '', type: '', cat: '', stack: '' }; // stack: starter stack shown above the filters, not a filter
+        let data = { categories: {}, programs: [], stacks: [] };
 
         // Data comes from public PRs: escape before inserting into HTML.
         const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -588,7 +634,9 @@
         function readState() {
             const p = new URLSearchParams(location.search);
             state.q = p.get('q') || '';
+            state.audience = AUDIENCES.includes(p.get('audience')) ? p.get('audience') : '';
             state.type = TYPES.includes(p.get('type')) ? p.get('type') : '';
+            state.stack = (data.stacks || []).some(s => s.id === p.get('stack')) && p.get('stack') !== DEFAULT_STACK ? p.get('stack') : '';
             const cat = LEGACY_CATS[p.get('cat')] || p.get('cat');
             state.cat = cat in data.categories ? cat : '';
             $('#q').value = state.q;
@@ -604,6 +652,7 @@
         }
 
         function matches(p, skip) {
+            if (skip !== 'audience' && state.audience && audienceOf(p) !== state.audience) return false;
             if (skip !== 'type' && state.type && p.type !== state.type) return false;
             if (skip !== 'cat' && state.cat && !p.category.includes(state.cat)) return false;
             if (state.q) {
@@ -621,6 +670,10 @@
         }
 
         function renderChips() {
+            const audiencePool = data.programs.filter(p => matches(p, 'audience'));
+            $('#audience-row').innerHTML = `<span class="row-label">${esc(t['label-audience'])}</span>` +
+                chip('audience', '', t.all, audiencePool.length) +
+                AUDIENCES.map(a => chip('audience', a, t['audience-' + a], audiencePool.filter(p => audienceOf(p) === a).length)).join('');
             const typePool = data.programs.filter(p => matches(p, 'type'));
             const catPool = data.programs.filter(p => matches(p, 'cat'));
             $('#type-row').innerHTML = `<span class="row-label">${esc(t['label-type'])}</span>` +
@@ -637,11 +690,33 @@
             return x ? ['CNCF', x.category, x.subcategory].filter(Boolean).join(' › ') : '';
         }
 
+        // Outlined badge on programs anyone can use without an open source license.
+        const freeBadge = p => audienceOf(p) === 'free' ? `<span class="badge badge-free">${esc(t['audience-free'])}</span>` : '';
+        const typeBadges = p => `<span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>${freeBadge(p)}`;
+
+        function renderStacks() {
+            const stacks = data.stacks || [];
+            $('#stacks').hidden = !stacks.length;
+            if (!stacks.length) return;
+            const current = stacks.find(s => s.id === (state.stack || DEFAULT_STACK)) || stacks[0];
+            $('#stack-row').innerHTML = stacks.map(s =>
+                `<button class="chip" data-stack="${esc(s.id)}" aria-pressed="${s.id === current.id}">${esc(s.name[lang])}</button>`).join('');
+            $('#stack-summary').textContent = current.summary[lang];
+            const byId = Object.fromEntries(data.programs.map(p => [p.id, p]));
+            $('#stack-groups').innerHTML = ['must', 'optional'].map(level => {
+                const items = current.items.filter(i => i.level === level && byId[i.program]);
+                return items.length ? `<section class="stack-group"><h3>${esc(t['stacks-' + level])}</h3><ul class="stack-list">${items.map(i => {
+                    const p = byId[i.program];
+                    return `<li><a class="stack-item" href="${esc(programPath(p.id))}">${brand(p, 22)}<span><strong>${esc(p.name)}</strong><span class="note">${esc(i.note[lang])}</span><span class="meta">${typeBadges(p)}</span></span></a></li>`;
+                }).join('')}</ul></section>` : '';
+            }).join('');
+        }
+
         function renderCards() {
             const list = data.programs.filter(p => matches(p))
                 .sort((a, b) => b.added.localeCompare(a.added)); // newest first
             $('#count').textContent = t.count(list.length);
-            $('#clear').hidden = !(state.q || state.type || state.cat);
+            $('#clear').hidden = !(state.q || state.audience || state.type || state.cat);
             $('#programs').innerHTML = list.length ? list.map(p => `
                 <article class="card">
                     <div class="card-head">
@@ -649,7 +724,7 @@
                         <h2><a href="${esc(programPath(p.id))}">${esc(p.name)}</a></h2>
                     </div>
                     <div class="meta">
-                        <span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>
+                        ${typeBadges(p)}
                         ${p.pending ? `<span class="badge pending">${esc(p.pending[lang] || t.pending)}</span>` : ''}
                         ${p.category.map(c => `<span class="tag" title="${esc(cncfPath(c))}">${esc(data.categories[c]?.[lang] || c)}</span>`).join('')}
                     </div>
@@ -665,7 +740,7 @@
                 </article>`).join('') : `<p class="empty">${esc(t.empty)}</p>`;
         }
 
-        function render() { renderChips(); renderCards(); writeState(); }
+        function render() { renderStacks(); renderChips(); renderCards(); writeState(); }
 
         const brand = (p, size) => p.logo
             ? `<span class="brand"><img src="${esc(p.logo)}" alt="" width="${size}" height="${size}"></span>`
@@ -724,7 +799,7 @@
                         <div>
                             <h1>${esc(p.name)}</h1>
                             <div class="meta">
-                                <span class="badge type-${esc(p.type)}">${esc(t['type-' + p.type])}</span>
+                                ${typeBadges(p)}
                                 ${p.pending ? `<span class="badge pending">${esc(p.pending[lang] || t.pending)}</span>` : ''}
                                 ${p.category.map(c => `<span class="tag" title="${esc(cncfPath(c))}">${esc(data.categories[c]?.[lang] || c)}</span>`).join('')}
                             </div>
@@ -782,11 +857,13 @@
                 }).catch(() => {});
                 return;
             }
+            const st = e.target.closest('[data-stack]');
+            if (st) { state.stack = st.dataset.stack === DEFAULT_STACK ? '' : st.dataset.stack; render(); return; }
             const c = e.target.closest('.chip');
             if (c) { state[c.dataset.group] = state[c.dataset.group] === c.dataset.value ? '' : c.dataset.value; render(); }
         });
         $('#q').addEventListener('input', e => { state.q = e.target.value.trim(); render(); });
-        $('#clear').addEventListener('click', () => { state.q = state.type = state.cat = ''; $('#q').value = ''; render(); });
+        $('#clear').addEventListener('click', () => { state.q = state.audience = state.type = state.cat = ''; $('#q').value = ''; render(); });
 
         applyStaticText();
         // Live star count from the GitHub API (not prerendered, so it never goes stale). Hidden if the request fails.

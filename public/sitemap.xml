@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://opensource.3mi.ai/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/"/>
@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://opensource.3mi.ai/zh-hant/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://opensource.3mi.ai/zh-hans/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/"/>
@@ -145,6 +145,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/atlassian/"/>
   </url>
   <url>
+    <loc>https://opensource.3mi.ai/p/auth0/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/auth0/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/auth0/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/auth0/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/auth0/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/auth0/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/auth0/"/>
+  </url>
+  <url>
     <loc>https://opensource.3mi.ai/p/aws/</loc>
     <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/aws/"/>
@@ -167,6 +191,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/aws/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/aws/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/aws/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/better-stack/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/better-stack/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/better-stack/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/better-stack/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/better-stack/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/better-stack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/better-stack/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/blacksmith/</loc>
@@ -215,6 +263,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/browserstack/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/browserstack/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/browserstack/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/bugsnag/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/bugsnag/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/bugsnag/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/bugsnag/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/bugsnag/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/bugsnag/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/bugsnag/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/buildkite/</loc>
@@ -287,6 +359,54 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/claude/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/claude/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/claude/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/clerk/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/clerk/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/clerk/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/clerk/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/clerk/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/clerk/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/clerk/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/cloudflare-free/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/cloudflare-free/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/cloudflare-free/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/cloudflare-free/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/cloudflare-free/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/cloudflare/</loc>
@@ -577,6 +697,78 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/fastly/"/>
   </url>
   <url>
+    <loc>https://opensource.3mi.ai/p/firebase-app-distribution/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/firebase-app-distribution/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/firebase-app-distribution/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-app-distribution/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-app-distribution/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/firebase-crashlytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/firebase-crashlytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/firebase-crashlytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-crashlytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-crashlytics/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/firebase-test-lab/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/firebase-test-lab/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/firebase-test-lab/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/firebase-test-lab/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/firebase-test-lab/"/>
+  </url>
+  <url>
     <loc>https://opensource.3mi.ai/p/gitbook/</loc>
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/gitbook/"/>
@@ -673,6 +865,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/gitlab/"/>
   </url>
   <url>
+    <loc>https://opensource.3mi.ai/p/google-analytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/google-analytics/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/google-analytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/google-analytics/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/google-analytics/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/google-analytics/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/google-analytics/"/>
+  </url>
+  <url>
     <loc>https://opensource.3mi.ai/p/gradle-develocity/</loc>
     <lastmod>2026-11-18</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/gradle-develocity/"/>
@@ -695,6 +911,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/gradle-develocity/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/gradle-develocity/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/gradle-develocity/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/grafana-cloud/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/grafana-cloud/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/grafana-cloud/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/grafana-cloud/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/grafana-cloud/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/greptile/</loc>
@@ -793,6 +1033,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/mergify/"/>
   </url>
   <url>
+    <loc>https://opensource.3mi.ai/p/microsoft-clarity/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/microsoft-clarity/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/microsoft-clarity/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/microsoft-clarity/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/microsoft-clarity/"/>
+  </url>
+  <url>
     <loc>https://opensource.3mi.ai/p/mintlify/</loc>
     <lastmod>2026-11-25</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/mintlify/"/>
@@ -815,6 +1079,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/mintlify/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/mintlify/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/mintlify/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/mixpanel/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/mixpanel/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/mixpanel/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/mixpanel/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/mixpanel/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/mixpanel/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/mixpanel/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/neon/</loc>
@@ -887,6 +1175,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/openai-codex/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/openai-codex/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/openai-codex/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/posthog/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/posthog/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/posthog/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/posthog/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/posthog/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/posthog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/posthog/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/read-the-docs/</loc>
@@ -1199,6 +1511,30 @@
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/travis-ci/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/travis-ci/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/travis-ci/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/p/uptimerobot/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/uptimerobot/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hant/p/uptimerobot/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/uptimerobot/"/>
+  </url>
+  <url>
+    <loc>https://opensource.3mi.ai/zh-hans/p/uptimerobot/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://opensource.3mi.ai/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://opensource.3mi.ai/zh-hant/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://opensource.3mi.ai/zh-hans/p/uptimerobot/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://opensource.3mi.ai/p/uptimerobot/"/>
   </url>
   <url>
     <loc>https://opensource.3mi.ai/p/vercel/</loc>

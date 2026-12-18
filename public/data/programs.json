@@ -249,6 +249,34 @@
       "added": "2026-11-24"
     },
     {
+      "id": "auth0",
+      "name": "Auth0 Free",
+      "logo": "/logos/auth0.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費：最多 25,000 個每月活躍使用者（MAU）；含免密碼登入、不限社群登入、5 個 Organizations、1 個 Enterprise Connection、Self-Service SSO、SCIM、1 個自訂網域",
+        "zh-Hans": "免费：最多 25,000 个月活跃用户（MAU）；含无密码登录、不限社交登录、5 个 Organizations、1 个 Enterprise Connection、Self-Service SSO、SCIM、1 个自定义域名",
+        "en": "Free: up to 25,000 monthly active users (MAU), with passwordless login, unlimited social connections, 5 Organizations, 1 Enterprise Connection, Self-Service SSO, SCIM and 1 custom domain"
+      },
+      "whyItHelps": {
+        "zh-Hant": "把登入、社群帳號登入和企業 SSO 交給成熟的認證服務，產品可以專心做功能。",
+        "zh-Hans": "把登录、社交账号登录和企业 SSO 交给成熟的认证服务，产品可以专心做功能。",
+        "en": "Hand sign-in, social login and enterprise SSO to a mature auth service, so you can focus on your product's features."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、註冊不用信用卡；使用自訂網域時需要信用卡驗證",
+        "zh-Hans": "无需开源、注册无需信用卡；使用自定义域名时需要信用卡验证",
+        "en": "No open source license needed and no credit card to sign up; a custom domain requires credit card verification"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "security_compliance"
+      ],
+      "link": "https://auth0.com/pricing",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
       "id": "aws",
       "name": "AWS Cloud Credits for Open Source",
       "whatYouGet": {
@@ -273,6 +301,34 @@
       "link": "https://aws.amazon.com/blogs/opensource/aws-cloud-credits-for-open-source-projects-affirming-our-commitment/",
       "lastVerified": "2026-11-18",
       "added": "2026-11-24"
+    },
+    {
+      "id": "better-stack",
+      "name": "Better Stack Free",
+      "logo": "/logos/betterstack.svg",
+      "whatYouGet": {
+        "zh-Hant": "個人專案免費：10 個 monitor 與 heartbeat、1 個狀態頁、每月 100,000 個例外、5,000 筆 session replay、3 GB 日誌（保留 3 天）",
+        "zh-Hans": "个人项目免费：10 个 monitor 与 heartbeat、1 个状态页、每月 100,000 个异常、5,000 条 session replay、3 GB 日志（保留 3 天）",
+        "en": "Free for personal projects: 10 monitors and heartbeats, 1 status page, 100,000 exceptions per month, 5,000 session replays and 3 GB of logs retained for 3 days"
+      },
+      "whyItHelps": {
+        "zh-Hant": "網站或 API 掛掉、排程沒跑時馬上通知你，再加上狀態頁和錯誤追蹤，一個人也能顧好線上服務。",
+        "zh-Hans": "网站或 API 宕机、定时任务没跑时马上通知你，再加上状态页和错误追踪，一个人也能看好线上服务。",
+        "en": "Get alerted the moment your site or API goes down or a cron job stops running, with a status page and error tracking, so one person can keep a service healthy."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；註冊即可使用，官方定位是個人專案的免費方案",
+        "zh-Hans": "无需开源；注册即可使用，官方定位是个人项目的免费方案",
+        "en": "No open source license needed; sign up and start. The free plan is positioned for personal projects"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://betterstack.com/pricing",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "blacksmith",
@@ -337,6 +393,33 @@
         "en": "No longer shown on the pricing page; check the official open source page",
         "link": "https://www.browserstack.com/open-source"
       }
+    },
+    {
+      "id": "bugsnag",
+      "name": "Bugsnag for Open Source",
+      "logo": "/logos/bugsnag.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費使用 Standard 方案：每月最多 15,000 個事件、最多 15 位協作者，含 Releases Dashboard 與 Session Tracking",
+        "zh-Hans": "免费使用 Standard 方案：每月最多 15,000 个事件、最多 15 位协作者，含 Releases Dashboard 与 Session Tracking",
+        "en": "Free Standard plan: up to 15,000 events per month and up to 15 collaborators, with the Releases Dashboard and Session Tracking"
+      },
+      "whyItHelps": {
+        "zh-Hant": "App 或服務出錯、當機時自動回報錯誤與堆疊，依版本看穩定度，不用等使用者回報才知道哪裡壞了。",
+        "zh-Hans": "App 或服务出错、崩溃时自动上报错误和堆栈，按版本查看稳定性，不用等用户反馈才知道哪里坏了。",
+        "en": "Errors and crashes are reported automatically with stack traces, and stability is tracked per release, so you find out what broke without waiting for user reports."
+      },
+      "requirements": {
+        "zh-Hant": "需有開源授權（或非營利政府證明），專案須為非商業、非政治、非冒犯性、非宗教性質；README 要連到專案，並放 Bugsnag logo 連回 bugsnag.com；填表申請",
+        "zh-Hans": "需有开源许可证（或非营利政府证明），项目须为非商业、非政治、非冒犯性、非宗教性质；README 要链接到项目，并放 Bugsnag logo 链接回 bugsnag.com；填表申请",
+        "en": "Open source license (or a non-profit government certificate); the project must be non-commercial, non-political, non-offensive and non-religious. Add the Bugsnag logo with a link to bugsnag.com in your README or site, then apply via the form"
+      },
+      "type": "application_required",
+      "category": [
+        "observability"
+      ],
+      "link": "https://www.bugsnag.com/open-source/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "buildkite",
@@ -430,6 +513,62 @@
       "link": "https://claude.com/contact-sales/claude-for-oss",
       "lastVerified": "2026-11-18",
       "added": "2026-11-18"
+    },
+    {
+      "id": "clerk",
+      "name": "Clerk Hobby",
+      "logo": "/logos/clerk.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費：每個 app 50,000 個每月留存使用者（MRU）、100 個每月留存組織（MRO），app 數量不限，最多 3 個後台席次",
+        "zh-Hans": "免费：每个 app 50,000 个月留存用户（MRU）、100 个月留存组织（MRO），app 数量不限，最多 3 个后台席位",
+        "en": "Free: 50,000 monthly retained users (MRU) and 100 monthly retained organizations (MRO) per app, unlimited apps, up to 3 dashboard seats"
+      },
+      "whyItHelps": {
+        "zh-Hant": "登入、註冊、帳號管理和組織功能直接套用現成元件，不用自己寫認證和處理密碼安全。",
+        "zh-Hans": "登录、注册、账号管理和组织功能直接用现成组件，不用自己写认证和处理密码安全。",
+        "en": "Drop-in components for sign-in, sign-up, user management and organizations, so you don't build auth or handle password security yourself."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、不用信用卡；註冊即可使用。使用者註冊後至少隔 24 小時再回來才算 MRU",
+        "zh-Hans": "无需开源、无需信用卡；注册即可使用。用户注册后至少隔 24 小时再回来才算 MRU",
+        "en": "No open source license or credit card needed; sign up and start. A user only counts toward MRU after returning at least 24 hours after signing up"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "security_compliance"
+      ],
+      "link": "https://clerk.com/pricing",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "cloudflare-free",
+      "name": "Cloudflare Free Plan",
+      "logo": "/logos/cloudflare.svg",
+      "whatYouGet": {
+        "zh-Hant": "Workers 每天 100,000 次請求；Pages 每月 500 次建置；D1 資料庫 5 GB；R2 每月 10 GB 儲存、對外流量免費；KV 1 GB；免費 DNS 與 CDN",
+        "zh-Hans": "Workers 每天 100,000 次请求；Pages 每月 500 次构建；D1 数据库 5 GB；R2 每月 10 GB 存储、出站流量免费；KV 1 GB；免费 DNS 与 CDN",
+        "en": "Workers: 100,000 requests per day; Pages: 500 builds per month; D1: 5 GB of databases; R2: 10 GB-month of storage with free egress; KV: 1 GB; free DNS and CDN"
+      },
+      "whyItHelps": {
+        "zh-Hant": "網站、API、資料庫、檔案儲存和 DNS 都能放在同一個免費方案，side project 上線不用先付主機費。",
+        "zh-Hans": "网站、API、数据库、文件存储和 DNS 都能放在同一个免费方案，side project 上线不用先付服务器费。",
+        "en": "Host your site, API, database, file storage and DNS on one free plan, so a side project can go live without paying for servers first."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；註冊 Cloudflare 帳號即可使用。這是一般免費方案，跟開源專屬的 Project Alexandria 不同",
+        "zh-Hans": "无需开源；注册 Cloudflare 账号即可使用。这是一般免费方案，和开源专属的 Project Alexandria 不同",
+        "en": "No open source license needed; sign up for a Cloudflare account. This is the general free plan, separate from the open source Project Alexandria program"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "serverless_hosted"
+      ],
+      "link": "https://www.cloudflare.com/plans/developer-platform/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "cloudflare",
@@ -766,6 +905,90 @@
       "added": "2026-11-24"
     },
     {
+      "id": "firebase-app-distribution",
+      "name": "Firebase App Distribution",
+      "logo": "/logos/firebase.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費把 iOS 和 Android 的測試版 App 發給測試人員，可管理測試人員群組，測試人員收到 email 就能安裝",
+        "zh-Hans": "免费把 iOS 和 Android 的测试版 App 分发给测试人员，可管理测试人员分组，测试人员收到邮件就能安装",
+        "en": "Free distribution of pre-release iOS and Android builds to testers, with tester groups and email invites to install"
+      },
+      "whyItHelps": {
+        "zh-Hant": "不用等商店審核就能把新版本送到測試人員手上，也適合 Android 封閉測試找人、湊天數。",
+        "zh-Hans": "不用等商店审核就能把新版本送到测试人员手上，也适合 Android 封闭测试找人、凑天数。",
+        "en": "Get new builds to testers without waiting for store review; also handy for recruiting Android closed-test testers."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；有 Google 帳號、建立 Firebase 專案即可使用",
+        "zh-Hans": "无需开源；有 Google 账号、创建 Firebase 项目即可使用",
+        "en": "No open source license needed; sign in with a Google account and create a Firebase project"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "ci_cd"
+      ],
+      "link": "https://firebase.google.com/products/app-distribution",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "firebase-crashlytics",
+      "name": "Firebase Crashlytics",
+      "logo": "/logos/firebase.svg",
+      "whatYouGet": {
+        "zh-Hant": "行動 App 免費使用當機回報：自動收集閃退堆疊、裝置型號、系統版本，並依影響人數排序問題（網頁 App 依 Google Cloud 計價）",
+        "zh-Hans": "移动 App 免费使用崩溃上报：自动收集闪退堆栈、设备型号、系统版本，并按影响人数排序问题（Web App 按 Google Cloud 计费）",
+        "en": "Free crash reporting for mobile apps: crash stack traces, device model and OS version, with issues ranked by how many users they affect (web apps use Google Cloud pricing)"
+      },
+      "whyItHelps": {
+        "zh-Hant": "使用者閃退時自動回報堆疊和機型，解決「自己的手機無法重現」的問題，不用等使用者寫信抱怨。",
+        "zh-Hans": "用户闪退时自动上报堆栈和机型，解决「自己手机上复现不了」的问题，不用等用户来反馈。",
+        "en": "When the app crashes on a user's phone you get the stack trace and device details automatically, so bugs you can't reproduce locally still get fixed."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；有 Google 帳號、建立 Firebase 專案即可使用，支援 Android、Apple 平台、Flutter、Unity",
+        "zh-Hans": "无需开源；有 Google 账号、创建 Firebase 项目即可使用，支持 Android、Apple 平台、Flutter、Unity",
+        "en": "No open source license needed; sign in with a Google account and create a Firebase project. Supports Android, Apple platforms, Flutter and Unity"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://firebase.google.com/products/crashlytics",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "firebase-test-lab",
+      "name": "Firebase Test Lab",
+      "logo": "/logos/firebase.svg",
+      "whatYouGet": {
+        "zh-Hant": "Spark 免費方案：虛擬裝置每天 10 次測試（每天最多 60 分鐘）、實體裝置每天 5 次測試（每天最多 30 分鐘），額度以專案計算",
+        "zh-Hans": "Spark 免费方案：虚拟设备每天 10 次测试（每天最多 60 分钟）、真机每天 5 次测试（每天最多 30 分钟），额度按项目计算",
+        "en": "Spark (no-cost) plan: 10 virtual device tests per day (up to 60 minutes) and 5 physical device tests per day (up to 30 minutes), counted per project"
+      },
+      "whyItHelps": {
+        "zh-Hant": "在 Google 機房的多款 Android 和 iOS 裝置上自動跑測試，手邊沒有那麼多台手機也能抓到特定機型的問題。",
+        "zh-Hans": "在 Google 机房的多款 Android 和 iOS 设备上自动跑测试，手头没那么多手机也能发现特定机型的问题。",
+        "en": "Run automated tests on a range of Android and iOS devices in Google's data centers, so you catch device-specific bugs without owning every phone."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；Firebase 專案使用 Spark 免費方案即可，不用付款方式",
+        "zh-Hans": "无需开源；Firebase 项目使用 Spark 免费方案即可，无需付款方式",
+        "en": "No open source license needed; a Firebase project on the Spark (no-cost) plan is enough, no payment method required"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "ci_cd"
+      ],
+      "link": "https://firebase.google.com/pricing",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
       "id": "gitbook",
       "name": "GitBook Community Plan",
       "logo": "/logos/gitbook.svg",
@@ -873,6 +1096,34 @@
       "added": "2026-11-24"
     },
     {
+      "id": "google-analytics",
+      "name": "Google Analytics",
+      "logo": "/logos/googleanalytics.svg",
+      "whatYouGet": {
+        "zh-Hant": "免費的網站與 App 流量分析：使用者來源、頁面與畫面瀏覽、事件、轉換、即時報表；App 可透過 Firebase 的 Google Analytics 免費使用",
+        "zh-Hans": "免费的网站与 App 流量分析：用户来源、页面与屏幕浏览、事件、转化、实时报表；App 可通过 Firebase 的 Google Analytics 免费使用",
+        "en": "Free web and app analytics: traffic sources, page and screen views, events, conversions and real-time reports; apps can use it at no cost through Google Analytics for Firebase"
+      },
+      "whyItHelps": {
+        "zh-Hant": "知道使用者從哪裡來、在哪個畫面流失、哪些功能真的有人用，決定下一步要做什麼有數據可以看。",
+        "zh-Hans": "知道用户从哪里来、在哪个页面流失、哪些功能真的有人用，决定下一步做什么有数据可依。",
+        "en": "See where users come from, where they drop off and which features they actually use, so you can decide what to build next from data."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；用 Google 帳號建立 Google Analytics 資源，在網站或 App 加上追蹤程式碼即可（Analytics 360 是另外的付費版）",
+        "zh-Hans": "无需开源；用 Google 账号创建 Google Analytics 媒体资源，在网站或 App 中加入跟踪代码即可（Analytics 360 是另外的付费版）",
+        "en": "No open source license needed; create a Google Analytics property with a Google account and add the tag or SDK (Analytics 360 is a separate paid product)"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://marketingplatform.google.com/about/analytics/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
       "id": "gradle-develocity",
       "name": "Gradle Develocity for OSS",
       "logo": "/logos/gradle.svg",
@@ -898,6 +1149,34 @@
       "link": "https://gradle.com/oss-sponsored-by-develocity/",
       "lastVerified": "2026-11-18",
       "added": "2026-11-24"
+    },
+    {
+      "id": "grafana-cloud",
+      "name": "Grafana Cloud Free",
+      "logo": "/logos/grafana.svg",
+      "whatYouGet": {
+        "zh-Hant": "永久免費：每月 10k 個 active series 指標、日誌和 traces 各 50 GB，保留 14 天；每月 3 位使用者",
+        "zh-Hans": "永久免费：每月 10k 个 active series 指标、日志和 traces 各 50 GB，保留 14 天；每月 3 位用户",
+        "en": "Always free: 10k active metric series per month, 50 GB each of logs and traces per month with 14-day retention, and 3 active users"
+      },
+      "whyItHelps": {
+        "zh-Hant": "把後端的指標、日誌、traces 集中在 Grafana 儀表板，服務變慢或出錯時能找到原因。",
+        "zh-Hans": "把后端的指标、日志、traces 集中在 Grafana 仪表盘，服务变慢或出错时能找到原因。",
+        "en": "Put backend metrics, logs and traces in Grafana dashboards, so you can find out why a service got slow or started failing."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、不用信用卡；註冊即可使用",
+        "zh-Hans": "无需开源、无需信用卡；注册即可使用",
+        "en": "No open source license or credit card needed; sign up and start"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://grafana.com/pricing/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "greptile",
@@ -1017,6 +1296,34 @@
       "added": "2026-11-24"
     },
     {
+      "id": "microsoft-clarity",
+      "name": "Microsoft Clarity",
+      "logo": "/logos/microsoft.svg",
+      "whatYouGet": {
+        "zh-Hant": "永久免費、流量不限：操作錄影（session recording）、熱圖、AI 摘要；有 Android、iOS、Flutter、React Native 的行動 SDK",
+        "zh-Hans": "永久免费、流量不限：会话录屏（session recording）、热图、AI 摘要；有 Android、iOS、Flutter、React Native 的移动 SDK",
+        "en": "Free forever with no traffic limits: session recordings, heatmaps and AI summaries, plus mobile SDKs for Android, iOS, Flutter and React Native"
+      },
+      "whyItHelps": {
+        "zh-Hant": "回放使用者出事前點了什麼、卡在哪裡，熱圖一眼看出哪些按鈕沒人點，修 UI 不用再用猜的。",
+        "zh-Hans": "回放用户出问题前点了什么、卡在哪里，热图一眼看出哪些按钮没人点，改 UI 不用再靠猜。",
+        "en": "Replay what users tapped right before something went wrong and see where they get stuck; heatmaps show which buttons nobody uses, so UI fixes aren't guesswork."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源；用 Microsoft、Google 或 Facebook 帳號登入，在網站或 App 加上追蹤程式碼即可",
+        "zh-Hans": "无需开源；用 Microsoft、Google 或 Facebook 账号登录，在网站或 App 中加入跟踪代码即可",
+        "en": "No open source license needed; sign in with a Microsoft, Google or Facebook account and add the tracking code or SDK to your site or app"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://clarity.microsoft.com/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
       "id": "mintlify",
       "name": "Mintlify OSS Program",
       "logo": "/logos/mintlify.svg",
@@ -1048,6 +1355,34 @@
         "en": "The official page does not describe the review process or timeline",
         "link": "https://www.mintlify.com/oss-program"
       }
+    },
+    {
+      "id": "mixpanel",
+      "name": "Mixpanel Free",
+      "logo": "/logos/mixpanel.svg",
+      "whatYouGet": {
+        "zh-Hant": "每月免費 1M 個事件、10K 筆 session replay，席次不限；含漏斗、留存等產品分析報表",
+        "zh-Hans": "每月免费 1M 个事件、10K 条 session replay，席位不限；含漏斗、留存等产品分析报表",
+        "en": "Free every month: 1M events and 10K session replays with unlimited seats, including funnel and retention reports"
+      },
+      "whyItHelps": {
+        "zh-Hant": "用漏斗和留存報表看使用者在哪一步放棄、哪些人會回來，適合想把產品數據看清楚的獨立開發者。",
+        "zh-Hans": "用漏斗和留存报表看用户在哪一步放弃、哪些人会回来，适合想把产品数据看清楚的独立开发者。",
+        "en": "Funnel and retention reports show where users give up and who comes back, which suits indie developers who want a clear view of product data."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、不用信用卡；註冊即可使用（快訊、已儲存的 cohort 等功能需付費方案）",
+        "zh-Hans": "无需开源、无需信用卡；注册即可使用（告警、已保存的 cohort 等功能需付费方案）",
+        "en": "No open source license or credit card needed; sign up and start (alerts and saved cohorts require a paid plan)"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://mixpanel.com/pricing/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "neon",
@@ -1134,6 +1469,34 @@
       "link": "https://openai.com/form/codex-for-oss/",
       "lastVerified": "2026-12-13",
       "added": "2026-11-18"
+    },
+    {
+      "id": "posthog",
+      "name": "PostHog Free",
+      "logo": "/logos/posthog.svg",
+      "whatYouGet": {
+        "zh-Hant": "每月免費：產品分析 1,000,000 個事件、session replay 5,000 筆（行動版 2,500 筆）、錯誤追蹤 100,000 個例外、feature flag 1,000,000 次請求、日誌 10 GB；資料保留 1 年",
+        "zh-Hans": "每月免费：产品分析 1,000,000 个事件、session replay 5,000 条（移动端 2,500 条）、错误追踪 100,000 个异常、feature flag 1,000,000 次请求、日志 10 GB；数据保留 1 年",
+        "en": "Free every month: 1,000,000 product analytics events, 5,000 session replays (2,500 mobile), 100,000 error tracking exceptions, 1,000,000 feature flag requests and 10 GB of logs; 1-year data retention"
+      },
+      "whyItHelps": {
+        "zh-Hant": "分析、操作錄影、錯誤追蹤、功能開關放在同一個工具，小團隊不用串好幾家服務，就能看漏斗和留存。",
+        "zh-Hans": "分析、录屏、错误追踪、功能开关在同一个工具里，小团队不用接好几家服务，就能看漏斗和留存。",
+        "en": "Analytics, session replay, error tracking and feature flags in one tool, so a small team can track funnels and retention without wiring up several services."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、不用信用卡；註冊即可使用，免費方案限 1 個專案，額度每月重置",
+        "zh-Hans": "无需开源、无需信用卡；注册即可使用，免费方案限 1 个项目，额度每月重置",
+        "en": "No open source license or credit card needed; sign up and start. The free plan includes 1 project, and allowances reset monthly"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://posthog.com/pricing",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
     },
     {
       "id": "read-the-docs",
@@ -1508,6 +1871,33 @@
       }
     },
     {
+      "id": "uptimerobot",
+      "name": "UptimeRobot Free",
+      "whatYouGet": {
+        "zh-Hant": "免費 50 個 monitor，每 5 分鐘檢查一次；1 個基本狀態頁、資料保留 3 個月、最多 5 個通知整合",
+        "zh-Hans": "免费 50 个 monitor，每 5 分钟检查一次；1 个基础状态页、数据保留 3 个月、最多 5 个通知集成",
+        "en": "Free: 50 monitors checked every 5 minutes, 1 basic status page, 3 months of data retention and up to 5 integrations"
+      },
+      "whyItHelps": {
+        "zh-Hant": "網站、API 或伺服器連不上時，用 email 或其他管道通知你，比使用者先發現服務掛了。",
+        "zh-Hans": "网站、API 或服务器连不上时，通过邮件或其他渠道通知你，比用户先发现服务挂了。",
+        "en": "Get notified by email or other channels when your site, API or server stops responding, before your users notice."
+      },
+      "requirements": {
+        "zh-Hant": "不用開源、不用信用卡；個人和商業專案都能用，註冊即可使用",
+        "zh-Hans": "无需开源、无需信用卡；个人和商业项目都能用，注册即可使用",
+        "en": "No open source license or credit card needed; allowed for personal and commercial projects. Sign up and start"
+      },
+      "type": "direct_activation",
+      "audience": "free",
+      "category": [
+        "observability"
+      ],
+      "link": "https://uptimerobot.com/pricing/",
+      "lastVerified": "2026-12-18",
+      "added": "2026-12-18"
+    },
+    {
       "id": "vercel",
       "name": "Vercel Open Source Program",
       "logo": "/logos/vercel.svg",
@@ -1587,6 +1977,419 @@
       "link": "https://zulip.com/plans/",
       "lastVerified": "2026-11-18",
       "added": "2026-11-24"
+    }
+  ],
+  "stacks": [
+    {
+      "id": "ios-app",
+      "name": {
+        "zh-Hant": "iOS App",
+        "zh-Hans": "iOS App",
+        "en": "iOS App"
+      },
+      "summary": {
+        "zh-Hant": "要做 iOS App，先把當機回報、使用分析和測試版發佈裝好",
+        "zh-Hans": "要做 iOS App，先把崩溃上报、使用分析和测试版分发装好",
+        "en": "Building an iOS app? Set up crash reporting, analytics and beta distribution first"
+      },
+      "items": [
+        {
+          "program": "firebase-crashlytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "閃退時自動回報堆疊、機型和系統版本，解決「無法重現」",
+            "zh-Hans": "闪退时自动上报堆栈、机型和系统版本，解决「复现不了」",
+            "en": "Crash stacks with device and OS version, even for bugs you can't reproduce"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看使用者在哪些畫面流失、哪些功能有人用",
+            "zh-Hans": "看用户在哪些页面流失、哪些功能有人用",
+            "en": "See where users drop off and which features get used"
+          }
+        },
+        {
+          "program": "firebase-app-distribution",
+          "level": "must",
+          "note": {
+            "zh-Hant": "TestFlight 之外，把測試版直接發給測試人員",
+            "zh-Hans": "TestFlight 之外，把测试版直接发给测试人员",
+            "en": "Send beta builds straight to testers, alongside TestFlight"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "用操作錄影回看使用者出事前點了什麼",
+            "zh-Hans": "用录屏回看用户出问题前点了什么",
+            "en": "Replay what users tapped before something went wrong"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 原始碼開源時，可以拿到更大的錯誤與 replay 額度",
+            "zh-Hans": "App 源代码开源时，可以拿到更大的错误与 replay 额度",
+            "en": "If the app is open source, get much larger error and replay quotas"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 需要登入或帳號系統時",
+            "zh-Hans": "App 需要登录或账号系统时",
+            "en": "When the app needs sign-in or user accounts"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        },
+        {
+          "program": "cloudflare-free",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要後端 API、資料庫，或放隱私權與支援頁面時",
+            "zh-Hans": "需要后端 API、数据库，或放隐私政策与支持页面时",
+            "en": "For a backend API, a database, or privacy and support pages"
+          }
+        },
+        {
+          "program": "crowdin",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 要做多語系、且原始碼開源時",
+            "zh-Hans": "App 要做多语言、且源代码开源时",
+            "en": "For localization, if the app is open source"
+          }
+        },
+        {
+          "program": "lokalise",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個開源專屬的翻譯管理方案",
+            "zh-Hans": "另一个开源专属的翻译管理方案",
+            "en": "Another localization platform for open source apps"
+          }
+        },
+        {
+          "program": "browserstack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "開源 App 要在多款 iPhone 實機上測試時",
+            "zh-Hans": "开源 App 要在多款 iPhone 真机上测试时",
+            "en": "Test an open source app on many real iPhones"
+          }
+        }
+      ]
+    },
+    {
+      "id": "android-app",
+      "name": {
+        "zh-Hant": "Android App",
+        "zh-Hans": "Android App",
+        "en": "Android App"
+      },
+      "summary": {
+        "zh-Hant": "要做 Android App，先把當機回報、使用分析和封閉測試準備好",
+        "zh-Hans": "要做 Android App，先把崩溃上报、使用分析和封闭测试准备好",
+        "en": "Building an Android app? Set up crash reporting, analytics and closed testing first"
+      },
+      "items": [
+        {
+          "program": "firebase-crashlytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "閃退時自動回報堆疊和機型，Android 機型多更需要",
+            "zh-Hans": "闪退时自动上报堆栈和机型，Android 机型多更需要",
+            "en": "Crash stacks with device details; essential with so many Android devices"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看使用者在哪些畫面流失、哪些功能有人用",
+            "zh-Hans": "看用户在哪些页面流失、哪些功能有人用",
+            "en": "See where users drop off and which features get used"
+          }
+        },
+        {
+          "program": "firebase-app-distribution",
+          "level": "must",
+          "note": {
+            "zh-Hant": "發測試版給封閉測試人員，協助湊滿測試人數和天數",
+            "zh-Hans": "分发测试版给封闭测试人员，帮助凑满测试人数和天数",
+            "en": "Ship test builds to closed testers and meet Play's testing requirements"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "用操作錄影回看使用者卡在哪裡",
+            "zh-Hans": "用录屏回看用户卡在哪里",
+            "en": "Replay sessions to see where users get stuck"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "產品分析、漏斗和 session replay 放在一起",
+            "zh-Hans": "产品分析、漏斗和 session replay 放在一起",
+            "en": "Product analytics, funnels and session replay in one place"
+          }
+        },
+        {
+          "program": "firebase-test-lab",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "在多款 Android 裝置上自動跑測試",
+            "zh-Hans": "在多款 Android 设备上自动跑测试",
+            "en": "Run automated tests on many Android devices"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "App 需要登入或帳號系統時",
+            "zh-Hans": "App 需要登录或账号系统时",
+            "en": "When the app needs sign-in or user accounts"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        },
+        {
+          "program": "browserstack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "開源 App 要在多款實機上測試時",
+            "zh-Hans": "开源 App 要在多款真机上测试时",
+            "en": "Test an open source app on many real devices"
+          }
+        },
+        {
+          "program": "testingbot",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個開源專屬的實機測試方案",
+            "zh-Hans": "另一个开源专属的真机测试方案",
+            "en": "Another real-device testing program for open source apps"
+          }
+        }
+      ]
+    },
+    {
+      "id": "web",
+      "name": {
+        "zh-Hant": "Web",
+        "zh-Hans": "Web",
+        "en": "Web"
+      },
+      "summary": {
+        "zh-Hant": "做網站或 Web App，免費架站、看流量、掛掉時收到通知",
+        "zh-Hans": "做网站或 Web App，免费建站、看流量、宕机时收到通知",
+        "en": "Building a website or web app? Host it free, track traffic and get alerted when it's down"
+      },
+      "items": [
+        {
+          "program": "cloudflare-free",
+          "level": "must",
+          "note": {
+            "zh-Hant": "Pages 架站、DNS、Workers 後端和 D1 資料庫都免費",
+            "zh-Hans": "Pages 建站、DNS、Workers 后端和 D1 数据库都免费",
+            "en": "Free hosting with Pages, plus DNS, Workers and D1"
+          }
+        },
+        {
+          "program": "google-analytics",
+          "level": "must",
+          "note": {
+            "zh-Hant": "看流量從哪裡來、使用者看了哪些頁面",
+            "zh-Hans": "看流量从哪里来、用户看了哪些页面",
+            "en": "See where traffic comes from and which pages people read"
+          }
+        },
+        {
+          "program": "uptimerobot",
+          "level": "must",
+          "note": {
+            "zh-Hant": "網站掛掉時馬上收到通知",
+            "zh-Hans": "网站宕机时马上收到通知",
+            "en": "Get alerted the moment your site goes down"
+          }
+        },
+        {
+          "program": "microsoft-clarity",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "操作錄影和熱圖，找出使用者卡住的地方",
+            "zh-Hans": "录屏和热图，找出用户卡住的地方",
+            "en": "Session replays and heatmaps show where users get stuck"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "網站原始碼開源時，用它追蹤前端錯誤",
+            "zh-Hans": "网站源代码开源时，用它追踪前端错误",
+            "en": "Track front-end errors if your site is open source"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "不用開源也能用的前端錯誤追蹤與產品分析",
+            "zh-Hans": "无需开源也能用的前端错误追踪与产品分析",
+            "en": "Error tracking and product analytics without an open source license"
+          }
+        },
+        {
+          "program": "better-stack",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "日誌、錯誤追蹤和狀態頁",
+            "zh-Hans": "日志、错误追踪和状态页",
+            "en": "Logs, error tracking and a status page"
+          }
+        },
+        {
+          "program": "clerk",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "網站需要登入時",
+            "zh-Hans": "网站需要登录时",
+            "en": "When the site needs sign-in"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或想用 Auth0 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或想用 Auth0 时，可以替代 Clerk",
+            "en": "An alternative to Clerk, especially if you need enterprise SSO"
+          }
+        }
+      ]
+    },
+    {
+      "id": "saas",
+      "name": {
+        "zh-Hant": "SaaS",
+        "zh-Hans": "SaaS",
+        "en": "SaaS"
+      },
+      "summary": {
+        "zh-Hant": "做有後端和登入的 SaaS，先把帳號、主機和監控搞定",
+        "zh-Hans": "做有后端和登录的 SaaS，先把账号、服务器和监控搞定",
+        "en": "Building a SaaS with a backend and sign-in? Sort out auth, hosting and monitoring first"
+      },
+      "items": [
+        {
+          "program": "clerk",
+          "level": "must",
+          "note": {
+            "zh-Hant": "登入、註冊、帳號和組織管理（或改用 Auth0，二選一）",
+            "zh-Hans": "登录、注册、账号和组织管理（或改用 Auth0，二选一）",
+            "en": "Sign-in, sign-up, users and organizations (or Auth0; pick one)"
+          }
+        },
+        {
+          "program": "cloudflare-free",
+          "level": "must",
+          "note": {
+            "zh-Hant": "後端、資料庫、檔案儲存和 DNS",
+            "zh-Hans": "后端、数据库、文件存储和 DNS",
+            "en": "Backend, database, file storage and DNS"
+          }
+        },
+        {
+          "program": "better-stack",
+          "level": "must",
+          "note": {
+            "zh-Hant": "服務掛掉時收到通知，順便有狀態頁（或改用 UptimeRobot）",
+            "zh-Hans": "服务宕机时收到通知，顺便有状态页（或改用 UptimeRobot）",
+            "en": "Downtime alerts plus a status page (or UptimeRobot)"
+          }
+        },
+        {
+          "program": "auth0",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "需要企業 SSO 或 SCIM 時，可以取代 Clerk",
+            "zh-Hans": "需要企业 SSO 或 SCIM 时，可以替代 Clerk",
+            "en": "Use instead of Clerk if you need enterprise SSO or SCIM"
+          }
+        },
+        {
+          "program": "uptimerobot",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "只需要簡單的上線監控時，可以取代 Better Stack",
+            "zh-Hans": "只需要简单的在线监控时，可以替代 Better Stack",
+            "en": "Use instead of Better Stack for simple uptime checks"
+          }
+        },
+        {
+          "program": "posthog",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "產品分析、漏斗和 session replay",
+            "zh-Hans": "产品分析、漏斗和 session replay",
+            "en": "Product analytics, funnels and session replay"
+          }
+        },
+        {
+          "program": "mixpanel",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "另一個產品分析選擇，席次不限",
+            "zh-Hans": "另一个产品分析选择，席位不限",
+            "en": "Another product analytics option, with unlimited seats"
+          }
+        },
+        {
+          "program": "grafana-cloud",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "後端日誌、指標和 traces",
+            "zh-Hans": "后端日志、指标和 traces",
+            "en": "Backend logs, metrics and traces"
+          }
+        },
+        {
+          "program": "sentry",
+          "level": "optional",
+          "note": {
+            "zh-Hant": "原始碼開源時的錯誤追蹤",
+            "zh-Hans": "源代码开源时的错误追踪",
+            "en": "Error tracking if your code is open source"
+          }
+        }
+      ]
     }
   ]
 }
