@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "appveyor",
+  "name": "AppVeyor Open-source Plan",
+  "logo": "/logos/appveyor.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費 Open-source 方案：不限數量的公開專案、1 個並行 job、5 個自架（self-hosted）job、社群支援；需要更多運算或並行 job 時，所有付費方案對開源專案打 5 折，加購並行 job 每月 $25（一般 $50）、自架 job 每月 $5（一般 $10）",
+    "zh-Hans": "免费 Open-source 套餐：不限数量的公开项目、1 个并发 job、5 个自托管（self-hosted）job、社区支持；需要更多计算或并发 job 时，所有付费套餐对开源项目打 5 折，加购并发 job 每月 $25（一般 $50）、自托管 job 每月 $5（一般 $10）",
+    "en": "Free Open-source plan: unlimited public projects, 1 concurrent job, 5 self-hosted jobs and community support; for more compute or concurrency, 50% off all paid plans for open source projects, with extra concurrent jobs at $25/month (normally $50) and self-hosted jobs at $5/month (normally $10)"
+  },
+  "whyItHelps": {
+    "zh-Hant": "提供 Windows（也支援 Linux、macOS）的託管 CI 環境，適合需要在 Windows 上建置與測試的開源專案。",
+    "zh-Hans": "提供 Windows（也支持 Linux、macOS）的托管 CI 环境，适合需要在 Windows 上构建和测试的开源项目。",
+    "en": "Hosted CI with Windows build environments (Linux and macOS too), useful for open source projects that need to build and test on Windows."
+  },
+  "requirements": {
+    "zh-Hant": "在 ci.appveyor.com 註冊免費帳號即可用於公開專案，不需另外申請；所有方案單一 job 最長執行 60 分鐘",
+    "zh-Hans": "在 ci.appveyor.com 注册免费账号即可用于公开项目，无需另外申请；所有套餐单个 job 最长运行 60 分钟",
+    "en": "Sign up for a free account at ci.appveyor.com and use it for public projects; no separate application. All plans have a 60-minute maximum build job execution time"
+  },
+  "type": "direct_activation",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://www.appveyor.com/pricing/",
+  "lastVerified": "2026-12-16",
+  "added": "2026-12-16"
+}
