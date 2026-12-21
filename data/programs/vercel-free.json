@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "vercel-free",
+  "name": "Vercel Hobby",
+  "logo": "/logos/vercel.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 100 GB Fast Data Transfer、100 萬次 CDN 請求、100 萬次函式呼叫、4 小時 Active CPU；最多 200 個專案、每天 100 次部署；超過額度要等 30 天才恢復，不能加購",
+    "zh-Hans": "每月 100 GB Fast Data Transfer、100 万次 CDN 请求、100 万次函数调用、4 小时 Active CPU；最多 200 个项目、每天 100 次部署；超出额度要等 30 天才恢复，不能加购",
+    "en": "Per month: 100 GB Fast Data Transfer, 1M CDN requests, 1M function invocations and 4 hours of Active CPU; up to 200 projects and 100 deployments per day. Exceeding a limit pauses the feature for 30 days, and extra usage can't be bought"
+  },
+  "whyItHelps": {
+    "zh-Hant": "Next.js 等前端框架推上 Git 就自動部署，個人專案和作品集不用自己架伺服器。",
+    "zh-Hans": "Next.js 等前端框架推到 Git 就自动部署，个人项目和作品集不用自己搭服务器。",
+    "en": "Push a Next.js or other frontend project to Git and it deploys automatically, so personal projects and portfolios don't need a server."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。服務條款規定 Hobby 只能用於個人或非商業用途，也沒有團隊協作功能。這是一般免費方案，跟開源專屬的 Vercel Open Source Program 不同",
+    "zh-Hans": "无需开源；注册即可使用。服务条款规定 Hobby 只能用于个人或非商业用途，也没有团队协作功能。这是一般免费方案，和开源专属的 Vercel Open Source Program 不同",
+    "en": "No open source license needed; sign up and start. Vercel's Terms of Service limit Hobby to personal or non-commercial use, and it has no team collaboration features. This is the general free plan, separate from the Vercel Open Source Program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "serverless_hosted"
+  ],
+  "link": "https://vercel.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

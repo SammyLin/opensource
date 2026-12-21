@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "zulip-free",
+  "name": "Zulip Cloud Free",
+  "logo": "/logos/zulip.svg",
+  "whatYouGet": {
+    "zh-Hant": "完整的團隊聊天功能、數百種整合、角色與權限管理、訪客帳號；可搜尋最近 10,000 則訊息；檔案儲存總共 5 GB",
+    "zh-Hans": "完整的团队聊天功能、数百种集成、角色与权限管理、访客账号；可搜索最近 10,000 条消息；文件存储总共 5 GB",
+    "en": "Full team chat with hundreds of integrations, roles and permissions, and guest accounts; search history limited to 10,000 messages; 5 GB of file storage in total"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用依主題分串的聊天室和團隊或社群討論，不用自己架伺服器。",
+    "zh-Hans": "用按话题分串的聊天室和团队或社区讨论，不用自己搭服务器。",
+    "en": "Run topic-threaded chat for a team or community without hosting a server."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；建立組織即可使用。這是一般免費方案，跟開源專屬的 Zulip Cloud Standard 贊助不同",
+    "zh-Hans": "无需开源；创建组织即可使用。这是一般免费方案，和开源专属的 Zulip Cloud Standard 赞助不同",
+    "en": "No open source license needed; create an organization and start. This is the general free plan, separate from the sponsored Zulip Cloud Standard for open source"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "collaboration"
+  ],
+  "link": "https://zulip.com/plans/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

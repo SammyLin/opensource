@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "appwrite-free",
+  "name": "Appwrite Free",
+  "logo": "/logos/appwrite.svg",
+  "whatYouGet": {
+    "zh-Hant": "2 個專案；每月 5 GB API 頻寬、2 GB 儲存、75 萬次函式執行、75K MAU；資料庫每月 50 萬次讀取、25 萬次寫入；每個專案 1 個資料庫、1 個 bucket、2 個函式",
+    "zh-Hans": "2 个项目；每月 5 GB API 带宽、2 GB 存储、75 万次函数执行、75K MAU；数据库每月 50 万次读取、25 万次写入；每个项目 1 个数据库、1 个 bucket、2 个函数",
+    "en": "2 projects; per month: 5 GB of API bandwidth, 2 GB of storage, 750K function executions and 75K MAU; 500K database reads and 250K writes per month; 1 database, 1 bucket and 2 functions per project"
+  },
+  "whyItHelps": {
+    "zh-Hant": "登入、資料庫、檔案和函式都在同一個後端服務，做 App 或網站不用自己寫後端基礎設施。",
+    "zh-Hans": "登录、数据库、文件和函数都在同一个后端服务，做 App 或网站不用自己写后端基础设施。",
+    "en": "Auth, database, files and functions in one backend service, so an app or site doesn't need its own backend infrastructure."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。組織只能有 1 位成員，不能加購額度，達到上限時專案凍結、主控台變唯讀，直到下個週期。這是一般免費方案，跟開源專屬的 Appwrite OSS Program 不同",
+    "zh-Hans": "无需开源；注册即可使用。组织只能有 1 位成员，不能加购额度，达到上限时项目冻结、控制台变只读，直到下个周期。这是一般免费方案，和开源专属的 Appwrite OSS Program 不同",
+    "en": "No open source license needed; sign up and start. One organization member only and no extra usage; at a limit the project freezes and the Console turns read-only until the next cycle. This is the general free plan, separate from the Appwrite OSS Program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "serverless_hosted"
+  ],
+  "link": "https://appwrite.io/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}
