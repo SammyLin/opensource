@@ -1,0 +1,34 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "coveralls",
+  "name": "Coveralls for Open Source",
+  "logo": "/logos/coveralls.svg",
+  "whatYouGet": {
+    "zh-Hant": "開源儲存庫免費使用 Coveralls 測試覆蓋率追蹤，所有方案皆不限使用者人數（付費方案只用於私有儲存庫）",
+    "zh-Hans": "开源仓库免费使用 Coveralls 测试覆盖率追踪，所有套餐均不限用户数（付费套餐仅用于私有仓库）",
+    "en": "Free Coveralls test coverage tracking for open source repositories; all plans include unlimited users (paid plans are for private repos)"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在每次建置與 PR 上回報覆蓋率變化，並提供 README 徽章，讓維護者看出新程式碼是否有測試。",
+    "zh-Hans": "在每次构建和 PR 上报告覆盖率变化，并提供 README 徽章，让维护者看出新代码是否有测试。",
+    "en": "Reports coverage changes on every build and PR and provides a README badge, so maintainers can see whether new code is tested."
+  },
+  "requirements": {
+    "zh-Hant": "用 GitHub 等帳號登入後新增公開儲存庫即可，不需另外申請",
+    "zh-Hans": "用 GitHub 等账号登录后添加公开仓库即可，无需另外申请",
+    "en": "Sign in (e.g. with GitHub) and add your public repository; no separate application"
+  },
+  "type": "direct_activation",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://coveralls.io/pricing",
+  "lastVerified": "2026-12-16",
+  "added": "2026-12-16",
+  "pending": {
+    "zh-Hant": "官方頁面未列出開源方案的用量上限，也未說明如何認定「開源」（公開儲存庫或特定授權）",
+    "zh-Hans": "官方页面未列出开源方案的用量上限，也未说明如何认定“开源”（公开仓库或特定许可证）",
+    "en": "The official pages list no usage limits for open source and do not say how open source is defined (public repo or specific license)",
+    "link": "https://coveralls.io/pricing"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "chromatic",
+  "name": "Chromatic Open Source Sponsorship",
+  "logo": "/logos/chromatic.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費方案：每月 35,000 張快照（僅 Chrome），用於 Storybook 視覺測試與 UI 審查",
+    "zh-Hans": "免费套餐：每月 35,000 张快照（仅 Chrome），用于 Storybook 视觉测试和 UI 评审",
+    "en": "Free plan with 35,000 snapshots per month (Chrome only) for Storybook visual testing and UI review"
+  },
+  "whyItHelps": {
+    "zh-Hant": "每次 PR 自動比對元件畫面，抓出非預期的 UI 變動，並把 Storybook 發佈成公開網址供貢獻者檢視。",
+    "zh-Hans": "每次 PR 自动比对组件画面，发现非预期的 UI 变动，并把 Storybook 发布为公开网址供贡献者查看。",
+    "en": "Compares component snapshots on every PR to catch unintended UI changes, and publishes the Storybook at a public URL for contributors."
+  },
+  "requirements": {
+    "zh-Hant": "符合其一：社群主導專案須有超過 100 位貢獻者、每週 npm 下載超過 4 萬次，或 GitHub 星數超過 1 萬；為公司開發的函式庫須超過 5 位貢獻者；政府函式庫須超過 5 位貢獻者且為國家層級以上。透過 Chromatic 應用程式內的聊天聯繫申請；開源專案的 Storybook 會公開可見",
+    "zh-Hans": "满足其一：社区主导项目需有超过 100 位贡献者、每周 npm 下载超过 4 万次，或 GitHub 星数超过 1 万；为公司开发的库需超过 5 位贡献者；政府库需超过 5 位贡献者且为国家级以上。通过 Chromatic 应用内聊天联系申请；开源项目的 Storybook 会公开可见",
+    "en": "One of: a community-led project with over 100 contributors, over 40k weekly npm downloads, or over 10k GitHub stars; a library built for a company with over 5 contributors; or a national-level (or higher) government library with over 5 contributors. Apply via Chromatic's in-app chat; open source Storybooks are publicly visible"
+  },
+  "type": "high_bar",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://www.chromatic.com/docs/open-source/",
+  "lastVerified": "2026-12-16",
+  "added": "2026-12-16"
+}
