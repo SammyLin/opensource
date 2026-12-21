@@ -50,12 +50,12 @@
           }
         },
         {
-          "program": "sentry",
+          "program": "sentry-free",
           "level": "optional",
           "note": {
-            "zh-Hant": "App 原始碼開源時，可以拿到更大的錯誤與 replay 額度",
-            "zh-Hans": "App 源代码开源时，可以拿到更大的错误与 replay 额度",
-            "en": "If the app is open source, get much larger error and replay quotas"
+            "zh-Hant": "錯誤、效能和 replay 追蹤，免費方案限 1 人；App 開源可再申請更大的額度",
+            "zh-Hans": "错误、性能和 replay 追踪，免费方案限 1 人；App 开源可再申请更大的额度",
+            "en": "Errors, performance and replays; the free plan is for 1 user, and open source apps can apply for bigger quotas"
           }
         },
         {
@@ -269,12 +269,12 @@
           }
         },
         {
-          "program": "sentry",
+          "program": "sentry-free",
           "level": "optional",
           "note": {
-            "zh-Hant": "網站原始碼開源時，用它追蹤前端錯誤",
-            "zh-Hans": "网站源代码开源时，用它追踪前端错误",
-            "en": "Track front-end errors if your site is open source"
+            "zh-Hant": "追蹤前端錯誤，免費方案限 1 人；原始碼開源可申請更大的額度",
+            "zh-Hans": "追踪前端错误，免费方案限 1 人；源代码开源可申请更大的额度",
+            "en": "Track front-end errors; the free plan is for 1 user, and open source sites can apply for bigger quotas"
           }
         },
         {
@@ -401,12 +401,12 @@
           }
         },
         {
-          "program": "sentry",
+          "program": "sentry-free",
           "level": "optional",
           "note": {
-            "zh-Hant": "原始碼開源時的錯誤追蹤",
-            "zh-Hans": "源代码开源时的错误追踪",
-            "en": "Error tracking if your code is open source"
+            "zh-Hant": "錯誤追蹤，免費方案限 1 人；原始碼開源可申請更大的額度",
+            "zh-Hans": "错误追踪，免费方案限 1 人；源代码开源可申请更大的额度",
+            "en": "Error tracking; the free plan is for 1 user, and open source code can apply for bigger quotas"
           }
         }
       ]

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "codecov-free",
+  "name": "Codecov Developer",
+  "logo": "/logos/codecov.svg",
+  "whatYouGet": {
+    "zh-Hant": "私有儲存庫每月 250 次覆蓋率上傳；PR 留言、狀態檢查、patch coverage、bundle 大小分析、失敗測試報告",
+    "zh-Hans": "私有仓库每月 250 次覆盖率上传；PR 评论、状态检查、patch coverage、bundle 大小分析、失败测试报告",
+    "en": "250 coverage uploads per month for private repositories; PR comments, status checks, patch coverage, bundle size analysis and failed test reporting"
+  },
+  "whyItHelps": {
+    "zh-Hant": "每個 PR 都能看到測試覆蓋率變化，私有專案也能用。",
+    "zh-Hans": "每个 PR 都能看到测试覆盖率变化，私有项目也能用。",
+    "en": "See how each PR changes test coverage, on private projects too."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。私有儲存庫限 1 位使用者。這是一般免費方案，跟公開儲存庫不限次數的開源方案不同",
+    "zh-Hans": "无需开源；注册即可使用。私有仓库限 1 位用户。这是一般免费方案，和公开仓库不限次数的开源方案不同",
+    "en": "No open source license needed; sign up and start. Private repositories are limited to 1 user. This is the general free plan, separate from the unlimited open source offer for public repositories"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://about.codecov.io/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

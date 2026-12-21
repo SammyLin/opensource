@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "gitguardian-free",
+  "name": "GitGuardian Starter",
+  "whatYouGet": {
+    "zh-Hant": "最多 25 位開發者；Git 儲存庫（GitHub、GitLab、Bitbucket、Azure DevOps）的即時密鑰掃描不限次數；歷史掃描最多 500 筆偵測；每月 10K 次 API 呼叫；儲存庫掃描容量 1 GB",
+    "zh-Hans": "最多 25 位开发者；Git 仓库（GitHub、GitLab、Bitbucket、Azure DevOps）的实时密钥扫描不限次数；历史扫描最多 500 条检测；每月 10K 次 API 调用；仓库扫描容量 1 GB",
+    "en": "Up to 25 developers; unlimited real-time secrets scanning for Git repositories (GitHub, GitLab, Bitbucket, Azure DevOps); up to 500 historical scan detections; 10K API calls per month; 1 GB repository scanning capacity"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 API 金鑰、密碼被 commit 進儲存庫時馬上偵測，降低憑證外洩的風險。",
+    "zh-Hans": "在 API 密钥、密码被 commit 进仓库时马上检测，降低凭证泄露的风险。",
+    "en": "Detects API keys and passwords as soon as they are committed, reducing the risk of leaked credentials."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；限 25 位以內的開發者，只含內部密鑰監控（不含 CI/CD、容器 registry、協作工具掃描和 SSO）。這是一般免費方案，跟開源專屬方案不同",
+    "zh-Hans": "无需开源、无需信用卡；限 25 位以内的开发者，只含内部密钥监控（不含 CI/CD、容器 registry、协作工具扫描和 SSO）。这是一般免费方案，和开源专属方案不同",
+    "en": "No open source license or credit card needed; up to 25 developers, Internal Secrets Monitoring only (no CI/CD, container registry or collaboration tool scanning, no SSO). This is the general free plan, separate from the open source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://www.gitguardian.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

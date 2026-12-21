@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "netlify-free",
+  "name": "Netlify Free",
+  "logo": "/logos/netlify.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 300 credits（用完即停，不能加購）；正式部署每次 15 credits、頻寬每 GB 20 credits，約可做 20 次正式部署或 15 GB 流量；deploy preview 和 branch deploy 不計費；自訂網域與 SSL、Functions、Blob 儲存、全球 CDN",
+    "zh-Hans": "每月 300 credits（用完即停，不能加购）；生产部署每次 15 credits、带宽每 GB 20 credits，约可做 20 次生产部署或 15 GB 流量；deploy preview 和 branch deploy 不计费；自定义域名与 SSL、Functions、Blob 存储、全球 CDN",
+    "en": "300 credits per month with a hard limit and no top-ups; a production deploy costs 15 credits and bandwidth 20 credits per GB (roughly 20 production deploys or 15 GB of traffic); deploy previews and branch deploys are not metered; custom domains with SSL, Functions, Blob storage and a global CDN"
+  },
+  "whyItHelps": {
+    "zh-Hant": "靜態網站和前端專案直接從 Git 部署，每個 PR 都有預覽網址，小型專案不用付主機費。",
+    "zh-Hans": "静态网站和前端项目直接从 Git 部署，每个 PR 都有预览地址，小型项目不用付服务器费。",
+    "en": "Deploy static sites and frontends straight from Git with a preview URL for every PR, so a small project doesn't need paid hosting."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用，官方表示免費方案不會收費。只有 1 位 Team Owner，額度用完當月停止。這是一般免費方案，跟開源專屬的 Netlify Open Source Plan 不同",
+    "zh-Hans": "无需开源；注册即可使用，官方表示免费方案不会收费。只有 1 位 Team Owner，额度用完当月停止。这是一般免费方案，和开源专属的 Netlify Open Source Plan 不同",
+    "en": "No open source license needed; sign up and start, and Netlify says the Free plan is never charged. Only 1 Team Owner, and usage stops for the month once credits run out. This is the general free plan, separate from the Netlify Open Source Plan"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "serverless_hosted"
+  ],
+  "link": "https://www.netlify.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

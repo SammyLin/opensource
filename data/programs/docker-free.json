@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "docker-free",
+  "name": "Docker Personal",
+  "logo": "/logos/docker.svg",
+  "whatYouGet": {
+    "zh-Hant": "1 位使用者；Docker Desktop、Docker Engine、Docker Hub、Docker Scout、Docker Debug；1 個 Docker Hub 私有儲存庫；每小時 100 次 Docker Hub pull",
+    "zh-Hans": "1 位用户；Docker Desktop、Docker Engine、Docker Hub、Docker Scout、Docker Debug；1 个 Docker Hub 私有仓库；每小时 100 次 Docker Hub pull",
+    "en": "1 user; Docker Desktop, Docker Engine, Docker Hub, Docker Scout and Docker Debug; 1 private Docker Hub repository; 100 Docker Hub pulls per hour"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在本機建置、執行容器，把映像檔推到 Docker Hub。",
+    "zh-Hans": "在本机构建、运行容器，把镜像推到 Docker Hub。",
+    "en": "Build and run containers locally and push images to Docker Hub."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。Docker Desktop 免費使用限個人、教育、非商業開源專案，或員工少於 250 人且年營收低於 1,000 萬美元的小公司。這是一般免費方案，跟開源專屬的 Docker-Sponsored Open Source Program 不同",
+    "zh-Hans": "无需开源；注册即可使用。Docker Desktop 免费使用限个人、教育、非商业开源项目，或员工少于 250 人且年营收低于 1,000 万美元的小公司。这是一般免费方案，和开源专属的 Docker-Sponsored Open Source Program 不同",
+    "en": "No open source license needed; sign up and start. Free use of Docker Desktop is limited to personal use, education, non-commercial open source projects, and businesses with fewer than 250 employees and under $10 million in annual revenue. This is the general free plan, separate from the Docker-Sponsored Open Source Program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "container_registry"
+  ],
+  "link": "https://www.docker.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

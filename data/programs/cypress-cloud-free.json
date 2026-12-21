@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "cypress-cloud-free",
+  "name": "Cypress Cloud Starter",
+  "logo": "/logos/cypress.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 500 筆測試結果；最多 10 位使用者；平行執行、Test Replay、Branch Review；資料保留 30 天",
+    "zh-Hans": "每月 500 条测试结果；最多 10 位用户；并行执行、Test Replay、Branch Review；数据保留 30 天",
+    "en": "500 test results per month; up to 10 users; parallelization, Test Replay and Branch Review; 30-day retention"
+  },
+  "whyItHelps": {
+    "zh-Hant": "CI 上的 Cypress 測試能平行跑，失敗時可以重播當時的畫面。",
+    "zh-Hans": "CI 上的 Cypress 测试能并行跑，失败时可以回放当时的画面。",
+    "en": "Run Cypress tests in parallel in CI and replay what happened when one fails."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用。只有加 --record 的執行會計入額度，只有社群支援。這是一般免費方案，跟開源專屬的 OSS 方案不同",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用。只有加 --record 的运行会计入额度，只有社区支持。这是一般免费方案，和开源专属的 OSS 方案不同",
+    "en": "No open source license or credit card needed; sign up and start. Only runs recorded with --record count toward the quota, and support is community only. This is the general free plan, separate from the OSS plan"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://www.cypress.io/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "github-copilot-free",
+  "name": "GitHub Copilot Free",
+  "logo": "/logos/githubcopilot.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 2,000 次程式碼補全；有限額度的 Chat 和 agent 模式；包含 CLI；模型由自動選擇",
+    "zh-Hans": "每月 2,000 次代码补全；有限额度的 Chat 和 agent 模式；包含 CLI；模型由自动选择",
+    "en": "2,000 code completions per month; limited Chat and agent mode usage; includes the CLI; models via auto model selection"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在編輯器裡用 AI 補全程式碼、問問題，閉源專案也能用。",
+    "zh-Hans": "在编辑器里用 AI 补全代码、提问，闭源项目也能用。",
+    "en": "AI code completion and chat in your editor, including for closed-source projects."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；限個人開發者，已經透過組織或企業取得 Copilot 的人不能使用。這是一般免費方案，跟開源維護者的 Copilot Pro 方案不同",
+    "zh-Hans": "无需开源、无需信用卡；限个人开发者，已经通过组织或企业获得 Copilot 的人不能使用。这是一般免费方案，和开源维护者的 Copilot Pro 方案不同",
+    "en": "No open source license or credit card needed; individual developers only, not available to people who already have Copilot through an organization or enterprise. This is the general free plan, separate from the Copilot Pro offer for open source maintainers"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ai_agent"
+  ],
+  "link": "https://github.com/features/copilot/plans",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

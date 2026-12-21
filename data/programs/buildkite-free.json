@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "buildkite-free",
+  "name": "Buildkite Free",
+  "logo": "/logos/buildkite.svg",
+  "whatYouGet": {
+    "zh-Hant": "自架 agent 最多 10 個並行 job；託管 agent 每月 2,000 分鐘（Linux AMD64 Small）；Test Engine 每月 25 萬次測試執行；建置與 artifacts 保留 30 天",
+    "zh-Hans": "自建 agent 最多 10 个并发 job；托管 agent 每月 2,000 分钟（Linux AMD64 Small）；Test Engine 每月 25 万次测试执行；构建与 artifacts 保留 30 天",
+    "en": "Up to 10 concurrent jobs on self-hosted agents; 2,000 hosted agent minutes per month (Linux AMD64, Small only); 250k test executions per month; 30-day build and artifact retention"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用自己的機器跑 CI，排程和介面交給 Buildkite，小團隊不用付費。",
+    "zh-Hans": "用自己的机器跑 CI，调度和界面交给 Buildkite，小团队不用付费。",
+    "en": "Run CI on your own machines with Buildkite handling scheduling and the UI, free for a small team."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。最多 5 位使用者，只有社群支援。這是一般免費方案，跟開源專屬的方案不同",
+    "zh-Hans": "无需开源；注册即可使用。最多 5 位用户，只有社区支持。这是一般免费方案，和开源专属的方案不同",
+    "en": "No open source license needed; sign up and start. Up to 5 users, community support only. This is the general free plan, separate from the open source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://buildkite.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

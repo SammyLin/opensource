@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "tailscale-free",
+  "name": "Tailscale Personal",
+  "logo": "/logos/tailscale.svg",
+  "whatYouGet": {
+    "zh-Hant": "最多 6 位使用者、使用者裝置數不限、50 個 tagged resources、每月 1,000 分鐘 ephemeral resources、最多 3 個 ACL 群組",
+    "zh-Hans": "最多 6 位用户、用户设备数不限、50 个 tagged resources、每月 1,000 分钟 ephemeral resources、最多 3 个 ACL 群组",
+    "en": "Up to 6 users, unlimited user devices, 50 tagged resources, 1,000 minutes of ephemeral resources per month and up to 3 ACL groups"
+  },
+  "whyItHelps": {
+    "zh-Hant": "自己的電腦、伺服器和手機組成私有網路，不用開 port 或架 VPN 伺服器。",
+    "zh-Hans": "自己的电脑、服务器和手机组成私有网络，不用开端口或搭 VPN 服务器。",
+    "en": "Connect your own computers, servers and phones in a private network without opening ports or running a VPN server."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。官方 FAQ 說明 Personal 方案只適用於非商業用途。這是一般免費方案，跟開源專屬的 Tailscale Community on GitHub 不同",
+    "zh-Hans": "无需开源；注册即可使用。官方 FAQ 说明 Personal 方案只适用于非商业用途。这是一般免费方案，和开源专属的 Tailscale Community on GitHub 不同",
+    "en": "No open source license needed; sign up and start. Tailscale's FAQ says the Personal plan is only for non-commercial use. This is the general free plan, separate from Tailscale Community on GitHub"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "cloud_native_network"
+  ],
+  "link": "https://tailscale.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}
