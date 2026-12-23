@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "honeycomb",
+  "name": "Honeycomb for Builders",
+  "whatYouGet": {
+    "zh-Hant": "合格開源專案可永久免費使用 Honeycomb Pro（Pro Bronze／Pro500 方案），含 Pro 方案全部功能、社群導入課程與 office hours",
+    "zh-Hans": "符合条件的开源项目可永久免费使用 Honeycomb Pro（Pro Bronze／Pro500 方案），含 Pro 方案全部功能、社区入门课程和 office hours",
+    "en": "Complimentary Honeycomb Pro (Pro Bronze / Pro500) in perpetuity for qualifying open source projects, with all Pro features, community onboarding sessions and office hours"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用 OpenTelemetry 送出追蹤與事件，在 Honeycomb 上以高基數欄位查詢、比對異常請求，協助找出效能瓶頸與錯誤來源。",
+    "zh-Hans": "用 OpenTelemetry 发送链路追踪和事件，在 Honeycomb 上按高基数字段查询、对比异常请求，帮助定位性能瓶颈和错误来源。",
+    "en": "Send traces and events via OpenTelemetry and query them by high-cardinality fields in Honeycomb to compare outlier requests and track down bottlenecks and errors."
+  },
+  "requirements": {
+    "zh-Hant": "開源、非營利或學術專案，經 Honeycomb 審核符合資格；需主動聯繫 Honeycomb 申請",
+    "zh-Hans": "开源、非营利或学术项目，经 Honeycomb 审核符合资格；需主动联系 Honeycomb 申请",
+    "en": "Open source, non-profit or academic project that Honeycomb deems qualifying; contact Honeycomb to apply"
+  },
+  "type": "application_required",
+  "category": [
+    "observability"
+  ],
+  "link": "https://www.honeycomb.io/honeycomb-for-builders",
+  "lastVerified": "2026-12-23",
+  "added": "2026-12-23",
+  "pending": {
+    "zh-Hant": "官方頁面沒有列出開源專案的具體資格標準，也沒有專屬申請表單，頁面上只有「Talk to us」聯絡入口",
+    "zh-Hans": "官方页面没有列出开源项目的具体资格标准，也没有专门的申请表单，页面上只有「Talk to us」联系入口",
+    "en": "The official page lists no specific eligibility criteria for open source projects and no dedicated application form; only a \"Talk to us\" contact entry is shown",
+    "link": "https://www.honeycomb.io/honeycomb-for-builders"
+  }
+}

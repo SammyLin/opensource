@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "oss-fuzz",
+  "name": "Google OSS-Fuzz",
+  "whatYouGet": {
+    "zh-Hant": "Google 免費提供的持續模糊測試（fuzzing）基礎設施，自動回報崩潰與安全漏洞",
+    "zh-Hans": "Google 免费提供的持续模糊测试（fuzzing）基础设施，自动报告崩溃和安全漏洞",
+    "en": "Free continuous fuzzing infrastructure from Google that automatically reports crashes and security bugs"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 Google 的運算資源上 24 小時執行 fuzz target，找到問題會私下通知維護者並追蹤修復，適合解析器、函式庫等容易出現記憶體安全問題的程式碼。",
+    "zh-Hans": "在 Google 的计算资源上 24 小时运行 fuzz target，发现问题会私下通知维护者并跟踪修复，适合解析器、库等容易出现内存安全问题的代码。",
+    "en": "Runs fuzz targets around the clock on Google's infrastructure, privately notifies maintainers of findings and tracks fixes; well suited to parsers, libraries and other code prone to memory-safety bugs."
+  },
+  "requirements": {
+    "zh-Hant": "專案須有相當規模的使用者，或對全球 IT 基礎設施至關重要；透過對 google/oss-fuzz 儲存庫發 PR 新增 projects/<名稱>/project.yaml 申請；主要聯絡人須是專案的資深 committer 並綁定 Google 帳號；需自行撰寫 fuzz target 與建置腳本",
+    "zh-Hans": "项目须有相当规模的用户，或对全球 IT 基础设施至关重要；通过向 google/oss-fuzz 仓库提 PR 新增 projects/<名称>/project.yaml 申请；主要联系人须是项目的资深 committer 并绑定 Google 账号；需自行编写 fuzz target 和构建脚本",
+    "en": "Project must have a significant user base and/or be critical to global IT infrastructure; apply by opening a PR to google/oss-fuzz that adds projects/<name>/project.yaml; the primary contact must be an established committer tied to a Google account; you write the fuzz targets and build scripts"
+  },
+  "type": "high_bar",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://google.github.io/oss-fuzz/getting-started/accepting-new-projects/",
+  "lastVerified": "2026-12-23",
+  "added": "2026-12-23"
+}
