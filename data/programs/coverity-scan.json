@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "coverity-scan",
+  "name": "Coverity Scan",
+  "whatYouGet": {
+    "zh-Hant": "免費使用 Black Duck Coverity 靜態分析服務，依程式碼行數每週可分析 7–28 次",
+    "zh-Hans": "免费使用 Black Duck Coverity 静态分析服务，按代码行数每周可分析 7–28 次",
+    "en": "Free Black Duck Coverity static analysis, with 7–28 analysis builds per week depending on code size"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在雲端分析 C/C++、Java、C#、JavaScript、Ruby、Python 程式碼，找出記憶體錯誤、空指標、資源洩漏等缺陷，結果只對專案成員公開。",
+    "zh-Hans": "在云端分析 C/C++、Java、C#、JavaScript、Ruby、Python 代码，找出内存错误、空指针、资源泄漏等缺陷，结果只对项目成员公开。",
+    "en": "Analyzes C/C++, Java, C#, JavaScript, Ruby and Python code in the cloud to find defects such as memory errors, null dereferences and resource leaks, with results visible to project members."
+  },
+  "requirements": {
+    "zh-Hant": "專案須為開源、採符合 OSI 定義的授權；註冊帳號並登記專案、同意 Scan User Agreement；由營利公司發起或維護的專案由 Black Duck 自行決定是否核准；每週分析次數依專案規模限制（10 萬行以下每週 28 次、每天最多 4 次；100 萬行以上每週 7 次、每天 1 次）",
+    "zh-Hans": "项目须为开源、采用符合 OSI 定义的许可证；注册账号并登记项目、同意 Scan User Agreement；由营利公司发起或维护的项目由 Black Duck 自行决定是否批准；每周分析次数按项目规模限制（10 万行以下每周 28 次、每天最多 4 次；100 万行以上每周 7 次、每天 1 次）",
+    "en": "Open source project under an OSI-compliant license; sign up, register the project and accept the Scan User Agreement; projects started or maintained by for-profit companies are approved at Black Duck's discretion; weekly build limits by size (under 100K lines: 28/week, max 4/day; over 1M lines: 7/week, max 1/day)"
+  },
+  "type": "application_required",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://scan.coverity.com/faq",
+  "lastVerified": "2026-12-23",
+  "added": "2026-12-23"
+}
