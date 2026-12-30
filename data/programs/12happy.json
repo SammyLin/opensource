@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "12happy",
+  "name": "12happy for Open Source",
+  "whatYouGet": {
+    "zh-Hant": "符合資格的專案申請後，Pro 方案免費使用 12 個月，專案持續活躍可逐年續期：20 個監控項目，最快每 60 秒檢查一次；最多 3 個狀態頁，可使用自己的網域；提供簡訊以外的所有通知管道。不含視覺監控",
+    "zh-Hans": "符合条件的项目申请后，Pro 方案免费使用 12 个月，项目持续活跃可逐年续期：20 个监控项，最快每 60 秒检查一次；最多 3 个状态页，可使用自己的域名；提供短信以外的所有通知渠道。不含视觉监控",
+    "en": "For eligible projects that apply: the Pro plan at no cost for 12 months, renewed each year while the project is active: 20 monitors checked as often as every 60 seconds, up to 3 status pages on your own domains, and every alert channel except SMS. Visual monitors are not included"
+  },
+  "whyItHelps": {
+    "zh-Hant": "定期檢查專案的網站、文件、套件庫、展示站或 API，沒有回應時通知你；公開的狀態頁讓使用者知道目前狀況。",
+    "zh-Hans": "定期检查项目的网站、文档、软件包仓库、演示站或 API，没有响应时通知你；公开的状态页让用户了解当前情况。",
+    "en": "Checks your project's site, docs, package registry, demo or API and alerts you when one stops responding. A public status page tells your users what's happening."
+  },
+  "requirements": {
+    "zh-Hant": "由你維護的公開儲存庫，採用 OSI 認可的開源授權或 FSF 認定的自由軟體授權，且最近 90 天內有 commit；只能監控專案自己的服務；自行販售付費或託管方案的專案不符合資格；每人最多 3 個專案。先註冊免費帳號，再以電子郵件申請。不符合資格的專案仍可使用免費方案",
+    "zh-Hans": "由你维护的公开仓库，采用 OSI 认可的开源许可证或 FSF 认定的自由软件许可证，且最近 90 天内有 commit；只能监控项目自己的服务；自行销售付费或托管方案的项目不符合条件；每人最多 3 个项目。先注册免费账号，再通过邮件申请。不符合条件的项目仍可使用免费方案",
+    "en": "You maintain a public repository under an OSI-approved or FSF-free license with a commit in the last 90 days; monitors watch only the project's own services; projects that sell their own paid or hosted plan don't qualify; up to 3 projects per person. Create a free account, then apply by email. Projects that don't qualify can still use the Free plan"
+  },
+  "type": "application_required",
+  "category": [
+    "observability"
+  ],
+  "link": "https://www.12hpy.com/open-source",
+  "lastVerified": "2026-12-30",
+  "added": "2026-12-30"
+}
