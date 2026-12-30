@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "vlt",
+  "name": "vlt Open Source Maintainer Program",
+  "whatYouGet": {
+    "zh-Hant": "免費的 vlt Pro 帳號，含每月 10GB 儲存與傳輸用量，以及 vlt 團隊的網頁與 email 優先支援；持續維護開源專案就每年免費續約",
+    "zh-Hans": "免费的 vlt Pro 账号，含每月 10GB 存储和分发用量，以及 vlt 团队的网页和 email 优先支持；持续维护开源项目就每年免费续约",
+    "en": "A free vlt Pro account with 10GB/month of storage and delivery plus priority web and email support from the vlt team; renews annually at no cost while you keep actively maintaining open source"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用 vlt 的託管 JavaScript 套件 registry 發佈與鏡像 npm 套件，可搭配現有 npm 工具使用。",
+    "zh-Hans": "用 vlt 的托管 JavaScript 软件包 registry 发布和镜像 npm 包，可配合现有 npm 工具使用。",
+    "en": "Publish and mirror npm packages on vlt's hosted JavaScript registry, which works with existing npm tooling."
+  },
+  "requirements": {
+    "zh-Hant": "公開儲存庫的主要維護者或核心團隊成員，該儲存庫有 1,000 顆星以上或每月 npm 下載 10 萬次以上，且最近 6 個月內有 commit；或是 JavaScript／Node.js 生態系基礎專案的長期重要貢獻者；透過申請表提供 GitHub 帳號與專案資料，團隊審核貢獻紀錄與專案影響力，滾動審核、約 2 週內回覆",
+    "zh-Hans": "公开仓库的主要维护者或核心团队成员，该仓库有 1,000 个 Star 以上或每月 npm 下载 10 万次以上，且最近 6 个月内有 commit；或是 JavaScript／Node.js 生态基础项目的长期重要贡献者；通过申请表提交 GitHub 账号和项目资料，团队审核贡献记录和项目影响力，滚动审核、约 2 周内回复",
+    "en": "Primary maintainer or core team member of a public repo with 1,000+ GitHub stars or 100K+ monthly npm downloads and commits within the last 6 months, or a significant long-term contributor to a foundational JavaScript or Node.js project; submit your GitHub profile and project details through the application form; the team reviews contribution history and project impact on a rolling basis and replies within about 2 weeks"
+  },
+  "type": "high_bar",
+  "category": [
+    "container_registry"
+  ],
+  "link": "https://www.vlt.io/open-source/maintainers",
+  "lastVerified": "2026-12-30",
+  "added": "2026-12-30",
+  "pending": {
+    "zh-Hant": "官方頁面沒有說明帳號包含幾個席位，以及免費帳號的支援等級是否與付費 Pro 相同",
+    "zh-Hans": "官方页面没有说明账号包含几个席位，以及免费账号的支持等级是否与付费 Pro 相同",
+    "en": "The official page does not say how many seats the account covers or whether its support level matches paid Pro",
+    "link": "https://www.vlt.io/open-source/maintainers"
+  }
+}

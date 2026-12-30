@@ -1,0 +1,34 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "qodo",
+  "name": "Qodo Code Review for Open Source",
+  "logo": "/logos/qodo.svg",
+  "whatYouGet": {
+    "zh-Hant": "與 Google 合作的免費 Open Source 方案：AI 程式碼審查、PR 摘要、/ask 問答與自動審查建議；Rules、PR History 等進階功能仍屬付費方案",
+    "zh-Hans": "与 Google 合作的免费 Open Source 套餐：AI 代码审查、PR 摘要、/ask 问答和自动审查建议；Rules、PR History 等高级功能仍属付费套餐",
+    "en": "A free Open Source plan run in partnership with Google: AI code reviews, PR summaries, /ask and automated review suggestions; advanced features such as Rules and PR History stay on paid plans"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 Pull Request 上自動產生審查意見和變更摘要，幫維護者更快消化外部貢獻。",
+    "zh-Hans": "在 Pull Request 上自动生成审查意见和变更摘要，帮维护者更快消化外部贡献。",
+    "en": "Generates review comments and change summaries on pull requests so maintainers can work through outside contributions faster."
+  },
+  "requirements": {
+    "zh-Hant": "公開的 GitHub 儲存庫；該儲存庫有 200 顆星以上，或組織內至少一個公開儲存庫有 200 顆星以上；持續維護中；遵守 Qodo 使用政策；從 GitHub Marketplace 安裝 Qodo 開源版 App 到要使用的儲存庫即可",
+    "zh-Hans": "公开的 GitHub 仓库；该仓库有 200 个 Star 以上，或组织内至少一个公开仓库有 200 个 Star 以上；持续维护中；遵守 Qodo 使用政策；从 GitHub Marketplace 安装 Qodo 开源版 App 到要使用的仓库即可",
+    "en": "Public GitHub repository; the repository has 200+ stars, or the organization has at least one public repository with 200+ stars; actively maintained; complies with Qodo usage policies; install the Qodo open source app from GitHub Marketplace on the repositories you want reviewed"
+  },
+  "type": "direct_activation",
+  "category": [
+    "ai_agent"
+  ],
+  "link": "https://docs.qodo.ai/open-source-program",
+  "lastVerified": "2026-12-30",
+  "added": "2026-12-30",
+  "pending": {
+    "zh-Hant": "官方頁面沒有說明用量上限、方案期限，也沒有明講安裝後是否會另外審核資格",
+    "zh-Hans": "官方页面没有说明用量上限、套餐期限，也没有明确说明安装后是否会另行审核资格",
+    "en": "The official page does not state usage limits or a time limit, or say whether eligibility is checked after installation",
+    "link": "https://docs.qodo.ai/open-source-program"
+  }
+}
