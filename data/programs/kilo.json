@@ -1,0 +1,33 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "kilo",
+  "name": "Kilo Open Source Sponsorship Program",
+  "whatYouGet": {
+    "zh-Hant": "Kilo Enterprise 席位與公開 PR 的 AI 程式碼審查，分三級：Seed 5 個席位、Growth 15 個席位加每月 20–100 美元 Kilo Credits、Premier 25 個席位加每月最多 200 美元 Kilo Credits；各級都能使用免費模型",
+    "zh-Hans": "Kilo Enterprise 席位和公开 PR 的 AI 代码审查，分三档：Seed 5 个席位、Growth 15 个席位加每月 20–100 美元 Kilo Credits、Premier 25 个席位加每月最多 200 美元 Kilo Credits；各档都能使用免费模型",
+    "en": "Kilo Enterprise seats plus AI code reviews on public PRs in three tiers: Seed (5 seats), Growth (15 seats + $20–100/month in Kilo Credits) and Premier (25 seats + up to $200/month in Kilo Credits); every tier includes access to free models"
+  },
+  "whyItHelps": {
+    "zh-Hant": "維護者與貢獻者可用 Kilo 的 AI 程式開發 agent 寫程式，公開 PR 也會自動收到 AI 審查意見。",
+    "zh-Hans": "维护者和贡献者可以用 Kilo 的 AI 编程 agent 写代码，公开 PR 也会自动收到 AI 审查意见。",
+    "en": "Maintainers and contributors can use Kilo's AI coding agent, and public PRs get automatic AI review comments."
+  },
+  "requirements": {
+    "zh-Hant": "公開儲存庫並採用有效的開源授權（MIT 或同等授權）；必須在公開 PR 上啟用 Kilo Code Reviews；同意被列入 Kilo 的開源展示（官網、行銷素材與使用 Code Reviews 的公開 PR 連結）；送出申請表後滾動審核，依儲存庫活躍度、社群規模與能見度決定級別，申請不保證通過",
+    "zh-Hans": "公开仓库并采用有效的开源许可证（MIT 或同等许可证）；必须在公开 PR 上启用 Kilo Code Reviews；同意被列入 Kilo 的开源展示（官网、营销材料和使用 Code Reviews 的公开 PR 链接）；提交申请表后滚动审核，根据仓库活跃度、社区规模和曝光度决定档位，申请不保证通过",
+    "en": "Public repository with a valid open source license (MIT or equivalent); Kilo Code Reviews must be enabled on public PRs; consent to being featured in Kilo's OSS showcase (website, marketing materials and links to public PRs using Code Reviews); applications are reviewed on a rolling basis and tier placement depends on repository activity, community size and visibility; acceptance is not guaranteed"
+  },
+  "type": "application_required",
+  "category": [
+    "ai_agent"
+  ],
+  "link": "https://kilo.ai/oss",
+  "lastVerified": "2026-12-30",
+  "added": "2026-12-30",
+  "pending": {
+    "zh-Hant": "官方頁面沒有說明贊助期限，也沒有說明 Growth 級的 Credits 金額如何決定",
+    "zh-Hans": "官方页面没有说明赞助期限，也没有说明 Growth 档的 Credits 金额如何确定",
+    "en": "The official page does not state how long the sponsorship lasts or how the Growth-tier credit amount is set",
+    "link": "https://kilo.ai/oss"
+  }
+}

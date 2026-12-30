@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "chainguard",
+  "name": "Chainguard for Open Source Maintainers",
+  "logo": "/logos/chainguard.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費使用 Chainguard Team 方案 12 個月（官方標示原價每月 500 美元），每月額度包含：自選 5 個強化容器映像並可取用其他所有映像的最新版、1 TB 映像下載、100 萬次 Java／Python／JavaScript／.NET／Go 套件下載、1,000 vCPU 小時強化 CI runner 與 1,000 vCPU 小時沙盒運算、1,000 多個強化 GitHub Actions（60,000 分鐘）、500 GB 私有產出物儲存空間；不含技術支援與 SLA，超出額度須另購",
+    "zh-Hans": "免费使用 Chainguard Team 套餐 12 个月（官方标注原价每月 500 美元），每月额度包括：自选 5 个加固容器镜像并可获取其他所有镜像的最新版、1 TB 镜像下载、100 万次 Java／Python／JavaScript／.NET／Go 软件包下载、1,000 vCPU 小时加固 CI runner 和 1,000 vCPU 小时沙箱算力、1,000 多个加固 GitHub Actions（60,000 分钟）、500 GB 私有制品存储；不含技术支持和 SLA，超出额度需另行购买",
+    "en": "Chainguard Team plan free for 12 months (listed at $500/month). Monthly caps: 5 hardened container images of your choice plus the latest build of every other image, 1 TB of image downloads, 1M package pulls for Java/Python/JavaScript/.NET/Go, 1,000 vCPU-hours of hardened CI runners and 1,000 vCPU-hours of sandbox compute, 1,000+ hardened GitHub Actions (60,000 minutes) and 500 GB of private artifact storage; no support or SLA, usage beyond the caps must be purchased"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用每天重建、接近零 CVE 的基礎映像和函式庫建置專案，降低供應鏈漏洞，CI 也能跑在強化過的 runner 上。",
+    "zh-Hans": "用每天重建、接近零 CVE 的基础镜像和依赖库构建项目，降低供应链漏洞，CI 也能跑在加固过的 runner 上。",
+    "en": "Build on daily-rebuilt, near-zero-CVE base images and libraries to cut supply-chain vulnerabilities, and run CI on hardened runners."
+  },
+  "requirements": {
+    "zh-Hant": "申請者是專案負責人或核心維護者，以專案的組織帳號申請；帳號下所有專案都採 OSI 認可授權、原始碼公開且持續維護；非營利性質，可接受捐款與贊助，但不能靠付費服務或加值功能獲利；政府擁有或營運的專案不適用；只能用於開發與維護該專案，不能用於雇主或客戶的工作，也不能把含 Chainguard 映像或函式庫的成品重新發佈到公開 registry；人工審核，官方目標 5 個工作天內回覆，核准後以 email 寄送兌換碼；12 個月後是否續約由 Chainguard 決定",
+    "zh-Hans": "申请者是项目负责人或核心维护者，以项目的组织账号申请；账号下所有项目都采用 OSI 认可许可证、源代码公开且持续维护；非营利性质，可接受捐款和赞助，但不能靠付费服务或增值功能获利；政府拥有或运营的项目不适用；只能用于开发和维护该项目，不能用于雇主或客户的工作，也不能把含 Chainguard 镜像或依赖库的成品重新发布到公开 registry；人工审核，官方目标 5 个工作日内回复，批准后通过 email 发送兑换码；12 个月后是否续约由 Chainguard 决定",
+    "en": "Apply as the project lead or a core maintainer through an organization account for the project; every project on the account uses an OSI-approved license and is public and actively maintained; non-commercial (donations and sponsorships are fine, but no profit from paid services or add-ons); government-owned or -run projects are not eligible; use only to develop and maintain the approved project, not for employer or client work, and do not redistribute artifacts containing Chainguard images or libraries to public registries; every application is reviewed by a person, with a reply targeted within 5 business days and an offer code sent by email on approval; renewal after 12 months is at Chainguard's discretion"
+  },
+  "type": "application_required",
+  "category": [
+    "container_registry",
+    "security_compliance"
+  ],
+  "link": "https://www.chainguard.dev/chainguard-for-maintainers",
+  "lastVerified": "2026-12-30",
+  "added": "2026-12-30"
+}
