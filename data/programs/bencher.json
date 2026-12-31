@@ -1,0 +1,27 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "bencher",
+  "name": "Bencher Cloud Free Plan",
+  "whatYouGet": {
+    "zh-Hant": "Bencher Cloud 的 Free 方案（標示「For open source projects」）：公開專案、1 個並行裸機（bare-metal）job、job 上限 5 分鐘、每天 65,535 筆 Metrics、社群支援",
+    "zh-Hans": "Bencher Cloud 的 Free 套餐（标注“For open source projects”）：公开项目、1 个并发裸金属（bare-metal）job、job 上限 5 分钟、每天 65,535 条 Metrics、社区支持",
+    "en": "Bencher Cloud Free plan (labeled \"For open source projects\"): public projects, 1 concurrent bare-metal job, 5-minute job timeout, 65,535 Metrics per day and community support"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 CI 中持續跑基準測試並追蹤結果，於 PR 上偵測效能退步。",
+    "zh-Hans": "在 CI 中持续跑基准测试并追踪结果，在 PR 上检测性能回退。",
+    "en": "Runs and tracks benchmarks continuously in CI to catch performance regressions on PRs."
+  },
+  "requirements": {
+    "zh-Hant": "在 bencher.dev 註冊即可使用；Free 方案只支援公開專案（Public Projects），未認領的專案每天限 255 筆 Metrics",
+    "zh-Hans": "在 bencher.dev 注册即可使用；Free 套餐仅支持公开项目（Public Projects），未认领的项目每天限 255 条 Metrics",
+    "en": "Sign up at bencher.dev; the Free plan supports Public Projects only, and unclaimed projects are limited to 255 Metrics per day"
+  },
+  "type": "direct_activation",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://bencher.dev/pricing/",
+  "lastVerified": "2026-12-16",
+  "added": "2026-12-16"
+}
