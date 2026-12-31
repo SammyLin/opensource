@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "cloudflare-free",
+  "name": "Cloudflare Free Plan",
+  "logo": "/logos/cloudflare.svg",
+  "whatYouGet": {
+    "zh-Hant": "Workers 每天 100,000 次請求；Pages 每月 500 次建置；D1 資料庫 5 GB；R2 每月 10 GB 儲存、對外流量免費；KV 1 GB；免費 DNS 與 CDN",
+    "zh-Hans": "Workers 每天 100,000 次请求；Pages 每月 500 次构建；D1 数据库 5 GB；R2 每月 10 GB 存储、出站流量免费；KV 1 GB；免费 DNS 与 CDN",
+    "en": "Workers: 100,000 requests per day; Pages: 500 builds per month; D1: 5 GB of databases; R2: 10 GB-month of storage with free egress; KV: 1 GB; free DNS and CDN"
+  },
+  "whyItHelps": {
+    "zh-Hant": "網站、API、資料庫、檔案儲存和 DNS 都能放在同一個免費方案，side project 上線不用先付主機費。",
+    "zh-Hans": "网站、API、数据库、文件存储和 DNS 都能放在同一个免费方案，side project 上线不用先付服务器费。",
+    "en": "Host your site, API, database, file storage and DNS on one free plan, so a side project can go live without paying for servers first."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊 Cloudflare 帳號即可使用。這是一般免費方案，跟開源專屬的 Project Alexandria 不同",
+    "zh-Hans": "无需开源；注册 Cloudflare 账号即可使用。这是一般免费方案，和开源专属的 Project Alexandria 不同",
+    "en": "No open source license needed; sign up for a Cloudflare account. This is the general free plan, separate from the open source Project Alexandria program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "serverless_hosted"
+  ],
+  "link": "https://www.cloudflare.com/plans/developer-platform/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

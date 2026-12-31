@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "mixpanel",
+  "name": "Mixpanel Free",
+  "logo": "/logos/mixpanel.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月免費 1M 個事件、10K 筆 session replay，席次不限；含漏斗、留存等產品分析報表",
+    "zh-Hans": "每月免费 1M 个事件、10K 条 session replay，席位不限；含漏斗、留存等产品分析报表",
+    "en": "Free every month: 1M events and 10K session replays with unlimited seats, including funnel and retention reports"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用漏斗和留存報表看使用者在哪一步放棄、哪些人會回來，適合想把產品數據看清楚的獨立開發者。",
+    "zh-Hans": "用漏斗和留存报表看用户在哪一步放弃、哪些人会回来，适合想把产品数据看清楚的独立开发者。",
+    "en": "Funnel and retention reports show where users give up and who comes back, which suits indie developers who want a clear view of product data."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用（快訊、已儲存的 cohort 等功能需付費方案）",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用（告警、已保存的 cohort 等功能需付费方案）",
+    "en": "No open source license or credit card needed; sign up and start (alerts and saved cohorts require a paid plan)"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://mixpanel.com/pricing/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

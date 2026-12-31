@@ -1,0 +1,28 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "blacksmith-free",
+  "name": "Blacksmith Free Minutes",
+  "whatYouGet": {
+    "zh-Hant": "每個組織每月 3,000 分鐘（以 x64 2 vCPU 計算）的 GitHub Actions runner；ARM、Windows、更多 vCPU 依比例扣抵",
+    "zh-Hans": "每个组织每月 3,000 分钟（按 x64 2 vCPU 计算）的 GitHub Actions runner；ARM、Windows、更多 vCPU 按比例抵扣",
+    "en": "3,000 x64 2 vCPU GitHub Actions runner minutes per month per organization; ARM, Windows and larger runners draw them down proportionally"
+  },
+  "whyItHelps": {
+    "zh-Hant": "換掉 GitHub Actions 的 runner 標籤，就能用 Blacksmith 的機器跑 CI，每月有固定免費額度。",
+    "zh-Hans": "换掉 GitHub Actions 的 runner 标签，就能用 Blacksmith 的机器跑 CI，每月有固定免费额度。",
+    "en": "Change the runner label in GitHub Actions to run CI on Blacksmith machines, with a fixed free allowance each month."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用。超過額度後按分鐘計費。這是每個帳號都有的免費額度，跟開源專屬的 OSS Program 不同",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用。超出额度后按分钟计费。这是每个账号都有的免费额度，和开源专属的 OSS Program 不同",
+    "en": "No open source license or credit card needed; sign up and start. Usage beyond the allowance is billed per minute. Every account gets this allowance, separate from the OSS Program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://www.blacksmith.sh/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "grafana-cloud",
+  "name": "Grafana Cloud Free",
+  "logo": "/logos/grafana.svg",
+  "whatYouGet": {
+    "zh-Hant": "永久免費：每月 10k 個 active series 指標、日誌和 traces 各 50 GB，保留 14 天；每月 3 位使用者",
+    "zh-Hans": "永久免费：每月 10k 个 active series 指标、日志和 traces 各 50 GB，保留 14 天；每月 3 位用户",
+    "en": "Always free: 10k active metric series per month, 50 GB each of logs and traces per month with 14-day retention, and 3 active users"
+  },
+  "whyItHelps": {
+    "zh-Hant": "把後端的指標、日誌、traces 集中在 Grafana 儀表板，服務變慢或出錯時能找到原因。",
+    "zh-Hans": "把后端的指标、日志、traces 集中在 Grafana 仪表盘，服务变慢或出错时能找到原因。",
+    "en": "Put backend metrics, logs and traces in Grafana dashboards, so you can find out why a service got slow or started failing."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用",
+    "en": "No open source license or credit card needed; sign up and start"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://grafana.com/pricing/",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

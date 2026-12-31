@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "termius-free",
+  "name": "Termius Starter",
+  "logo": "/logos/termius.svg",
+  "whatYouGet": {
+    "zh-Hant": "SSH 和 SFTP 用戶端、本機 vault、port forwarding、AI 自動完成",
+    "zh-Hans": "SSH 和 SFTP 客户端、本地 vault、端口转发、AI 自动补全",
+    "en": "SSH and SFTP client, local vault, port forwarding and AI-powered autocomplete"
+  },
+  "whyItHelps": {
+    "zh-Hant": "用同一個介面管理多台伺服器的 SSH 連線和檔案傳輸。",
+    "zh-Hans": "用同一个界面管理多台服务器的 SSH 连接和文件传输。",
+    "en": "Manage SSH connections and file transfers to many servers from one interface."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；下載註冊即可使用，官方標示可商業使用。只有本機 vault，雲端同步要付費方案。這是一般免費方案，跟開源專屬的 Termius for Open Source 不同",
+    "zh-Hans": "无需开源；下载注册即可使用，官方标注可商业使用。只有本地 vault，云同步需要付费方案。这是一般免费方案，和开源专属的 Termius for Open Source 不同",
+    "en": "No open source license needed; download and sign up. Termius marks it as available for commercial use. Local vault only; cloud sync needs a paid plan. This is the general free plan, separate from Termius for Open Source"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "app_definition_image_build"
+  ],
+  "link": "https://termius.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

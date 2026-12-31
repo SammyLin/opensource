@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "gitbook-free",
+  "name": "GitBook Free",
+  "logo": "/logos/gitbook.svg",
+  "whatYouGet": {
+    "zh-Hant": "1 位使用者；發佈的文件不限流量；MCP server；GitBook Agent 每週 10 則訊息",
+    "zh-Hans": "1 位用户；发布的文档不限流量；MCP server；GitBook Agent 每周 10 条消息",
+    "en": "1 user; unlimited traffic to published docs; MCP server; GitBook Agent limited to 10 messages per week"
+  },
+  "whyItHelps": {
+    "zh-Hant": "一個人就能把產品文件或 API 文件發佈成網站，不用自己架。",
+    "zh-Hans": "一个人就能把产品文档或 API 文档发布成网站，不用自己搭建。",
+    "en": "Lets one person publish product or API docs as a website without self-hosting."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；只有 1 位使用者，不含自訂網域、私人分享連結和 AI Assistant。這是一般免費方案，跟開源專屬的 Community 方案不同",
+    "zh-Hans": "无需开源、无需信用卡；只有 1 位用户，不含自定义域名、私密分享链接和 AI Assistant。这是一般免费方案，和开源专属的 Community 方案不同",
+    "en": "No open source license or credit card needed; 1 user only, without custom domains, private share links or AI Assistant. This is the general free plan, separate from the open source Community plan"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://www.gitbook.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

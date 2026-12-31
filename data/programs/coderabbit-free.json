@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "coderabbit-free",
+  "name": "CodeRabbit Free",
+  "logo": "/logos/coderabbit.svg",
+  "whatYouGet": {
+    "zh-Hant": "公開與私有儲存庫不限數量；PR 摘要（每位開發者每小時 1 次）；VS Code 外掛和 CLI 審查各每小時 3 次；每次審查最多 150 個檔案",
+    "zh-Hans": "公开与私有仓库不限数量；PR 摘要（每位开发者每小时 1 次）；VS Code 插件和 CLI 审查各每小时 3 次；每次审查最多 150 个文件",
+    "en": "Unlimited public and private repositories; PR summaries (1 per developer per hour); VS Code extension and CLI reviews, 3 each per hour; up to 150 files per review"
+  },
+  "whyItHelps": {
+    "zh-Hant": "自動幫 PR 產生摘要，在本機用 CLI 或 VS Code 先讓 AI 看過改動再送出。",
+    "zh-Hans": "自动为 PR 生成摘要，在本地用 CLI 或 VS Code 先让 AI 看过改动再提交。",
+    "en": "Generates PR summaries automatically and lets AI review local changes in the CLI or VS Code before you push."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；私有儲存庫的 PR 只有摘要、沒有完整審查，IDE／CLI 審查有每小時上限。這是一般免費方案，跟開源專屬的 Pro 方案不同",
+    "zh-Hans": "无需开源、无需信用卡；私有仓库的 PR 只有摘要、没有完整审查，IDE／CLI 审查有每小时上限。这是一般免费方案，和开源专属的 Pro 方案不同",
+    "en": "No open source license or credit card needed; PRs on private repositories get summaries only, not full reviews, and IDE/CLI reviews are rate-limited per hour. This is the general free plan, separate from the open source Pro program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ai_agent"
+  ],
+  "link": "https://www.coderabbit.ai/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

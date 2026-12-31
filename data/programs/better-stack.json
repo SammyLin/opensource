@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "better-stack",
+  "name": "Better Stack Free",
+  "logo": "/logos/betterstack.svg",
+  "whatYouGet": {
+    "zh-Hant": "個人專案免費：10 個 monitor 與 heartbeat、1 個狀態頁、每月 100,000 個例外、5,000 筆 session replay、3 GB 日誌（保留 3 天）",
+    "zh-Hans": "个人项目免费：10 个 monitor 与 heartbeat、1 个状态页、每月 100,000 个异常、5,000 条 session replay、3 GB 日志（保留 3 天）",
+    "en": "Free for personal projects: 10 monitors and heartbeats, 1 status page, 100,000 exceptions per month, 5,000 session replays and 3 GB of logs retained for 3 days"
+  },
+  "whyItHelps": {
+    "zh-Hant": "網站或 API 掛掉、排程沒跑時馬上通知你，再加上狀態頁和錯誤追蹤，一個人也能顧好線上服務。",
+    "zh-Hans": "网站或 API 宕机、定时任务没跑时马上通知你，再加上状态页和错误追踪，一个人也能看好线上服务。",
+    "en": "Get alerted the moment your site or API goes down or a cron job stops running, with a status page and error tracking, so one person can keep a service healthy."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用，官方定位是個人專案的免費方案",
+    "zh-Hans": "无需开源；注册即可使用，官方定位是个人项目的免费方案",
+    "en": "No open source license needed; sign up and start. The free plan is positioned for personal projects"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://betterstack.com/pricing",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

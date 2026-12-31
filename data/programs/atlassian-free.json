@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "atlassian-free",
+  "name": "Atlassian Free",
+  "logo": "/logos/atlassian.svg",
+  "whatYouGet": {
+    "zh-Hant": "Jira、Confluence 各最多 10 位使用者、2 GB 儲存空間；Jira Service Management 3 位客服人員；Bitbucket 5 位使用者；Trello 不限人數",
+    "zh-Hans": "Jira、Confluence 各最多 10 位用户、2 GB 存储空间；Jira Service Management 3 位客服坐席；Bitbucket 5 位用户；Trello 不限人数",
+    "en": "Jira and Confluence: up to 10 users and 2 GB storage each; Jira Service Management: 3 agents; Bitbucket: 5 users; Trello: no user limit"
+  },
+  "whyItHelps": {
+    "zh-Hant": "小團隊可以用 Jira 追蹤 issue、用 Confluence 寫文件，不用先付授權費。",
+    "zh-Hans": "小团队可以用 Jira 跟踪 issue、用 Confluence 写文档，不用先付许可费。",
+    "en": "Small teams can track issues in Jira and write docs in Confluence without paying for licenses first."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。人數有上限，只有社群支援，Jira 和 Confluence 的免費版沒有權限設定。這是一般免費方案，跟開源專屬的授權申請不同",
+    "zh-Hans": "无需开源；注册即可使用。人数有上限，只有社区支持，Jira 和 Confluence 的免费版没有权限设置。这是一般免费方案，和开源专属的许可申请不同",
+    "en": "No open source license needed; sign up and start. User counts are capped, support is community-only, and the free Jira and Confluence plans have no permission settings. This is the general free plan, separate from the open source license program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "collaboration"
+  ],
+  "link": "https://www.atlassian.com/software/free",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

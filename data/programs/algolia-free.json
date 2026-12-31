@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "algolia-free",
+  "name": "Algolia Free",
+  "logo": "/logos/algolia.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 10K 次搜尋請求、50K 筆紀錄、5K 次推薦請求、5K 次爬取；1 個 application、最多 20 個索引、索引上限 1 GB",
+    "zh-Hans": "每月 10K 次搜索请求、50K 条记录、5K 次推荐请求、5K 次爬取；1 个 application、最多 20 个索引、索引上限 1 GB",
+    "en": "10K search requests, 50K records, 5K recommendation requests and 5K crawls per month; 1 application, up to 20 indices and a 1 GB index size limit"
+  },
+  "whyItHelps": {
+    "zh-Hant": "網站或 App 不用自己架搜尋引擎，就能加上即時搜尋。",
+    "zh-Hans": "网站或 App 不用自己搭搜索引擎，就能加上即时搜索。",
+    "en": "Add instant search to a site or app without running your own search engine."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用。這是一般免費方案，跟開源文件專屬的 DocSearch 不同",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用。这是一般免费方案，和开源文档专属的 DocSearch 不同",
+    "en": "No open source license or credit card needed; sign up and start. This is the general free plan, separate from DocSearch for open source documentation"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://www.algolia.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

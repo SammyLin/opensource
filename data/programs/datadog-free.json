@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "datadog-free",
+  "name": "Datadog Free",
+  "logo": "/logos/datadog.svg",
+  "whatYouGet": {
+    "zh-Hant": "基礎架構監控最多 5 台 Basic 主機，指標保留 1 天；LLM Observability 每月 40K 個 LLM spans，保留 15 天",
+    "zh-Hans": "基础设施监控最多 5 台 Basic 主机，指标保留 1 天；LLM Observability 每月 40K 个 LLM spans，保留 15 天",
+    "en": "Infrastructure monitoring for up to 5 Basic hosts with 1-day metric retention; LLM Observability with 40K LLM spans per month and 15-day retention"
+  },
+  "whyItHelps": {
+    "zh-Hant": "小型專案能先用 Datadog 看主機指標和 LLM 呼叫，不用一開始就付費。",
+    "zh-Hans": "小型项目能先用 Datadog 看主机指标和 LLM 调用，不用一开始就付费。",
+    "en": "Lets a small project watch host metrics and LLM calls in Datadog without paying up front."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；試用期結束後可轉為 Free tier。Basic 主機不支援容器監控，指標只保留 1 天。這是一般免費方案，跟開源專屬的 Datadog for Open Source Projects 不同",
+    "zh-Hans": "无需开源；试用期结束后可转为 Free tier。Basic 主机不支持容器监控，指标只保留 1 天。这是一般免费方案，和开源专属的 Datadog for Open Source Projects 不同",
+    "en": "No open source license needed; when the free trial ends you can move to the Free tier. Container monitoring is not available on Basic hosts, and metrics are kept for 1 day. This is the general free tier, separate from the Datadog for Open Source Projects program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://www.datadoghq.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

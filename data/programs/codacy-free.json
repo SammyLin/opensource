@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "codacy-free",
+  "name": "Codacy Developer",
+  "logo": "/logos/codacy.svg",
+  "whatYouGet": {
+    "zh-Hant": "永久免費：IDE 外掛（VS Code、JetBrains、Cursor）、CLI 和 Agent Skills 在本機做程式碼品質與安全掃描（SAST、SCA、密鑰），支援 38 種程式語言，掃描不限次數",
+    "zh-Hans": "永久免费：IDE 插件（VS Code、JetBrains、Cursor）、CLI 和 Agent Skills 在本地做代码质量与安全扫描（SAST、SCA、密钥），支持 38 种编程语言，扫描不限次数",
+    "en": "Free forever: IDE plugins (VS Code, JetBrains, Cursor), CLI and Agent Skills for local quality and security scans (SAST, SCA, secrets) across 38 languages, with unlimited scans"
+  },
+  "whyItHelps": {
+    "zh-Hant": "寫程式時直接在編輯器裡看到品質和安全問題，閉源程式碼也能用。",
+    "zh-Hans": "写代码时直接在编辑器里看到质量和安全问题，闭源代码也能用。",
+    "en": "Shows quality and security issues in your editor as you code, including for closed-source code."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；只做本機分析，不含 GitHub／GitLab／Bitbucket 整合、雲端掃描和 PR 審查（這些要付費的 Team 方案）。這是一般免費方案，跟只限公開 repo 的 Open Source 方案不同",
+    "zh-Hans": "无需开源；只做本地分析，不含 GitHub／GitLab／Bitbucket 集成、云端扫描和 PR 审查（这些要付费的 Team 方案）。这是一般免费方案，和仅限公开仓库的 Open Source 方案不同",
+    "en": "No open source license needed; local analysis only, without GitHub/GitLab/Bitbucket integration, cloud scans or PR reviews (those need the paid Team plan). This is the general free plan, separate from the public-repo-only Open Source plan"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://www.codacy.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "gitlab-free",
+  "name": "GitLab Free",
+  "logo": "/logos/gitlab.svg",
+  "whatYouGet": {
+    "zh-Hant": "每個頂層群組每月 400 分鐘 CI/CD 運算時間；每個專案 10 GiB 儲存空間；原始碼管理、CI/CD、議題追蹤",
+    "zh-Hans": "每个顶层群组每月 400 分钟 CI/CD 计算时间；每个项目 10 GiB 存储空间；源代码管理、CI/CD、议题跟踪",
+    "en": "400 compute minutes per month per top-level group; 10 GiB of storage per project; source code management, CI/CD and issue tracking"
+  },
+  "whyItHelps": {
+    "zh-Hant": "程式碼、CI/CD 和議題放在同一個地方，私有專案也能用。",
+    "zh-Hans": "代码、CI/CD 和议题放在同一个地方，私有项目也能用。",
+    "en": "Keep code, CI/CD and issues in one place, private projects included."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。私有頂層群組最多 5 位使用者；使用 GitLab.com 共用 runner 要填信用卡或金融卡資料。這是一般免費方案，跟開源專屬的 GitLab for Open Source 不同",
+    "zh-Hans": "无需开源；注册即可使用。私有顶层群组最多 5 位用户；使用 GitLab.com 共享 runner 需要填写信用卡或借记卡信息。这是一般免费方案，和开源专属的 GitLab for Open Source 不同",
+    "en": "No open source license needed; sign up and start. Private top-level groups are limited to 5 users, and using GitLab.com shared runners requires credit or debit card details. This is the general free plan, separate from the GitLab for Open Source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://about.gitlab.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "firebase-test-lab",
+  "name": "Firebase Test Lab",
+  "logo": "/logos/firebase.svg",
+  "whatYouGet": {
+    "zh-Hant": "Spark 免費方案：虛擬裝置每天 10 次測試（每天最多 60 分鐘）、實體裝置每天 5 次測試（每天最多 30 分鐘），額度以專案計算",
+    "zh-Hans": "Spark 免费方案：虚拟设备每天 10 次测试（每天最多 60 分钟）、真机每天 5 次测试（每天最多 30 分钟），额度按项目计算",
+    "en": "Spark (no-cost) plan: 10 virtual device tests per day (up to 60 minutes) and 5 physical device tests per day (up to 30 minutes), counted per project"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在 Google 機房的多款 Android 和 iOS 裝置上自動跑測試，手邊沒有那麼多台手機也能抓到特定機型的問題。",
+    "zh-Hans": "在 Google 机房的多款 Android 和 iOS 设备上自动跑测试，手头没那么多手机也能发现特定机型的问题。",
+    "en": "Run automated tests on a range of Android and iOS devices in Google's data centers, so you catch device-specific bugs without owning every phone."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；Firebase 專案使用 Spark 免費方案即可，不用付款方式",
+    "zh-Hans": "无需开源；Firebase 项目使用 Spark 免费方案即可，无需付款方式",
+    "en": "No open source license needed; a Firebase project on the Spark (no-cost) plan is enough, no payment method required"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://firebase.google.com/pricing",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

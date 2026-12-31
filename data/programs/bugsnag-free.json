@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "bugsnag-free",
+  "name": "BugSnag Free",
+  "logo": "/logos/bugsnag.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 7,500 個錯誤事件和 100 萬個 spans；錯誤與效能監控；支援 50 種以上平台；資料保留 7 天",
+    "zh-Hans": "每月 7,500 个错误事件和 100 万个 spans；错误与性能监控；支持 50 种以上平台；数据保留 7 天",
+    "en": "7,500 events and 1M spans per month; error and performance monitoring; 50+ platforms; 7-day data retention"
+  },
+  "whyItHelps": {
+    "zh-Hant": "個人專案也能收集當機和錯誤報告，知道哪個版本、哪支裝置出問題。",
+    "zh-Hans": "个人项目也能收集崩溃和错误报告，知道哪个版本、哪台设备出问题。",
+    "en": "Collect crash and error reports for a personal project and see which release and device is affected."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊即可使用。限 1 位使用者。這是一般免費方案，跟開源專屬的 Bugsnag for Open Source 不同",
+    "zh-Hans": "无需开源；注册即可使用。限 1 位用户。这是一般免费方案，和开源专属的 Bugsnag for Open Source 不同",
+    "en": "No open source license needed; sign up and start. Limited to 1 user. This is the general free plan, separate from the Bugsnag for Open Source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "observability"
+  ],
+  "link": "https://www.bugsnag.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

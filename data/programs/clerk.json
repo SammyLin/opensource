@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "clerk",
+  "name": "Clerk Hobby",
+  "logo": "/logos/clerk.svg",
+  "whatYouGet": {
+    "zh-Hant": "免費：每個 app 50,000 個每月留存使用者（MRU）、100 個每月留存組織（MRO），app 數量不限，最多 3 個後台席次",
+    "zh-Hans": "免费：每个 app 50,000 个月留存用户（MRU）、100 个月留存组织（MRO），app 数量不限，最多 3 个后台席位",
+    "en": "Free: 50,000 monthly retained users (MRU) and 100 monthly retained organizations (MRO) per app, unlimited apps, up to 3 dashboard seats"
+  },
+  "whyItHelps": {
+    "zh-Hant": "登入、註冊、帳號管理和組織功能直接套用現成元件，不用自己寫認證和處理密碼安全。",
+    "zh-Hans": "登录、注册、账号管理和组织功能直接用现成组件，不用自己写认证和处理密码安全。",
+    "en": "Drop-in components for sign-in, sign-up, user management and organizations, so you don't build auth or handle password security yourself."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用。使用者註冊後至少隔 24 小時再回來才算 MRU",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用。用户注册后至少隔 24 小时再回来才算 MRU",
+    "en": "No open source license or credit card needed; sign up and start. A user only counts toward MRU after returning at least 24 hours after signing up"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://clerk.com/pricing",
+  "lastVerified": "2026-12-18",
+  "added": "2026-12-18"
+}

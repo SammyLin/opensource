@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "sonarqube-cloud-free",
+  "name": "SonarQube Cloud Free",
+  "logo": "/logos/sonarqubecloud.svg",
+  "whatYouGet": {
+    "zh-Hant": "永久免費：私有專案合計最多 50k 行程式碼（LOC）的程式碼品質與安全分析",
+    "zh-Hans": "永久免费：私有项目合计最多 50k 行代码（LOC）的代码质量与安全分析",
+    "en": "Free forever: code quality and security analysis for private projects up to 50k lines of code (LOC)"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在私有儲存庫上自動找出 bug、程式碼異味和安全問題，小型專案不用付費。",
+    "zh-Hans": "在私有仓库上自动找出 bug、代码异味和安全问题，小型项目不用付费。",
+    "en": "Automatically flags bugs, code smells and security issues in private repositories, at no cost for small codebases."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；私有專案上限 50k LOC。這是一般免費方案，跟開源專屬方案不同",
+    "zh-Hans": "无需开源、无需信用卡；私有项目上限 50k LOC。这是一般免费方案，和开源专属方案不同",
+    "en": "No open source license or credit card needed; private projects are capped at 50k LOC. This is the general free plan, separate from the open source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://www.sonarsource.com/plans-and-pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

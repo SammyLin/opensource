@@ -1,9 +1,11 @@
-// Validates the program data in data/categories.json + data/programs/<id>.json. Run: node validate.js
+// Validates the program data in data/categories.json + data/programs/<id>.json + data/stacks.json. Run: node validate.js
 const fs = require('fs');
 const path = require('path');
 const { loadData } = require('./lib/data');
 
 const TYPES = ['direct_activation', 'application_required', 'high_bar'];
+const AUDIENCES = ['oss', 'free']; // optional; omitted means 'oss'
+const LEVELS = ['must', 'optional'];
 const isDate = v => /^\d{4}-\d{2}-\d{2}$/.test(v || '') && !isNaN(Date.parse(v));
 const LANGS = ['zh-Hant', 'zh-Hans', 'en'];
 const errors = [];
@@ -52,6 +54,7 @@ programs.forEach((p, i) => {
     }
     checkI18n(p.requirements, `${id}.requirements`);
     if (!TYPES.includes(p.type)) errors.push(`${id}: 'type' must be one of ${TYPES.join(', ')}`);
+    if (p.audience !== undefined && !AUDIENCES.includes(p.audience)) errors.push(`${id}: 'audience' must be one of ${AUDIENCES.join(', ')} (or omitted for oss)`);
     if (!Array.isArray(p.category) || p.category.length === 0) {
         errors.push(`${id}: 'category' must be a non-empty array`);
     } else {
@@ -69,9 +72,32 @@ programs.forEach((p, i) => {
     }
 });
 
+// data/stacks.json: every item points at an existing program, once per stack.
+const stacks = data.stacks;
+if (!Array.isArray(stacks)) errors.push("data/stacks.json: 'stacks' must be an array");
+const stackIds = new Set();
+(Array.isArray(stacks) ? stacks : []).forEach((s, i) => {
+    const where = `data/stacks.json: stacks[${i}]${s && s.id ? ` (${s.id})` : ''}`;
+    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(s && s.id || '')) errors.push(`${where}: 'id' must be lowercase letters, digits and dashes (used in ?stack=<id>)`);
+    else if (stackIds.has(s.id)) errors.push(`${where}: duplicate id '${s.id}'`);
+    else stackIds.add(s.id);
+    checkI18n(s && s.name, `${where}.name`);
+    checkI18n(s && s.summary, `${where}.summary`);
+    if (!Array.isArray(s && s.items) || s.items.length === 0) return errors.push(`${where}: 'items' must be a non-empty array`);
+    const inStack = new Set();
+    s.items.forEach((item, j) => {
+        const at = `${where}.items[${j}]`;
+        if (!seenIds.has(item.program)) errors.push(`${at}: unknown program '${item.program}' (must be an id in data/programs/)`);
+        else if (inStack.has(item.program)) errors.push(`${at}: duplicate program '${item.program}' in this stack`);
+        else inStack.add(item.program);
+        if (!LEVELS.includes(item.level)) errors.push(`${at}: 'level' must be one of ${LEVELS.join(', ')}`);
+        checkI18n(item.note, `${at}.note`);
+    });
+});
+
 if (errors.length) {
     errors.forEach(e => console.error(`ERROR: ${e}`));
     console.error(`\nValidation FAILED (${errors.length} error${errors.length > 1 ? 's' : ''}).`);
     process.exit(1);
 }
-console.log(`OK: ${programs.length} programs, ${Object.keys(categories).length} categories.`);
+console.log(`OK: ${programs.length} programs, ${Object.keys(categories).length} categories, ${stackIds.size} stacks.`);

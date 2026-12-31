@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "mintlify-free",
+  "name": "Mintlify Free",
+  "logo": "/logos/mintlify.svg",
+  "whatYouGet": {
+    "zh-Hant": "最多 5 位編輯者；支援自訂網域；頁面數不設上限",
+    "zh-Hans": "最多 5 位编辑者；支持自定义域名；页面数不设上限",
+    "en": "Up to 5 editors; custom domain support; no stated page limit"
+  },
+  "whyItHelps": {
+    "zh-Hant": "小團隊可以用自己的網域發佈產品或 API 文件，不用自己架站。",
+    "zh-Hans": "小团队可以用自己的域名发布产品或 API 文档，不用自己建站。",
+    "en": "Small teams can publish product or API docs on their own domain without running a docs site themselves."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；最多 5 位編輯者，不含 AI 助理。這是一般免費方案，跟開源專屬方案不同",
+    "zh-Hans": "无需开源；最多 5 位编辑者，不含 AI 助手。这是一般免费方案，和开源专属方案不同",
+    "en": "No open source license needed; up to 5 editors, no AI assistant. This is the general free plan, separate from the open source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "docs_localization"
+  ],
+  "link": "https://www.mintlify.com/pricing",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

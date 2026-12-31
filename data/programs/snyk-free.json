@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "snyk-free",
+  "name": "Snyk Free",
+  "logo": "/logos/snyk.svg",
+  "whatYouGet": {
+    "zh-Hant": "5 個專案；涵蓋 SCA、SAST、IaC、容器掃描；測試額度：Open Source 200 次、Code 每月 100 次、IaC 300 次、Container 100 次；IDE、CLI 和程式碼託管平台整合",
+    "zh-Hans": "5 个项目；涵盖 SCA、SAST、IaC、容器扫描；测试额度：Open Source 200 次、Code 每月 100 次、IaC 300 次、Container 100 次；IDE、CLI 和代码托管平台集成",
+    "en": "5 projects; SCA, SAST, IaC and container scanning; test limits: Open Source 200, Code 100 per month, IaC 300, Container 100; IDE, CLI and SCM integrations"
+  },
+  "whyItHelps": {
+    "zh-Hant": "在相依套件、程式碼、IaC 設定和容器映像檔裡找出已知漏洞，私有專案也能掃。",
+    "zh-Hans": "在依赖包、代码、IaC 配置和容器镜像里找出已知漏洞，私有项目也能扫。",
+    "en": "Finds known vulnerabilities in dependencies, code, IaC configs and container images, including in private projects."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源；註冊 Snyk 帳號即可使用。專案數和測試次數有上限，Evo 功能不包含在內。這是一般免費方案，跟開源專屬方案不同",
+    "zh-Hans": "无需开源；注册 Snyk 账号即可使用。项目数和测试次数有上限，Evo 功能不包含在内。这是一般免费方案，和开源专属方案不同",
+    "en": "No open source license needed; sign up for a Snyk account. Projects and tests are capped, and Evo capabilities are not included. This is the general free plan, separate from the open source program"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "security_compliance"
+  ],
+  "link": "https://snyk.io/plans/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}

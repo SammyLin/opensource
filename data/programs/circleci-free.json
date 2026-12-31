@@ -1,0 +1,29 @@
+{
+  "$schema": "../schemas/program.schema.json",
+  "id": "circleci-free",
+  "name": "CircleCI Free",
+  "logo": "/logos/circleci.svg",
+  "whatYouGet": {
+    "zh-Hant": "每月 30,000 credits（小型 Docker 約 6,000 分鐘建置）；30 個並行；Docker、Linux、Windows、macOS 執行環境；2 GB 儲存空間",
+    "zh-Hans": "每月 30,000 credits（小型 Docker 约 6,000 分钟构建）；30 个并发；Docker、Linux、Windows、macOS 运行环境；2 GB 存储空间",
+    "en": "30,000 credits per month (up to 6,000 build minutes on small Docker); 30x concurrency; Docker, Linux, Windows and macOS resource classes; 2 GB storage"
+  },
+  "whyItHelps": {
+    "zh-Hant": "私有儲存庫也能跑自動建置和測試，每次推送都會檢查。",
+    "zh-Hans": "私有仓库也能跑自动构建和测试，每次推送都会检查。",
+    "en": "Run automated builds and tests on every push, private repositories included."
+  },
+  "requirements": {
+    "zh-Hant": "不用開源、不用信用卡；註冊即可使用。每月最多 5 位活躍使用者，credits 不會累積到下個月。這是一般免費方案，跟開源專案的額外 credits 不同",
+    "zh-Hans": "无需开源、无需信用卡；注册即可使用。每月最多 5 位活跃用户，credits 不会累积到下个月。这是一般免费方案，和开源项目的额外 credits 不同",
+    "en": "No open source license or credit card needed; sign up and start. Up to 5 active users per month, and credits do not roll over. This is the general free plan, separate from the open source credits"
+  },
+  "type": "direct_activation",
+  "audience": "free",
+  "category": [
+    "ci_cd"
+  ],
+  "link": "https://circleci.com/pricing/",
+  "lastVerified": "2026-12-21",
+  "added": "2026-12-21"
+}
