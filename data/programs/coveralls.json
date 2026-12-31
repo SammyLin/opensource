@@ -14,16 +14,16 @@
     "en": "Reports coverage changes on every build and PR and provides a README badge, so maintainers can see whether new code is tested."
   },
   "requirements": {
-    "zh-Hant": "用 GitHub 等帳號登入後新增公開儲存庫即可，不需另外申請",
-    "zh-Hans": "用 GitHub 等账号登录后添加公开仓库即可，无需另外申请",
-    "en": "Sign in (e.g. with GitHub) and add your public repository; no separate application"
+    "zh-Hant": "專案須為開源；用 GitHub 等帳號登入後新增儲存庫，不需另外申請",
+    "zh-Hans": "项目需为开源；用 GitHub 等账号登录后添加仓库，无需另外申请",
+    "en": "The project must be open source; sign in (e.g. with GitHub) and add the repository, no separate application"
   },
   "type": "direct_activation",
   "category": [
     "ci_cd"
   ],
   "link": "https://coveralls.io/pricing",
-  "lastVerified": "2026-12-16",
+  "lastVerified": "2026-12-31",
   "added": "2026-12-16",
   "pending": {
     "zh-Hant": "官方頁面未列出開源方案的用量上限，也未說明如何認定「開源」（公開儲存庫或特定授權）",

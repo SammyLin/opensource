@@ -14,15 +14,15 @@
     "en": "Compares component snapshots on every PR to catch unintended UI changes, and publishes the Storybook at a public URL for contributors."
   },
   "requirements": {
-    "zh-Hant": "符合其一：社群主導專案須有超過 100 位貢獻者、每週 npm 下載超過 4 萬次，或 GitHub 星數超過 1 萬；為公司開發的函式庫須超過 5 位貢獻者；政府函式庫須超過 5 位貢獻者且為國家層級以上。透過 Chromatic 應用程式內的聊天聯繫申請；開源專案的 Storybook 會公開可見",
-    "zh-Hans": "满足其一：社区主导项目需有超过 100 位贡献者、每周 npm 下载超过 4 万次，或 GitHub 星数超过 1 万；为公司开发的库需超过 5 位贡献者；政府库需超过 5 位贡献者且为国家级以上。通过 Chromatic 应用内聊天联系申请；开源项目的 Storybook 会公开可见",
-    "en": "One of: a community-led project with over 100 contributors, over 40k weekly npm downloads, or over 10k GitHub stars; a library built for a company with over 5 contributors; or a national-level (or higher) government library with over 5 contributors. Apply via Chromatic's in-app chat; open source Storybooks are publicly visible"
+    "zh-Hant": "限開源的設計系統或 UI 元件庫，並符合其一：社群主導專案須有超過 100 位貢獻者、每週 npm 下載超過 4 萬次，或 GitHub 星數超過 1 萬；為公司開發的函式庫須超過 5 位貢獻者；政府函式庫須超過 5 位貢獻者且為國家層級以上。透過 Chromatic 應用程式內的聊天聯繫申請；開源專案的 Storybook 會公開可見",
+    "zh-Hans": "仅限开源的设计系统或 UI 组件库，并满足其一：社区主导项目需有超过 100 位贡献者、每周 npm 下载超过 4 万次，或 GitHub 星数超过 1 万；为公司开发的库需超过 5 位贡献者；政府库需超过 5 位贡献者且为国家级以上。通过 Chromatic 应用内聊天联系申请；开源项目的 Storybook 会公开可见",
+    "en": "Open source design systems or UI component libraries only, meeting one of: a community-led project with over 100 contributors, over 40k weekly npm downloads, or over 10k GitHub stars; a library built for a company with over 5 contributors; or a national-level (or higher) government library with over 5 contributors. Apply via Chromatic's in-app chat; open source Storybooks are publicly visible"
   },
   "type": "high_bar",
   "category": [
     "ci_cd"
   ],
   "link": "https://www.chromatic.com/docs/open-source/",
-  "lastVerified": "2026-12-16",
+  "lastVerified": "2026-12-31",
   "added": "2026-12-16"
 }
